@@ -10,7 +10,7 @@ permissions:
 jobs:
   checks:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     defaults:
       run:
         shell: bash -eo pipefail {0}
@@ -22,3 +22,11 @@ jobs:
           python-version: '3.12'
       - name: Exact checks with controls
         run: ./run_and_check.sh python3 checks.py
+      - name: Exact pointwise identities on metrics without symmetry
+        run: ./run_and_check.sh python3 identities.py
+      - name: Install numpy and scipy
+        run: python3 -m pip install --quiet numpy==2.5.4 scipy==1.18.1
+      - name: Integrated identities on spaces that are not round
+        run: ./run_and_check.sh python3 shapes.py
+      - name: Integrated identities on round bodies
+        run: ./run_and_check.sh python3 round_bodies.py
