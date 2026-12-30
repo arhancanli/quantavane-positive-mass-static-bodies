@@ -2,12 +2,12 @@
 # Exact tests of the pointwise identities of Section 7 on metrics without any symmetry. Python 3.9 or newer, standard library only.
 #
 # Functions are represented by value, gradient and Hessian at one point, with random fractions. N, u and the space metric are random.
-#   (7.1), (7.2)  equations for u, for N and for Ric_h, from the Einstein tensor of the four-dimensional metric -N^2 dt^2 + h
-#   (7.4)   Ric_k for h = u^4 k, with the additional term R(k) k/4; every second random k is scalar-flat, there the term is zero
-#   (7.9)   Bochner's formula summed over three harmonic coordinates
-#   (7.11)   the integrand on the left side is the divergence of the current whose flux is the right side
-#   (7.18)  2 Lap w = |Hess x^1|^2/w + (R-2K) w for w = |dx^1| and a harmonic coordinate x^1
-#   (7.21)  Ric of N^2 h
+#   (7.3), (7.2)  equations for u, for N and for Ric_h without shift, from the Einstein tensor of the four-dimensional metric -N^2 dt^2 + h
+#   (7.5)   Ric_k without shift for h = u^4 k, with the additional term R(k) k/4; every second random k is scalar-flat, there the term is zero
+#   (7.23)  Bochner's formula summed over three harmonic coordinates
+#   (V2)    an identity used in version 2.0, (7.11) there, and not needed any more: the integrand on the left side is the divergence of the current whose flux is the right side
+#   (7.9)   2 Lap w = |Hess x^1|^2/w + (R-2K) w for w = |dx^1| and a harmonic coordinate x^1
+#   (7.22)  Ric of N^2 h
 # Harmonic coordinates: sqrt(k) k^{ij} = A^{ij} with d_i A^{ij} = 0 to first order at the point.
 # Controls: the same tests with one wrong sign or factor. A control has to be rejected at every metric.
 import random
@@ -110,9 +110,9 @@ def harmonic_metric(scalar_flat):
         assert scalar() == 0
     return (A,) + from_gothic(A)
 
-names = ['(7.1) Lap u = R(k)u/8 - 2 pi G rho u^5', '(7.1) Lap N + <dN,dsig> = 4 pi G (rho+S) N u^4', '(7.2) Ric_h = Hess N/N + 8 pi G (S_ij + (rho-S)h_ij/2)', '(7.4) Ric_k',
-         '(7.9) Bochner, three coordinates', 'integrand of (7.11) = divergence of the current', '(7.18) level sets of a harmonic coordinate', '(7.21) Ric of N^2 h']
-wrong = ['(7.4) with the trace weight 1 instead of 1/2', '(7.4) with the opposite sign of dsig dlam', '(7.11) without the term Hess x^a(X_a, dlam+dsig)', '(7.11) with an index not raised in this term', '(7.18) with K instead of 2K', '(7.21) with S_ij only']
+names = ['(7.3) Lap u = R(k)u/8 - 2 pi G rho u^5', '(7.3) Lap N + <dN,dsig> = 4 pi G (rho+S) N u^4', '(7.2) Ric_h = Hess N/N + 8 pi G (S_ij + (rho-S)h_ij/2)', '(7.5) Ric_k',
+         '(7.23) Bochner, three coordinates', 'integrand of (V2) = divergence of the current', '(7.9) level sets of a harmonic coordinate', '(7.22) Ric of N^2 h']
+wrong = ['(7.5) with the trace weight 1 instead of 1/2', '(7.5) with the opposite sign of dsig dlam', '(V2) without the term Hess x^a(X_a, dlam+dsig)', '(V2) with an index not raised in this term', '(7.9) with K instead of 2K', '(7.22) with S_ij only']
 good, passed = [0] * len(names), [0] * len(wrong)
 for test in range(TESTS):
     A, k, kinv = harmonic_metric(scalar_flat=test % 2 == 1)                          # every second metric is scalar-flat at the point

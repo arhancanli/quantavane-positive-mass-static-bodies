@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-# Integrated tests of the curvature identities (7.11) and (7.22) on spaces that are not round. numpy only, about a minute.
+# Integrated tests of the curvature identities (V2) and (7.24) on spaces that are not round. numpy only, about a minute.
+# (V2) is the identity (7.11) of version 2.0 of the paper. It is not needed for the proof in version 3.0.
 #
 # 1. Two bodies made of lumps, given by formulas in coordinates that are harmonic by construction: sqrt(k) k^{ij} = A^{ij} with d_i A^{ij} = 0,
 #   A = 1 + (delta Lap - d d) psi + V V phi,   V^i = eps^{ikl} e_k d_l,
 # psi = sum of a_m sqrt(b_m^2 + |x-y_m|^2), phi = Gaussian. Then k_ij = cofactor matrix of A, sqrt(det k) = det A. The factor u and the lapse N are
 # chosen freely, and the stress tensor is read off from the Einstein tensor of the four-dimensional metric, computed from its second derivatives.
-#    These k are not scalar-flat, so (7.11) has the additional term sum_a R(k) |X_a|^2/4 on the left side here.
+#    These k are not scalar-flat, so (V2) has the additional term sum_a R(k) |X_a|^2/4 on the left side here.
 # 2. A scalar-flat metric k that is not round and not conformally flat, see scalar_flat(), without the additional term.
 # In both cases N and u are chosen freely, so the matter need not be of a physical kind; the identities do not need this.
 # Both sides are computed on a ball |x| < R:
@@ -221,7 +222,7 @@ if __name__ == '__main__':
         tests += [(name, data, 'k', 6.0), (name, data, 'q', 6.0)]
     tests += [('scalar-flat k, R = 1', scalar_flat, 'k', 1.0), ('scalar-flat k, R = 2', scalar_flat, 'k', 2.0)]
     for name, data, version, R in tests:
-        eq = '(7.11)' if version == 'k' else '(7.22)'
+        eq = '(V2)' if version == 'k' else '(7.24)'
         c = both_sides(data, version, R, 36, 28)
         (v, *w), F, err, curv = both_sides(data, version, R, 56, 44)
         print('%s, %s: ball %.10f, sphere %.10f, relative difference %.1e (coarse grid %.1e), largest |R(k)| %.1e'
