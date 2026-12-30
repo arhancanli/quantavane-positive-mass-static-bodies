@@ -4,9 +4,9 @@
 # Numbers are fractions, except in part 5. Functions of three variables are represented by their value, gradient and Hessian at
 # one point ("jet"). The Einstein tensor of a static metric -N^2 dt^2 + h is computed from the jets of all ten components.
 #
-# Part 1: the two equations (7.1) for h = u^4 delta, random jets of N and u.
-# Part 2: the two families of Theorem 5 (a): fluid star (1.7) and charged dust (1.8), at points where sqrt(1+|x|^2) is rational.
-# Part 3: decomposition (5.10) of (D - D_z)E at random jets.
+# Part 1: the two equations (7.3) for h = u^4 delta, random jets of N and u.
+# Part 2: the two families of Theorem 5 (a): fluid star (1.9) and charged dust (1.10), at points where sqrt(1+|x|^2) is rational.
+# Part 3: decomposition (5.12) of (D - D_z)E at random jets.
 # Part 4: numbers: the k^2 coefficient of the first order heat trace, the weak field values, and the energy condition.
 # Part 5: the largest value of 2Gm/r (floating point).
 # Controls: the same tests with one wrong sign or factor. A control has to be rejected.
@@ -122,8 +122,8 @@ def part1(factor):
         div = u.v**2 * N.lap() + 2 * u.v * sum(u.d[i] * N.d[i] for i in range(3))
         good &= 2 * div == (rho + tr) * N.v * u.v**6                               # d_i(u^2 d_i N) = 4 pi G (rho+S) N u^6
     return good
-check('equations (7.1) at random jets', part1(-4))
-control('(7.1) with the factor -2 pi G replaced by -pi G', part1(-8))
+check('equations (7.3) at random jets', part1(-4))
+control('(7.3) with the factor -2 pi G replaced by -pi G', part1(-8))
 
 # ---------------------------------------------------------------- part 2
 def points():
@@ -191,8 +191,8 @@ def part3(sign):
         right = -div / v.v + sign * sum(v.h[i][j] * az[i][j] for i in I for j in I) * E.v / (v.v * vz)
         good &= left == right
     return good
-check('decomposition (5.10)', part3(1))
-control('(5.10) with the opposite sign of the terms with v(z)', part3(-1))
+check('decomposition (5.12)', part3(1))
+control('(5.12) with the opposite sign of the terms with v(z)', part3(-1))
 
 # ---------------------------------------------------------------- part 4
 def beta_int(p, q):                                                                # int_0^1 x^p (1-x)^q dx

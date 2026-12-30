@@ -20,12 +20,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Exact checks of the formulas for rotating bodies
+        run: ./run_and_check.sh python3 rotating.py
       - name: Exact checks with controls
         run: ./run_and_check.sh python3 checks.py
       - name: Exact pointwise identities on metrics without symmetry
         run: ./run_and_check.sh python3 identities.py
       - name: Install numpy and scipy
         run: python3 -m pip install --quiet numpy==2.5.4 scipy==1.18.1
+      - name: Mass formula on strong spaces that are not conformally flat
+        run: ./run_and_check.sh python3 level_sets.py
       - name: Integrated identities on spaces that are not round
         run: ./run_and_check.sh python3 shapes.py
       - name: Integrated identities on round bodies

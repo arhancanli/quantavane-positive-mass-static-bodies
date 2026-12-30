@@ -10,83 +10,94 @@
 \newcommand{\tr}{\operatorname{tr}}\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\Rm}{\mathrm{Riem}}\newcommand{\Ric}{\mathrm{Ric}}
 \newcommand{\nn}[1]{|\!|\!|#1|\!|\!|}\newcommand{\cB}{\mathcal B}\newcommand{\cK}{\mathcal K}\newcommand{\Hs}{\nabla d}\newcommand{\cU}{\mathcal U}\newcommand{\cT}{\mathcal T}\newcommand{\cE}{\mathcal E}
 \emergencystretch=2.5em\linespread{0.97}
-\title{\vspace{-14mm}Positive mass of static bodies in semiclassical gravity}
+\title{\vspace{-14mm}Positive mass of bodies at rest and of rotating bodies in semiclassical gravity}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, version 2.0, 30 December 2026}
+\date{Preprint, version 3.0, 30 December 2026}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We consider static, asymptotically flat spacetimes without horizon that solve the semiclassical Einstein equation with $n$ free, minimally coupled scalar fields in stationary Hadamard states and any classical matter obeying the dominant energy condition. The vacuum part of the quantum stress violates it, so the classical positive mass theorems do not apply. Write the space metric as $u^4k$ with $k$ scalar-flat, and suppose that $k$ has one global system of harmonic coordinates in which the metric is comparable to the flat one with a constant $\Lambda$, with nine derivatives bounded on a length scale $L$ and no ripples far below $L$. Then the mass $M$ equals $M(k)+m_*$ up to an error of at most $C(\Lambda)\beta n\ell_{\rm P}^2L^{-2}m_*$, where $\beta$ contains a logarithm and renormalisation constants. Here $M(k)\ge0$ is the mass of $k$, and $m_*\ge0$ a classical expression in the matter. So $M$ is positive, and zero only for flat space, if $L$ exceeds a multiple of the Planck length; the field may be strong. Conformally flat space, which covers every spherically symmetric body, is the case $M(k)=0$. In this class matter pays for all curvature, and the vacuum energy is of second order in the field. $C$ is independent of the size of the body, not computed. The solution is assumed to exist; examples are found by choosing the metric and reading off the classical matter. Nothing is shown for horizons, rotating or moving bodies, spaces without such coordinates, or about stability.
+We consider stationary, asymptotically flat spacetimes without horizon and ergoregion, so bodies at rest and steadily rotating bodies, that solve the semiclassical Einstein equation with $n$ free, minimally coupled scalar fields in stationary Hadamard states and any classical matter obeying the dominant energy condition. The vacuum part of the quantum stress violates it, so the classical positive mass theorems do not apply. On maximal slices write the space metric as $u^4k$ with $k$ scalar-flat. Suppose that $k$ has one global system of harmonic coordinates in which the metric is comparable to the flat one with a constant $\Lambda$ and varies only on lengths above $L$. If $L$ exceeds a multiple of the Planck length, the mass is $M(k)+m_K+m_*$ up to an error of at most $C(\Lambda)\Theta n\ell_{\rm P}^2L^{-2}m_*$, where $\Theta$ contains a logarithm and renormalisation constants, $M(k)\ge0$ is the mass of $k$, $m_K\ge0$ an integral of the squared extrinsic curvature, and $m_*\ge0$ a classical expression in matter and quanta. So the mass is positive, and zero only for flat space. The field may be strong. For static bodies $m_K=0$. $C$ is not computed. Existence is assumed; in our examples, some with angular momentum, the metric is chosen and the classical matter read off. Nothing is shown for horizons, ergoregions, spaces without such coordinates, systems that change in time, or about stability.
 \end{abstract}
 
 \section{Introduction}
 \subsection{The question, and what is assumed}
-The mass of an isolated body in general relativity is positive if its matter obeys the dominant energy condition. This is the theorem of Schoen and Yau \cite{SY1,SY2} and of Witten \cite{Wi}. Quantum fields do not obey this condition, not even in their state of lowest energy: near a body the vacuum is polarised, and its stress tensor violates every energy condition that is imposed point by point. We ask what remains of the theorem if the vacuum part is included, for bodies at rest.
+The mass of an isolated body in general relativity is positive if its matter obeys the dominant energy condition. This is the theorem of Schoen and Yau \cite{SY1,SY2} and of Witten \cite{Wi}. Quantum fields do not obey this condition, not even in their state of lowest energy: near a body the vacuum is polarised, and its stress tensor violates every energy condition that is imposed point by point. We ask what remains of the theorem if the vacuum part is included, for bodies at rest and for bodies that rotate steadily.
 
 \emph{The class of bodies.} The theorems speak about the following class; the formulas are in Section~\ref{sec:class}.
 \begin{itemize}\setlength{\itemsep}{0pt}
-\item \emph{Static, no horizon.} Space is $\R^3$, and the metric is comparable to the flat one with a constant $\Lambda$, in one global system of coordinates. Horizons, infinitely deep wells and handles are excluded. The body may be compact, with $2Gm/r$ close to 1 and large $\Lambda$; our examples of this kind are extremally charged.
-\item \emph{One global harmonic chart.} The space metric is $u^4k$ with a metric $k$ of vanishing scalar curvature, and the coordinates are harmonic functions for $k$. Such coordinates are unique up to rigid motions. So this is a property of the space, not a choice: it says that the harmonic coordinates do not fold over and change lengths at most by a factor $\Lambda$. All conformally flat spaces that are comparable to flat space have it ($k=\delta$), among them all round ones, and so do the small deformations in Theorem~\ref{T3}(c). Strongly irregular spaces may not have it, and then nothing is shown. No symmetry is assumed.
+\item \emph{Stationary, no horizon, no ergoregion.} The geometry does not change in time, and the direction of time in which it does not change is timelike everywhere, with a margin. So a body may rotate and drag space along with it, but nowhere so strongly that nothing can stay at rest, and nothing is hidden behind a horizon. Space is $\R^3$. Infinitely deep wells and handles are excluded. The body may be compact, with $2Gm/r$ close to 1; our examples of this kind are extremally charged.
+\item \emph{One global harmonic chart.} Space is a maximal slice. Its metric is $u^4k$ with a metric $k$ of vanishing scalar curvature, and the coordinates are harmonic functions for $k$. Such coordinates are unique up to rigid motions. So this is a property of the space, not a choice: it says that the harmonic coordinates do not fold over and change lengths at most by a factor $\Lambda$. All conformally flat spaces that are comparable to flat space have it ($k=\delta$), among them all round ones, and so do the small deformations in Theorem~\ref{T3}(c). Strongly irregular spaces may not have it, and then nothing is shown. No symmetry of space is assumed.
 \item \emph{A smallest length $L$.} The metric has nine derivatives, bounded on the scale $L$, and no ripples of much shorter wavelength. ``Above the Planck scale'' means that $L^2$ exceeds a constant times $n\,\hbar G$.
 \item \emph{Existence is assumed.} The theorems speak about solutions of the semiclassical equation; they do not construct them. Theorem~\ref{T3} gives examples, in which the metric is chosen and the classical matter is read off.
-\item \emph{Perturbative in $\hbar$, not in the field.} The vacuum part is a small correction, of relative size $n\hbar G/L^2$, to the gradient energy of the field. This is where $L$ enters. No expansion in the strength of gravity is made in Theorem~\ref{T1}, and no reduction of order. The constant depends on $\Lambda$ only, not on the size of the body, and is not computed.
+\item \emph{The constant is not computed.} The vacuum part is a small correction, of relative size $n\hbar G/L^2$, to the gradient energy of the field. This is where $L$ enters. No expansion in the strength of gravity is made in Theorem~\ref{T1}, and no reduction of order. The constant depends on $\Lambda$ only, not on the size of the body, and we give no value for it.
 \end{itemize}
+Maximal slices are no restriction in themselves: Bartnik, Chru\'sciel and \'O~Murchadha \cite{BCO} proved that every asymptotically flat spacetime whose stationary Killing field is timelike everywhere is foliated by them, and Chru\'sciel and Wald \cite{CW} proved that such slices also exist in spacetimes with an ergoregion but without black or white holes. For the existence no energy condition is needed. The harmonic chart and the lengths $\Lambda$, $L$ on these slices are assumptions. For a static body the usual static slices are maximal.
 
 \emph{What there is to prove.} If all structure is far above the Planck length, the vacuum part is small, but not in comparison with the matter at the same point: outside a body there is no matter, and the vacuum stress, which violates the condition there, is all that is left. What has to be shown is that its total is at most a small fraction of the mass of the matter, uniformly in the size of the body and also for strong gravity. For the case without matter and quanta, when there is no positive mass to compare with, one has to show that only flat space is left. Nothing is said about structure near the Planck length.
 
-\emph{Changes.} Version 1.0 of this paper proved Theorem~\ref{T1} for conformally flat space only; this is now Corollary~\ref{C1}.
+\emph{Changes.} Version 1.0 of this paper treated static, conformally flat spaces only. Version 2.0 treated static bodies. Theorem~\ref{T1} of that version is now the case $\beta=0$ of Theorem~\ref{T1}, and its proof has become shorter (Section~\ref{sec:pay}).
 
 \subsection{Setting}\label{sec:class}
-Units have $c=1$, and $\lP^2=\hbar G$. We consider static metrics on $\R\times\R^3$,
+Units have $c=1$, and $\lP^2=\hbar G$. We consider stationary metrics on $\R\times\R^3$,
 \begin{equation}\label{metric}
-g=-N(x)^2dt^2+h_{ij}(x)dx^idx^j,\qquad N>0,\qquad H:=(N-1,\,h-\delta),\qquad U:=(N,h),
+g=-N^2dt^2+h_{ij}(dx^i+\beta^idt)(dx^j+\beta^jdt),\quad N>0,\qquad U:=(N,\beta,h),\quad H:=(N-1,\beta,h-\delta),
 \end{equation}
-and the semiclassical Einstein equation
+whose coefficients depend on $x\in\R^3$ only. The metric is static if $\beta=0$. Indices $i,j$ are moved with $h$, $|\beta|_h$ is the length of $\beta$, and $e=N^{-1}(\partial_t-\beta^i\partial_i)$ is the unit normal of the slices $t=$ const. With the connection $\nabla^h$ of $h$
+\begin{equation}\label{K}
+K_{ij}=\frac1{2N}\bigl(\nabla^h_i\beta_j+\nabla^h_j\beta_i\bigr)
+\end{equation}
+is their extrinsic curvature. The slices are maximal, $h^{ij}K_{ij}=0$, if and only if $\partial_i(\sqrt h\,\beta^i)=0$. The semiclassical Einstein equation is
 \begin{equation}\label{SCE}
 G_{ab}=8\pi G\,\Bigl(T^\cl_{ab}+\sum_{i=1}^n\langle T_{ab}\rangle_i\Bigr),\qquad T_{ab}=\partial_a\phi\,\partial_b\phi-\half g_{ab}\bigl(|d\phi|^2+m^2\phi^2\bigr).
 \end{equation}
-Each of the $n$ free scalar fields satisfies $\Box\phi=m^2\phi$ with its own mass $m\ge0$ and is in a stationary Hadamard state: its two-point function depends on $t-t'$ only and has the usual short-distance form. $T^\cl$ is any symmetric, static, conserved tensor that obeys the dominant energy condition; it may vanish. $\langle T_{ab}\rangle$ is any locally covariant, conserved Hadamard renormalisation \cite{Wa,HW1,HW2}. Two of its free constants are fixed: flat space has no stress, and $G$ is the measured constant, so terms $m^4g_{ab}$ and $m^2G_{ab}$ do not occur. What remains free is a length $1/\mu$ and two numbers $c_3,c_4$ in front of the tensors obtained by variation of $\int R^2$ and $\int\Ric^2$. They may differ from field to field, and in a scheme that is analytic in $m^2$ they contain logarithms of $m/\mu$ for heavy fields; in \eqref{eps} the largest values are meant. We put
+Each of the $n$ free scalar fields satisfies $\Box\phi=m^2\phi$ with its own mass $m\ge0$ and is in a stationary Hadamard state: its two-point function depends on $t-t'$ only and has the usual short-distance form. $T^\cl$ is any symmetric, conserved tensor that does not depend on $t$ and obeys the dominant energy condition; it may carry momentum, and it may vanish. $\langle T_{ab}\rangle$ is any locally covariant, conserved Hadamard renormalisation \cite{Wa,HW1,HW2}. Two of its free constants are fixed: flat space has no stress, and $G$ is the measured constant, so terms $m^4g_{ab}$ and $m^2G_{ab}$ do not occur. What remains free is a length $1/\mu$ and two numbers $c_3,c_4$ in front of the tensors obtained by variation of $\int R^2$ and $\int\Ric^2$. They may differ from field to field, and in a scheme that is analytic in $m^2$ they contain logarithms of $m/\mu$ for heavy fields; in \eqref{eps} the largest values are meant. We put
 \begin{equation}\label{eps}
-\beta=1+|\log\mu L|+|c_3|+|c_4|,\qquad \eps_L=n\beta\,\lP^2/L^2 .
+\Theta=1+|\log\mu L|+|c_3|+|c_4|,\qquad \eps_L=n\Theta\,\lP^2/L^2 .
 \end{equation}
-In a static spacetime each field has a ground state (Lemma~\ref{gs}). We split $\langle T_{ab}\rangle=\langle T_{ab}\rangle_0+T^\st_{ab}$ into the part of the ground state and the rest, and write $\rho=T_{ab}e^ae^b$, $e=N^{-1}\partial_t$, for energy densities and $S_{ij}$, $S=h^{ij}S_{ij}$ for the spatial part. The index \emph{vac} refers to the sum of all ground state parts, and
+As $\partial_t$ is timelike, each field has a ground state (Lemma~\ref{gs}). We split $\langle T_{ab}\rangle=\langle T_{ab}\rangle_0+T^\st_{ab}$ into the part of the ground state and the rest, and write
+$$\rho=T_{ab}e^ae^b,\qquad J_i=-T_{ab}e^a(\partial_i)^b,\qquad S_{ij}=T_{ij},\quad S=h^{ij}S_{ij}$$
+for energy density, momentum density and stresses. The index \emph{vac} refers to the sum of all ground state parts, and
 \begin{equation}\label{rhom}
 \rho_m=\rho^\cl+\rho^\st,\qquad m_0=\int\rho_m\sqrt h\,d^3x .
 \end{equation}
 
 \smallskip\noindent\textbf{The class $\cB(\Lambda,L)$.} Let $\Lambda\ge1$, $L>0$. The metric is smooth and satisfies
 \begin{itemize}\setlength{\itemsep}{0pt}
-\item[(B1)] $\Lambda^{-1}\le N\le\Lambda$ and $\Lambda^{-1}\delta\le h\le\Lambda\delta$ in one global coordinate system of $\R^3$;
+\item[(B1)] $\Lambda^{-1}\le N\le\Lambda$, $\Lambda^{-1}\delta\le h\le\Lambda\delta$ and $|\beta|_h\le(1-\Lambda^{-1})N$ in one global coordinate system of $\R^3$;
 \item[(B2)] $|\partial^jU|\le\Lambda L^{-j}$ for $1\le j\le9$, and $\partial^jH=O(r^{-1-j})$ at infinity for $0\le j\le9$;
 \item[(B3)] $L^{2j-2}\int|\partial^jU|^2d^3x\le\Lambda\bigl(\int|\partial U|^2d^3x+G\,m_0\bigr)$ for $2\le j\le9$.
 \end{itemize}
-The constants in the $O$ of (B2) do not enter any bound. (B3) is a condition only on ripples far below $L$, see Section~\ref{rem}. The number nine is what the proof uses; we did not try to lower it. $M$ is the ADM mass of the slice.
+Since $g(\partial_t,\partial_t)=-(N^2-|\beta|_h^2)$, the last condition in (B1) says that $\partial_t$ is timelike with a margin. The constants in the $O$ of (B2) do not enter any bound. (B3) is a condition only on ripples far below $L$, see Section~\ref{rem}. The number nine is what the proof uses; we did not try to lower it. $M$ is the ADM mass of the slice.
 
 \smallskip\noindent\textbf{The class $\cK(\Lambda,L)$.} The metric is smooth, $h=u^4k$ on $\R^3$ with $u>0$, and
 \begin{itemize}\setlength{\itemsep}{0pt}
-\item[(K1)] $k$ has scalar curvature zero, and the coordinates are harmonic for $k$: $\partial_i(\sqrt k\,k^{ij})=0$;
-\item[(K2)] (B1) to (B3) hold for $V:=(N,u,k)$ in place of $U$, with $\Lambda^{-1}\le u\le\Lambda$, $\Lambda^{-1}\delta\le k\le\Lambda\delta$ and $V\to(1,1,\delta)$.
+\item[(K1)] the slices are maximal, $\partial_i(\sqrt h\,\beta^i)=0$; $k$ has scalar curvature zero; and the coordinates are harmonic for $k$: $\partial_i(\sqrt k\,k^{ij})=0$;
+\item[(K2)] (B1) to (B3) hold for $V:=(N,\beta,u,k)$ in place of $U$, with $\Lambda^{-1}\le u\le\Lambda$, $\Lambda^{-1}\delta\le k\le\Lambda\delta$ and $V\to(1,0,1,\delta)$.
 \end{itemize}
-Then $U=(N,u^4k)$ satisfies (B1) and (B2) with a constant that depends on $\Lambda$ only. The splitting is unique: for two of them $u'=u/w$, $k'=w^4k$, and $R(k)=R(k')=0$ gives $\Delta_kw=0$ and $w=1$. It exists if $R_h\ge0$, by Schoen and Yau \cite{SY1}: $1/u$ solves $\Delta_h(1/u)=\frac18R_h/u$. Here $R_h=16\pi G\rho$ contains the vacuum density, which is negative in places, so existence is part of the hypothesis. We write $M(k)$ for the ADM mass of $k$. By the positive mass theorem $M(k)\ge0$, and $M(k)=0$ only if $k$ is flat.
+Then $U=(N,\beta,u^4k)$ satisfies (B1) and (B2) with a constant that depends on $\Lambda$ only. For a given slice the splitting is unique: for two of them $u'=u/w$, $k'=w^4k$, and $R(k)=R(k')=0$ gives $\Delta_kw=0$ and $w=1$. It exists if $R_h\ge0$, by Schoen and Yau \cite{SY1}: $1/u$ solves $\Delta_h(1/u)=\frac18R_h/u$. Here $R_h=16\pi G\rho+|K|^2$ contains the vacuum density, which is negative in places, so existence is part of the hypothesis. We write $M(k)$ for the ADM mass of $k$. By the positive mass theorem $M(k)\ge0$, and $M(k)=0$ only if $k$ is flat; in the class $\cK$ this also follows from \eqref{lev}.
 
 \subsection{Results}
-\begin{theorem}[bodies of any strength]\label{T1}
-For every $\Lambda$ there is a constant $C=C(\Lambda)$, independent of the size of the body and of the masses of the fields, with the following property. Let $g=-N^2dt^2+u^4k$ be in $\cK(\Lambda,L)$ and solve \eqref{SCE}, and let $C\eps_L\le\half$. Then
-\begin{equation}\label{main}
-|M-M(k)-m_*|\le C\eps_L\,m_*,\qquad m_*=\int\rho_m\,u^5\sqrt k\,d^3x\ \ge0,\qquad 0\le M(k)\le C\,m_* ,
+\begin{theorem}[bodies of any strength, at rest or rotating]\label{T1}
+For every $\Lambda$ there is a constant $C=C(\Lambda)$, independent of the size of the body and of the masses of the fields, with the following property. Let $g$ be in $\cK(\Lambda,L)$ and solve \eqref{SCE}, and let $C\eps_L\le\half$. Put
+\begin{equation}
+m_*=\int\rho_m\,u^5\sqrt k\,d^3x\ \ge0,\qquad m_K=\frac1{16\pi G}\int|K|_h^2\,u^5\sqrt k\,d^3x\ \ge0 .
 \end{equation}
-and $\int(|\partial N|^2+|\partial u|^2+|\partial k|^2)\,d^3x\le C\,G\,m_*$. So $M\ge\half m_*\ge0$, and $M=0$ only if the metric is flat.
+Then
+\begin{equation}\label{main}
+|M-M(k)-m_K-m_*|\le C\eps_L\,m_*,\qquad M(k)\ge0,\qquad M(k)+m_K\le C\,m_* ,
+\end{equation}
+and $\int(|\partial N|^2+|\partial\beta|^2+|\partial u|^2+|\partial k|^2)\,d^3x\le C\,G\,m_*$. So $M\ge\half m_*\ge0$, and $M=0$ only if spacetime is flat.
 \end{theorem}
-In general $M(k)$ is not small. So $m_*$ is a lower comparison value for the mass and not an approximation. $M(k)$ is caused by the stresses of the matter and by the field itself, see \eqref{Rk}.
+For static bodies, $\beta=0$, one has $m_K=0$. In general $M(k)$ and $m_K$ are not small. So $m_*$ is a lower comparison value for the mass and not an approximation. $M(k)$ is caused by the stresses of the matter and by the field itself, see \eqref{Rk}, and $m_K$ by its motion, see \eqref{Kpay}. The total momentum of the slices is zero (Lemma~\ref{inf}), so $M$ is the mass in the rest frame.
 
 \begin{corollary}[conformally flat space]\label{C1}
-Let $g=-N^2dt^2+u^4\delta$ be in $\cB(\Lambda,L)$ and solve \eqref{SCE}, and let $C\eps_L\le\half$. Then $|M-m_*|\le C\eps_L\,m_*$ with $m_*=\int\rho_m\,u^5\,d^3x\ge0$. So $M\ge\half m_*\ge0$, and $M=0$ only if the metric is flat.
+Let the space metric in Theorem~\ref{T1} be $h=u^4\delta$. Then $|M-m_K-m_*|\le C\eps_L\,m_*$ with $m_*=\int\rho_m\,u^5\,d^3x$. If the body is static, it suffices that $g=-N^2dt^2+u^4\delta$ is in $\cB(\Lambda,L)$, solves \eqref{SCE} and $C\eps_L\le\half$; then $|M-m_*|\le C\eps_L\,m_*$.
 \end{corollary}
-This is the case $k=\delta$, $M(k)=0$; (B1) to (B3) for $(N,h)$ and for $(N,u,\delta)$ are the same up to the constant. Every spherically symmetric metric $d\ell^2+r(\ell)^2d\Omega^2$ on $\R^3$ is of the form $u^4\delta$ with a global isotropic radius $x$, $\log x=\int d\ell/r$; the area radius need not be monotone. So the corollary covers every spherically symmetric body for which (B1) to (B3) hold in these coordinates.
+This is the case $k=\delta$, $M(k)=0$; for static metrics (B1) to (B3) for $(N,h)$ and for $(N,u,\delta)$ are the same up to the constant. Every spherically symmetric metric $d\ell^2+r(\ell)^2d\Omega^2$ on $\R^3$ is of the form $u^4\delta$ with a global isotropic radius $x$, $\log x=\int d\ell/r$; the area radius need not be monotone. So the corollary covers every static, spherically symmetric body for which (B1) to (B3) hold in these coordinates.
 
-\begin{theorem}[weak fields, any shape]\label{T2}
-For every $\Lambda$ there are $e_0>0$ and $C$ such that: if $g$ is in $\cB(\Lambda,L)$ in coordinates that are harmonic for the four-dimensional metric, $\partial_i(N\sqrt h\,h^{ij})=0$, solves \eqref{SCE}, $\sup|H|\le e\le e_0$ and $C(e+\eps_L)\le\half$, then
+\begin{theorem}[weak static fields, any shape]\label{T2}
+For every $\Lambda$ there are $e_0>0$ and $C$ such that: if $g$ is static, $\beta=0$, and in $\cB(\Lambda,L)$ in coordinates that are harmonic for the four-dimensional metric, $\partial_i(N\sqrt h\,h^{ij})=0$, solves \eqref{SCE}, $\sup|H|\le e\le e_0$ and $C(e+\eps_L)\le\half$, then
 \begin{equation}
 M\ \ge\ (1-Ce-C\eps_L)\int\rho_m\det h\;d^3x\ \ge0,
 \end{equation}
@@ -94,7 +105,7 @@ and $M=0$ only if the metric is flat.
 \end{theorem}
 
 \begin{corollary}\label{Co}
-If $T^\cl=0$ and all fields are in their ground states, then under the hypotheses of Theorem~\ref{T1} or \ref{T2} the metric is flat. The same is true under the hypotheses of Proposition~\ref{other}, for fields of any strength in two other systems of coordinates.
+If $T^\cl=0$ and all fields are in their ground states, then under the hypotheses of Theorem~\ref{T1} or \ref{T2} the metric is flat. The same is true under the hypotheses of Proposition~\ref{other}, for static fields of any strength in two other systems of coordinates.
 \end{corollary}
 
 \begin{theorem}[examples: the metric is chosen, the matter is read off]\label{T3}
@@ -103,7 +114,7 @@ If $T^\cl=0$ and all fields are in their ground states, then under the hypothese
 &u=1+f,\quad N=\frac{1-f}{1+f},\quad f=f_0/s,\quad 0<f_0<\tfrac34,\label{Bu}\\
 &u^2=U_0,\quad N=1/U_0,\quad U_0=1+a/s,\quad a>0.\label{MP}
 \end{align}
-There is a $C$, depending on $f_0$ or on $a$ only, such that for $b^2\ge C\,n\beta\,\lP^2$ (with $L=b$ in \eqref{eps}) the tensor $T^\cl:=G_{ab}/8\pi G-\sum_i\langle T_{ab}\rangle_{0,i}$ is smooth, static, conserved and obeys the dominant energy condition. So, with this $T^\cl$, these metrics are exact solutions of \eqref{SCE} with all fields in the ground state, and they lie in $\cB(\Lambda,b)$ with $\Lambda$ independent of $b$. For \eqref{Bu} with $f_0=\half$ the largest value of $2Gm(r)/r$, with the mass function $m(r)$ at area radius $r$, is $0.512$; for \eqref{MP} it tends to $1$ as $a\to\infty$.
+There is a $C$, depending on $f_0$ or on $a$ only, such that for $b^2\ge C\,n\Theta\,\lP^2$ (with $L=b$ in \eqref{eps}) the tensor $T^\cl:=G_{ab}/8\pi G-\sum_i\langle T_{ab}\rangle_{0,i}$ is smooth, static, conserved and obeys the dominant energy condition. So, with this $T^\cl$, these metrics are exact solutions of \eqref{SCE} with all fields in the ground state, and they lie in $\cB(\Lambda,b)$ with $\Lambda$ independent of $b$. For \eqref{Bu} with $f_0=\half$ the largest value of $2Gm(r)/r$, with the mass function $m(r)$ at area radius $r$, is $0.512$; for \eqref{MP} it tends to $1$ as $a\to\infty$.
 
 (b) The same holds, with $C$ and $\Lambda$ depending on $a_i$, $z_i$, for any number of lumps in any arrangement:
 \begin{equation}\label{many}
@@ -115,35 +126,48 @@ h=U_0^2\delta,\qquad N=1/U_0,\qquad U_0=1+\sum_{i=1}^pa_i/s_i,\quad s_i=\sqrt{1+
 h=U_0^2\,\bigl(\delta+\eta\,\psi(x/b)\,dx^1\otimes dx^1\bigr),\qquad N=1/U_0 ,
 \end{equation}
 where $C$ and $\Lambda$ depend also on $\psi$, $\eta$: in harmonic coordinates of its scalar-flat part, the metric is in $\cK(\Lambda,b)$. Space is not conformally flat, and $M(k)>0$.
-\end{theorem}
-The bodies in (b) and (c) can be far from round. But the spaces in (b) are conformally flat, so that Corollary~\ref{C1} suffices for them, and those in (c) are small deformations of conformally flat ones; $\eta_0$ is not computed. We give no example that is far from conformally flat.
 
-\smallskip The metrics \eqref{Bu} are the fluid stars of Buchdahl \cite{Bu}, and \eqref{MP} describes extremal charged dust, after Majumdar \cite{Ma} and Papapetrou \cite{Pa}, in \eqref{many} with several centres. In Theorem~\ref{T3} the \emph{metric} is given and the matter is read off from the equation. This is not circular, because the ground state and its stress depend on the metric only. What has to be proved is the dominant energy condition far out, where the vacuum stress and the density of the fluid or dust decrease at the same rate $|x|^{-5}$ (Lemma~\ref{point}). $T^\cl$ differs slightly from the stress tensor of the fluid or of the dust with its electric field. It is the stress tensor of an anisotropic body that fills all of space, and we do not derive it from an action or an equation of state. Only the charged bodies come close to $2Gm/r=1$. For \eqref{Bu} the largest value stays below $0.66$, and at the surface of an uncharged fluid ball with isotropic pressure and a density that decreases outwards it is below $8/9$ \cite{Bu1}. Whether solutions exist for a given kind of matter, or for a body with a surface and no classical matter outside, is a different question, and we do not treat it.
+(d) (rotating bodies) Let $\mathsf a\in\R^3$, $\mathsf a\ne0$, and $s=\sqrt{1+|x|^2/b^2}$. There is $\eta_0>0$, depending on $\mathsf a$, $a_i$, $z_i$, such that for $0<|\eta|\le\eta_0$ the same holds for the metric \eqref{metric} with
+\begin{equation}\label{rot}
+h=U_0^2\delta,\qquad N=1/U_0,\qquad \beta=\eta\,U_0^{-3}\;b\operatorname{curl}(\mathsf a/s),
+\end{equation}
+with $U_0$ from \eqref{many}; $T^\cl$ is stationary and carries momentum, $C$ and $\Lambda$ do not depend on $\eta$, and the metric is in $\cK(\Lambda,b)$ with $k=\delta$. The total angular momentum is $-\eta\,b^2\,\mathsf a/2G\ne0$, so the metric is not static.
+\end{theorem}
+The bodies in (b), (c) and (d) can be far from round. But the spaces in (b) and (d) are conformally flat, so that Corollary~\ref{C1} suffices for them, and those in (c) are small deformations of conformally flat ones. The rotation in (d) is slow, and the numbers $\eta_0$ are not computed. We give no example that is far from conformally flat or rotates fast.
+
+\smallskip The metrics \eqref{Bu} are the fluid stars of Buchdahl \cite{Bu}, and \eqref{MP} describes extremal charged dust, after Majumdar \cite{Ma} and Papapetrou \cite{Pa}, in \eqref{many} with several centres. The shift in \eqref{rot} is that of a slowly rotating body far away. In Theorem~\ref{T3} the \emph{metric} is given and the matter is read off from the equation. This is not circular, because the ground state and its stress depend on the metric only. What has to be proved is the dominant energy condition far out, where the vacuum stress and the density of the fluid or dust decrease at the same rate $|x|^{-5}$ (Lemma~\ref{point}). $T^\cl$ differs slightly from the stress tensor of the fluid or of the dust with its electric field. It is the stress tensor of an anisotropic body that fills all of space, and we do not derive it from an action or an equation of state. Only the charged bodies come close to $2Gm/r=1$. For \eqref{Bu} the largest value stays below $0.66$, and at the surface of an uncharged fluid ball with isotropic pressure and a density that decreases outwards it is below $8/9$ \cite{Bu1}. So the examples are examples of the theorem, and not models of stars. Whether solutions exist for a given kind of matter, or for a body with a surface and no classical matter outside, is a different question, and we do not treat it.
 
 \subsection{Why it is true}\label{why}
-The argument has three parts.
+The argument has four parts.
 
-\emph{Quanta have positive energy, relative to the ground state.} For minimal coupling the difference between any stationary state and the ground state obeys the dominant energy condition at every point (Lemma~\ref{state}). So quanta behave like classical matter, and only the vacuum part needs care.
+\emph{Quanta have positive energy, relative to the ground state.} For minimal coupling the difference between any stationary state and the ground state obeys the dominant energy condition at every point (Lemma~\ref{state}), also around a rotating body. So quanta behave like classical matter, and only the vacuum part needs care. Here it is used that there is no ergoregion: with one there is in general no state of lowest energy, and waves of negative energy can grow \cite{Fr,Mo}.
 
-\emph{The vacuum has no charge at first order.} The vacuum energy density does not vanish outside a body. For weak fields and a massless field it is $\hbar GM/(40\pi^2r^5)$ there, and the trace of its pressures is $-4$ times this value, so the dominant energy condition fails, with no classical matter nearby to compensate. But the \emph{total} energy of the ground state, $\hbar W$ with $W=\half\Tr\sqrt A$ after renormalisation, has no term linear in the field, and all variations of $W$ are controlled in the same way (Proposition~\ref{trace}, Lemma~\ref{Wp}):
+\emph{The vacuum has no charge at first order.} The vacuum energy density does not vanish outside a body. For weak static fields and a massless field it is $\hbar GM/(40\pi^2r^5)$ there, and the trace of its pressures is $-4$ times this value, so the dominant energy condition fails, with no classical matter nearby to compensate. But the \emph{total} energy of the ground state for the time $t$, $\hbar W$, has no term linear in the field, and all variations of $W$ are controlled in the same way (Proposition~\ref{trace}, Lemma~\ref{Wp}):
 \begin{equation}\label{key}
-|W|\le C(\Lambda)\,\beta\,L^{-2}\,Q,\qquad Q=\sum_{j=1}^9L^{2j-2}\int|\partial^jU|^2d^3x .
+|W|\le C(\Lambda)\,\Theta\,L^{-2}\,Q,\qquad Q=\sum_{j=1}^9L^{2j-2}\int|\partial^jU|^2d^3x .
 \end{equation}
+The functional $W$ is computed after a rotation $t=-i\tau$. Around a rotating body the rotated metric is complex. The heat operators stay under control, with a sector in place of the half line, as long as $\partial_t$ is timelike (Lemma~\ref{L0}); ellipticity is lost exactly where an ergoregion begins.
 
-\emph{Matter pays for all curvature.} The mass is $M(k)+\int\rho\,u^5\sqrt k\,d^3x$ and not the energy $\int N\rho\sqrt h\,d^3x$, but the difference of the two integrals is again quadratic in the field. So it is enough to bound $Q$ by the matter. For $N$ and $u$ this follows from their equations, multiplied by $1-N$ and $u-1$. For $k$ one could fear curvature that no matter pays for, as in a gravitational wave. A static field without horizon has none: the static equation expresses the Ricci tensor of space by second derivatives of $N$ and $u$ and by the \emph{stresses} of the matter, see \eqref{Rk}. Integrated with Bochner's formula for the three harmonic coordinates, this gives $Y:=\int(|\partial N|^2+|\partial u|^2+|\partial k|^2)\le CGm_*+C\eps_LY$. So the vacuum contributes at most $C\eps_LY/G\le C'\eps_Lm_*$ to the mass. Without matter and quanta the same inequality reads $Y\le C\eps_LY$, hence $Y=0$. This is an energy identity in the manner of Lichnerowicz's theorem on static vacuum solutions \cite{Li}, and it uses no positive density.
+\emph{Matter pays for all curvature of space.} The mass is $M(k)+\int(\rho+|K|^2/16\pi G)\,u^5\sqrt k\,d^3x$ and not the energy for the time $t$, but the difference of the integrals over the vacuum part is again quadratic in the field. So it is enough to bound $Q$ by the matter. For $N$ and $u$ this follows from their equations, multiplied by $1-N$ and $u-1$. For $k$ one could fear curvature that no matter pays for, as in a gravitational wave. But such curvature pays for itself: in harmonic coordinates the mass $M(k)$ is the integral of a square, see \eqref{lev}, that contains all first derivatives of $k$. And in a stationary field without horizon $M(k)$ is a difference of integrals over the sources, see \eqref{Mk}.
+
+\emph{Matter pays for the rotation.} On maximal slices $|K|^2$ stands beside the energy density with the good sign. The momentum constraint gives $\int N|K|^2=-8\pi G\int\beta^iJ_i$, see \eqref{Kpay}, and $|\beta^iJ_i|\le N\rho$ for matter, because $\partial_t$ is timelike: only moving matter drags space along. Bochner's formula for the vector field $\beta$ then bounds its derivatives.
+
+Together this gives $Y:=\int(|\partial N|^2+|\partial\beta|^2+|\partial u|^2+|\partial k|^2)\le CGm_*+C\eps_LY$. So the vacuum contributes at most $C\eps_LY/G\le C'\eps_Lm_*$ to the mass. Without matter and quanta the same inequality reads $Y\le C\eps_LY$, hence $Y=0$. This is an energy identity in the manner of Lichnerowicz's theorem on stationary vacuum solutions \cite{Li}, and it uses no positive density.
 
 \subsection{Relation to earlier work}
 \emph{Classical theorems.} \cite{SY1,SY2,Wi} assume the dominant energy condition point by point. Penrose, Sorkin and Woolgar \cite{PSW} gave a proof by focusing of light rays and remarked that it ``might allow a generalisation to semi-classical gravity''. We do not use their method.
 
-\emph{Mass and harmonic functions.} The splitting $h=u^4k$ is due to Schoen and Yau \cite{SY1}. Harmonic coordinates were used to study the mass by Bartnik \cite{Ba}, who also describes relations between the mass, the scalar curvature and harmonic maps. Bochner's formula for harmonic coordinates is a standard tool, and we claim nothing for it; what we add in \eqref{key2} is the static equation. The mass formula with the level sets of one harmonic function, which we use in Proposition~\ref{other}, is that of Bray, Kazaras, Khuri and Stern \cite{BKKS}, after Stern \cite{St}; see also Miao \cite{Mi}. There the mass is positive because the scalar curvature is assumed to be non-negative at every point. That the mass equals the flux of the lapse is well known for static metrics that are empty far out; Lemma~\ref{inf} gives a proof that allows for the stress of the vacuum.
+\emph{Mass and harmonic functions.} The splitting $h=u^4k$ is due to Schoen and Yau \cite{SY1}. Harmonic coordinates were used to study the mass by Bartnik \cite{Ba}. The mass formula with the level sets of one harmonic function, on which our bound for $k$ rests, is that of Bray, Kazaras, Khuri and Stern \cite{BKKS}, after Stern \cite{St}; see also Miao \cite{Mi}. We only use it, for the metric $k$. That small mass controls such integrals is also the starting point of work on the stability of the positive mass theorem \cite{KKL,DS}. In these papers the scalar curvature is assumed to be non-negative. That the mass equals the flux of the lapse is well known for stationary metrics that are empty far out; Lemma~\ref{inf} gives a proof that allows for the stress of the vacuum.
 
-\emph{Static solutions without matter.} Classically only flat space is static, regular and without horizon \cite{Li}. Shiromizu and Ohashi \cite{SO} show the same in Einstein--Gauss--Bonnet theory in higher dimensions, for conformally flat slices, positive coupling of the quadratic term and to first order in it. Corollary~\ref{Co} is of this kind, with the nonlocal stress of the vacuum in place of a local quadratic term.
+\emph{Stationary solutions without matter.} Classically, flat space is the only regular, asymptotically flat spacetime without matter whose Killing field is timelike everywhere \cite{Li}; Anderson \cite{An} proved this for all geodesically complete stationary vacuum solutions. Shiromizu, Ohashi and Suzuki \cite{SOS} exclude strictly stationary configurations of form fields and complex scalar fields, and Shiromizu and Ohashi \cite{SO} treat static spacetimes in Einstein--Gauss--Bonnet theory in higher dimensions, for conformally flat slices, positive coupling of the quadratic term and to first order in it. Corollary~\ref{Co} is of this kind, with the nonlocal stress of the vacuum.
 
-\emph{Averaged conditions.} Flanagan and Wald \cite{FW} studied averaged energy along light rays with back reaction, for weak fields and lengths far above the Planck length; the second restriction is also ours. Hafemann, Kontou and Procter \cite{HKP} extend Witten's proof to general initial data whose energy condition holds only in an averaged sense with small constants. For quantum fields they use a quantum energy inequality on curved space, which they state as a conjecture. Our result is much more special, for static metrics only, and in exchange it uses no such inequality: the energy of the ground state is bounded, not assumed.
+\emph{Quantum fields on stationary spacetimes.} Ground states on stationary spacetimes were constructed by Kay \cite{KayB}; Sanders \cite{Sa2} reviews their existence and uniqueness. Wick rotation for a stationary metric, where the rotated metric is complex, was used by G\'erard \cite{Ge} near stationary black holes. What we add is the uniform bound for the vacuum functional and the proof that its variation is the stress tensor. Instability of fields around bodies with an ergoregion and no horizon was found by Friedman \cite{Fr} and proved for scalar waves by Moschidis \cite{Mo}.
 
-\emph{Mirzabekian and Vilkovisky} \cite{MV} state in words that the ADM mass of the mean metric stays positive if the sources obey the dominant energy condition. In their setting the vacuum part of the stress tensor vanishes in the remote past, where the mass can be evaluated. A static body polarises the vacuum at all times, so this argument does not apply to it. The nonlocal effective action and its form factors, which stand behind \eqref{key}, are due to Barvinsky and Vilkovisky \cite{BV1,BV2}.
+\emph{Averaged conditions.} Flanagan and Wald \cite{FW} studied averaged energy along light rays with back reaction, for weak fields and lengths far above the Planck length; the second restriction is also ours. Hafemann, Kontou and Procter \cite{HKP} extend Witten's proof to general initial data whose energy condition holds only in an averaged sense with small constants. For quantum fields they use a quantum energy inequality on curved space, which they state as a conjecture. Our result is much more special, for stationary metrics only, and in exchange it uses no such inequality: the energy of the ground state is bounded, not assumed.
 
-\emph{Static quantum inequalities.} For the energy density, the comparison with the ground state in Lemma~\ref{state} is contained in the static quantum inequalities of Fewster and Teo \cite{FT1,FT2} and of Fewster and Thompson \cite{FTh}, in the limit of long averaging. We add the pressures.
+\emph{Mirzabekian and Vilkovisky} \cite{MV} state in words that the ADM mass of the mean metric stays positive if the sources obey the dominant energy condition. In their setting the vacuum part of the stress tensor vanishes in the remote past, where the mass can be evaluated. A stationary body polarises the vacuum at all times, so this argument does not apply to it. The nonlocal effective action and its form factors, which stand behind \eqref{key}, are due to Barvinsky and Vilkovisky \cite{BV1,BV2}.
+
+\emph{Static quantum inequalities.} For the energy density, the comparison with the ground state in Lemma~\ref{state} is contained in the quantum inequalities of Fewster and Teo \cite{FT1,FT2} for static and of Fewster and Thompson \cite{FTh} for stationary worldlines, in the limit of long averaging. We add the pressures and the momentum density.
 
 \emph{Semiclassical stars.} The vacuum around stars was studied by Satz, Mazzitelli and Alvarez \cite{SMA} and by Marecki \cite{Mar}, who proved bounds for the ground state energy density near compact objects. Stars with back reaction were computed, in approximations for the stress tensor, by Arrechea, Barcel\'o, Carballo-Rubio and Garay \cite{ABCG1,ABCG2} and by Melella and Reyes \cite{MR}. Boson stars as states of quantum fields go back to Ruffini and Bonazzola \cite{RB}; see \cite{Al,SX} and, for Dirac fields, \cite{Ka}. Sanders \cite{Sa} described static solutions on the Einstein universe, and Ju\'arez-Aubry \cite{JA} the initial value problem in static spacetimes.
 
@@ -153,41 +177,55 @@ The argument has three parts.
 The search for earlier work was limited, and we make no claim of priority.
 
 \subsection{What is not shown}
-The constant $C(\Lambda)$ grows without control for deep wells, $\min N\to0$; the ultracompact stars of \cite{ABCG1} close to the horizon limit are not covered uniformly. Nothing is shown for handles and thin circles, for structure below $L$, for spaces whose harmonic coordinates fold over or are distorted by more than a factor $\Lambda$, for rotating or moving bodies, for general initial data, or for other fields. For Dirac fields the stresses of the quanta are not bounded by their energy density point by point, so Lemma~\ref{state} is not available. Nothing is said about stability: Galanda, Meda, Murro, Pinamonti and Schmid \cite{Ga} find that the linearised semiclassical equations around flat space have unstable solutions. All statements here concern static solutions.
+The constant $C(\Lambda)$ grows without control for deep wells, $\min N\to0$, and when $\partial_t$ comes close to a null direction, $|\beta|_h/N\to1$; the ultracompact stars of \cite{ABCG1} close to the horizon limit are not covered uniformly. Nothing is shown for horizons and ergoregions, for handles and thin circles, for structure below $L$, for spaces whose harmonic coordinates fold over or are distorted by more than a factor $\Lambda$, or for other fields. For Dirac fields the stresses of the quanta are not bounded by their energy density point by point, so Lemma~\ref{state} is not available. Theorem~\ref{T2} and Proposition~\ref{other} are for static bodies only. Nothing is shown for systems that change in time; Section~\ref{rem} says why the method stops there. Nothing is said about stability: Galanda, Meda, Murro, Pinamonti and Schmid \cite{Ga} find that the linearised semiclassical equations around flat space have unstable solutions. All theorems here concern stationary solutions.
 
 \section{The ground state and the state part}
-Let $v=N\sqrt h$ and
-\begin{equation}
-A\,f=-\frac{N}{\sqrt h}\,\partial_i\bigl(N\sqrt h\,h^{ij}\partial_jf\bigr)+m^2N^2f\qquad\text{on }\mathcal H=L^2(\R^3,\ N^{-1}\sqrt h\,d^3x).
+Let $v=N\sqrt h=\sqrt{-g}$, and let $p=N^{-1}\sqrt h\,(\partial_t-\beta^i\partial_i)\phi$ be the canonical momentum. The conserved energy for the time $t$ of data $F=(f,p)$ is
+\begin{equation}\label{en}
+E(F)=\half\int\Bigl\{N\bigl(p^2/\sqrt h+\sqrt h\,(|df|_h^2+m^2f^2)\bigr)+2p\,\beta^i\partial_if\Bigr\}d^3x .
 \end{equation}
-The field equation is $\partial_t^2\phi=-A\phi$.
+By (B1) $|2p\,\beta^i\partial_if|\le(1-\Lambda^{-1})N(p^2/\sqrt h+\sqrt h|df|_h^2)$, so $E$ is positive and comparable to its value for $\beta=0$.
 
 \begin{lemma}\label{gs}
-Let (B1) hold and let $H\to0$ at infinity. $A$ is non-negative and essentially self-adjoint on $C_c^\infty(\R^3)$, and $0$ is not an eigenvalue. For every $m\ge0$ the kernel $w_0$ of $\half A^{-1/2}e^{-i\sqrt A(t-t')}$ is a distribution. It is the two-point function of a stationary Hadamard state, the ground state.
+Let (B1) hold and let $H\to0$ at infinity. For every $m\ge0$ there is a stationary Hadamard state with a two-point function of the form $w_0=\int_{(0,\infty)}e^{-iE(t-t')}dw_E(x,x')$ with positive kernels $dw_E$, which has no part at energies $E\le0$. We call it the ground state.
 \end{lemma}
+That there are ground states on stationary spacetimes is known \cite{KayB,Sa2}. We give the proof, because we need this form.
 \begin{proof}
-$(f,Af)=\int(N|df|_h^2+m^2Nf^2)\sqrt h\ge0$. If $A^*f=-f$, then $f$ is smooth, and pairing with $\chi_R^2f$, $\chi_R(x)=\chi(x/R)$, gives $\|\chi_Rf\|^2\le\int N|d\chi_R|^2f^2\sqrt h\le CR^{-2}\|f\|^2\to0$. So $A$ is essentially self-adjoint \cite{Ch}. $Af=0$ gives $df=0$, and a constant in $\mathcal H$ is zero. By Hardy's inequality $A\ge c\,r^{-2}$. The square root is monotone, so $A^{1/2}\ge c'r^{-1}$ and $\|A^{-1/4}f\|^2\le C\int r f^2$; hence $w_0$ is a distribution also for $m=0$. It solves the field equation in both variables, is of positive type, and its antisymmetric part is the one prescribed by the commutation relations.
+Coordinate speeds of causal curves are bounded by (B1), so the slices are Cauchy surfaces. Let $\cE$ be the completion of the space of test data in the norm $(2E)^{1/2}$. The field equation preserves $E$ and has finite propagation speed. So its flow is a group of isometries of $\cE$ that maps test data to test data. On the complexification it is $e^{-i\mathsf ht}$ with a self-adjoint operator $\mathsf h$, and the symplectic form $\sigma(F,F')=\int(fp'-pf')d^3x$ satisfies $\sigma(F,\mathsf hF')=(F,F')_\cE$ up to a factor $\pm i$. By Hardy's inequality
+$$|\sigma(F,F')|\le C\bigl(\|f\|+\|r\,p\|\bigr)\,\|F'\|_\cE$$
+for test data $F$. So $\mathsf hF'=0$ implies $(F,F')_\cE=0$ for all $F$, hence $F'=0$: zero is not an eigenvalue. The same bound says that test data are in the domain of $\mathsf h^{-1}$, hence in that of $|\mathsf h|^{-1/2}$. So $w_0(F,F')=(F,|\mathsf h|^{-1}1_{(0,\infty)}(\mathsf h)F')_\cE$, up to a fixed factor, is finite and continuous on test data, also for $m=0$. It is of positive type and solves the field equation in both variables. Complex conjugation turns $\mathsf h$ into $-\mathsf h$, so the antisymmetric part of $w_0$ is given by $\mathsf h^{-1}$, that is by $\sigma$, as the commutation relations require. By construction only energies $E>0$ occur.
 
-It remains to see the Hadamard property \cite{FNW,SV}. $w_0$ is the boundary value of a function analytic in $t-t'$ in the lower half plane, so its wave front set contains only covectors with $E\ge0$ in the first variable, where $e^{-iE(t-t')}$ has energy $E$. By invariance under time translations the second covector has the opposite energy. By the field equation both covectors are null or zero, so $E=0$ would make both vanish. So $E>0$ throughout, and with the commutator this is the microlocal form of the Hadamard condition, by Radzikowski's theorem \cite{Ra}.
+It remains to see the Hadamard property \cite{FNW,SV}. $w_0$ is the boundary value of a function analytic in $t-t'$ in the lower half plane, so its wave front set contains only covectors with $E\ge0$ in the first variable, where $e^{-iE(t-t')}$ has energy $E$. By invariance under time translations the second covector has the opposite energy. By the field equation both covectors are null or zero. If $E=0$, both are orthogonal to the timelike vector $\partial_t$, hence spacelike or zero, and so both vanish. So $E>0$ throughout, and with the commutator this is the microlocal form of the Hadamard condition, by Radzikowski's theorem \cite{Ra}.
 \end{proof}
+An ergoregion destroys the proof at both places: $E(F)$ takes negative values, and $E=0$ is possible for null covectors.
 
 \begin{lemma}\label{state}
-Let $w$ be the two-point function of a Hadamard state that depends on $t-t'$ only. Then $d=w-w_0$ is smooth, real, symmetric and of positive type, and $T^\st_{ab}$ obeys the dominant energy condition at every point. In particular $\rho_m\ge0$, and $|S(\nu,\nu)|\le\rho_m$ for the matter part and all unit vectors $\nu$.
+Let $w$ be the two-point function of a Hadamard state that depends on $t-t'$ only. Then $d=w-w_0$ is smooth, real, symmetric and of positive type, and $T^\st_{ab}$ obeys the dominant energy condition at every point. In particular $\rho_m\ge0$, and the matter part satisfies $|J_m|_h\le\rho_m$ and $|S_m(\nu,\nu)|\le\rho_m$ for all unit vectors $\nu$.
 \end{lemma}
 \begin{proof}
-$d$ is smooth since both states are Hadamard, and symmetric since the commutators agree. By the theorem of Bochner and Schwartz in the variable $t-t'$ we have $w=\int e^{-iE(t-t')}dw_E(x,x')$ with positive kernels $dw_E$, and the same for $w_0$, which lives on $E>0$. The commutator fixes $dw_E(x,x')-dw_{-E}(x',x)$, which is therefore the same for $w$ and $w_0$. So for $E<0$ we get $d_E=w_E\ge0$; for $E>0$ we get $d_E(x,x')=w_{-E}(x',x)$, the complex conjugate of a positive kernel; at $E=0$ the ground state has no atom, hence the commutator has none, and the atom of $d$ is that of $w$, which is positive. Hence $d$ is of positive type; being symmetric and hermitian it is real.
+$d$ is smooth since both states are Hadamard, and symmetric since the commutators agree. By the theorem of Bochner and Schwartz in the variable $t-t'$ we have $w=\int e^{-iE(t-t')}dw_E(x,x')$ with positive kernels $dw_E$, and the same for $w_0$, which lives on $E>0$ by Lemma~\ref{gs}. The commutator fixes $dw_E(x,x')-dw_{-E}(x',x)$, which is therefore the same for $w$ and $w_0$. So for $E<0$ we get $d_E=w_E\ge0$; for $E>0$ we get $d_E(x,x')=w_{-E}(x',x)$, the complex conjugate of a positive kernel; at $E=0$ the ground state has no atom, hence the commutator has none, and the atom of $d$ is that of $w$, which is positive. Hence $d$ is of positive type; being symmetric and hermitian it is real.
 
 Now $M_{ab}=\partial_a\partial_{b'}d$ and $F=d$ at coincident points are positive semidefinite, as limits of finite differences, and $T^\st_{ab}=M_{ab}-\half g_{ab}(\tr M+m^2F)$. So $T^\st$ is a sum of tensors $V_aV_b-\half g_{ab}(V^2+q)$ with $q\ge0$. In an orthonormal frame such a tensor has energy density $\half(V_0^2+|\vec V|^2+q)$, energy current of length $|V_0||\vec V|$, and stresses $\half(V_0^2+|\vec V|^2-q)$ along $\vec V$ and $\half(V_0^2-|\vec V|^2-q)$ across. All are bounded by the density.
 \end{proof}
-Stationary states other than the ground state exist with finite mass only if $m>0$, as in boson stars, or in the trivial form $w_0+$ const for $m=0$, which has no stress. This is not used.
 
 \section{The vacuum energy and the stress tensor}\label{sec:W}
 \subsection{The functional $W$}
-Let $a^{ij}=vh^{ij}$, $c=N^{-2}$, and for a frequency $\omega\in\R$
+Let $g^{ij}=h^{ij}-\beta^i\beta^j/N^2$ be the spatial part of the inverse of $g$, and
+$$a^{ij}=v\,g^{ij},\qquad\mathsf b^i=\beta^i/N^2,\qquad c=N^{-2}.$$
+For a frequency $\omega\in\R$ let
 \begin{equation}\label{D}
-D=-v^{-1}\partial_i\,a^{ij}\partial_j+\omega^2c,\qquad \kappa_s(x)=\int\frac{d\omega}{2\pi}\,e^{-sD}(x,x),
+\begin{aligned}
+Df&=-v^{-1}\partial_i(a^{ij}\partial_jf)+\omega\,\bigl[v^{-1}\partial_i(v\,\mathsf b^if)+\mathsf b^i\partial_if\bigr]+\omega^2c\,f,\\
+\kappa_s(x)&=\int\frac{d\omega}{2\pi}\,e^{-sD}(x,x),
+\end{aligned}
 \end{equation}
-where kernels are taken with respect to $d^3y$. If $K_s$ is the heat kernel, with respect to the Riemannian volume, of the Laplacian $\Box_E$ of $g_E=N^2d\tau^2+h$ on $\R^4$, then $\kappa_s(x)=v\,K_s(x,x)$. For $s\to0$ one has $\kappa_s=(4\pi s)^{-2}v\,(1+\tfrac s6R+s^2a_2+O(s^3))$ with
+where kernels are taken with respect to $d^3y$. This is the operator $-\Box$ on functions $e^{i\omega\tau}f(x)$, if one puts $t=-i\tau$. The metric then becomes
+\begin{equation}\label{gE}
+g_E=N^2d\tau^2+h_{ij}(dx^i-i\beta^id\tau)(dx^j-i\beta^jd\tau) .
+\end{equation}
+For $\beta=0$ it is Riemannian, otherwise complex. $D$ always has real coefficients, but it is not symmetric for $\beta\ne0$: its transpose with respect to $v\,d^3x$ is $D$ with $-\omega$ in place of $\omega$. The matrix $a^{ij}$ is positive definite if and only if $\partial_t$ is timelike. If $\Box_E$ is the Laplacian of $g_E$ and $K_s$ its heat kernel with respect to $v\,d\tau d^3x$,
+$$K_s(X,X')=\int\frac{d\omega}{2\pi}\,e^{i\omega(\tau-\tau')}\,e^{-sD}(x,x')\,v(x')^{-1},\qquad X=(\tau,x),$$
+then $\kappa_s(x)=v\,K_s(X,X)$. For $s\to0$ one has $\kappa_s=(4\pi s)^{-2}v\,(1+\tfrac s6R+s^2a_2+O(s^3))$ with the curvature of $g$ and
 \begin{equation}
 a_2=\tfrac1{180}(\Rm^2-\Ric^2)+\tfrac1{72}R^2+\tfrac1{30}\Box R .
 \end{equation}
@@ -196,67 +234,105 @@ Let $\chi\in C_c^\infty$, $\chi=1$ for $|x|\le1$, $\chi=0$ for $|x|\ge2$, and $\
 \theta(s)&=\lim_{R\to\infty}\int\chi_R\,\bigl[\kappa_s-(4\pi s)^{-2}v\,(1+\tfrac s6R)\bigr]d^3x,\qquad c_2=(4\pi)^{-2}\lim_{R\to\infty}\int\chi_R\,v\,a_2\,d^3x,\label{theta}\\
 W&=-\half\int_0^\infty\frac{ds}s\,e^{-sm^2}\bigl[\theta(s)-1_{\{s<\mu^{-2}\}}\,c_2\bigr]+\int v\,(c_3R^2+c_4\Ric^2)\,d^3x .\label{W}
 \end{align}
-The limits exist by Section~\ref{sec:trace}. Since $-\half\int\frac{ds}s\int\frac{d\omega}{2\pi}e^{-s(\omega^2+\lambda)}=\half\sqrt\lambda$ up to an infinite constant, $\hbar W$ is the renormalised value of $\half\Tr\sqrt A$, the energy of the ground state for the time $t$. $\theta$, $c_2$ and $W$ are homogeneous of degree one under $N\to\lambda N$ with a constant $\lambda$ (substitute $\omega\to\lambda\omega$). The definitions make sense for metrics that tend to any constant metric at infinity (Section~\ref{sec:trace}). For a constant $\kappa>0$ the four-dimensional metric of $(N,\kappa h)$ is $\kappa$ times that of $(\kappa^{-1/2}N,h)$, so $\theta[N,\kappa h](s)=\kappa^{-1/2}\,\theta[N,h](s/\kappa)$ and
+The limits exist by Section~\ref{sec:trace}. Formally $\hbar W$ is half the sum of the frequencies of the field, the energy of the ground state for the time $t$; Lemma~\ref{total} makes this precise. The substitution $\omega\to-\omega$ shows that $W$ does not change if $\beta$ is replaced by $-\beta$. A change $t\to t+f(x)$ of the slicing replaces $D$ by $e^{\mp\omega f}De^{\pm\omega f}$ and leaves $\kappa_s$ unchanged, so $W$ depends on $g$ and $\partial_t$ only. $\theta$, $c_2$ and $W$ are homogeneous of degree one under $(N,\beta)\to\lambda(N,\beta)$ with a constant $\lambda>0$ (substitute $\omega\to\lambda\omega$). The definitions make sense for metrics that tend at infinity to any constant metric without shift (Section~\ref{sec:trace}). For a constant $\kappa>0$ the four-dimensional metric of $(N,\beta,\kappa h)$ is $\kappa$ times that of $(\kappa^{-1/2}N,\beta,h)$. So $\theta[N,\beta,\kappa h](s)=\kappa^{-1/2}\,\theta[N,\kappa^{1/2}\beta,h](s/\kappa)$, and
 \begin{equation}\label{kap}
-W[N,\kappa h]=\kappa^{-1/2}\Bigl\{-\half\int_0^\infty\frac{ds}s\,e^{-\kappa sm^2}\bigl[\theta(s)-1_{\{s<1/(\kappa\mu^2)\}}\,c_2\bigr]+\int v\,(c_3R^2+c_4\Ric^2)\,d^3x\Bigr\}.
+W[N,\beta,\kappa h]=\kappa^{-1/2}\Bigl\{-\half\int_0^\infty\frac{ds}s\,e^{-\kappa sm^2}\bigl[\theta(s)-1_{\{s<1/(\kappa\mu^2)\}}\,c_2\bigr]+\int v\,(c_3R^2+c_4\Ric^2)\,d^3x\Bigr\}
 \end{equation}
+with the quantities of $(N,\kappa^{1/2}\beta,h)$ in the braces.
 
 \subsection{The stress tensor is the variation of $W$}
 \begin{proposition}\label{stress}
-Let $W'[\delta N,\delta h]$ be the derivative of $W$. With suitable constants $c_3,c_4$, which depend on the choice of the renormalisation, one has for each field and for all variations with compact support
+Let (B1), (B2) hold and let the slices be maximal. Let $W'[\delta N,\delta\beta,\delta h]$ be the derivative of $W$. With suitable constants $c_3,c_4$, which depend on the choice of the renormalisation, one has for each field and for all variations with compact support
 \begin{equation}\label{var}
-\int\langle\rho\rangle_0\,\delta N\sqrt h\,d^3x-\half\int N\langle S^{ij}\rangle_0\,\delta h_{ij}\sqrt h\,d^3x=\hbar\,W'[\delta N,\delta h].
+\int\Bigl\{\langle\rho\rangle_0\,\delta N-\langle J_i\rangle_0\,\delta\beta^i-\half N\langle S^{ij}\rangle_0\,\delta h_{ij}\Bigr\}\sqrt h\,d^3x=\hbar\,W'[\delta N,\delta\beta,\delta h].
 \end{equation}
 \end{proposition}
 \begin{proof}
-\emph{Step 1: variation of the trace.} Let $\delta g_{ab}$ be the variation of $g_E$. The operator $\Box_E=v^{-1}\partial_a(vg^{ab}\partial_b)$ has the variation $\delta\Box_Ef=-(\delta v/v)\Box_Ef+v^{-1}\partial_a(\delta(vg^{ab})\partial_bf)$. As it has compact support, $\delta\int\kappa_s=s\Tr(\delta\Box_E\,e^{s\Box_E})$, per unit of $\tau$. Integrating by parts, with $\delta v=\half v\,g^{ab}\delta g_{ab}$ and $\delta(vg^{ab})=v(\half g^{ab}g^{cd}-g^{ac}g^{bd})\delta g_{cd}$,
+\emph{Step 1: variation of the trace.} Let $\delta g_{ab}$ be the variation of $g_E$. The operator $\Box_E=v^{-1}\partial_a(vg^{ab}\partial_b)$ has the variation $\delta\Box_Ef=-(\delta v/v)\Box_Ef+v^{-1}\partial_a(\delta(vg^{ab})\partial_bf)$. As it has compact support, $\delta\int\kappa_s=s\Tr(\delta\Box_E\,e^{s\Box_E})$, per unit of $\tau$, also if $\Box_E$ is not symmetric. Integrating by parts, with $\delta v=\half v\,g^{ab}\delta g_{ab}$ and $\delta(vg^{ab})=v(\half g^{ab}g^{cd}-g^{ac}g^{bd})\delta g_{cd}$,
 \begin{equation}\label{ts}
 \delta\!\int\!\kappa_s=s\!\int\! v\,\delta g_{ab}\,t_s^{ab},\qquad t_s^{ab}=\bigl[\partial^a\partial'^bK_s-\half g^{ab}(g_{cd}\,\partial^c\partial'^dK_s+\Box_EK_s)\bigr]_{x=x'} .
 \end{equation}
+Here $t_s^{ab}$ is to be symmetrised in $a,b$, which makes a difference only for $\beta\ne0$.
 For $s\to0$ the kernel and its derivatives have asymptotic expansions, $t_s=s^{-3}(t_0+st_1+s^2t_2)+O(1)$ with local covariant tensors $t_j$, and these are the variations of the terms subtracted in \eqref{theta}. By the second claim of Lemma~\ref{Wp} below, whose proof does not use the present one, derivative and proper-time integral may be exchanged. So $W'=-\half\int v\,\delta g_{ab}\,\tau^{ab}$, where, up to the terms with $c_3,c_4$,
 \begin{equation}\label{tau}
 \tau^{ab}=\int_0^\infty ds\,e^{-sm^2}\bigl[t_s-s^{-3}(t_0+st_1+1_{\{s<\mu^{-2}\}}s^2t_2)\bigr]^{ab}.
 \end{equation}
-The integral converges, since $t_s=O(s^{-2})$ for $s\to\infty$ by \eqref{kernel} and Nash's bound \eqref{nash}.
+The integral converges, since $t_s=O(s^{-2})$ for $s\to\infty$ by Lemma~\ref{ker}; here the slices have to be maximal.
 
-\emph{Step 2: point splitting.} The integral $\mathsf G=\int_0^\infty e^{-sm^2}K_s\,ds$ is the Green function of $-\Box_E+m^2$, that is, the kernel of $\half A^{-1/2}e^{-\sqrt A|\tau-\tau'|}$. Near the diagonal $K_s=K^{\rm loc}_s+O(s^3)$ with $K_s^{\rm loc}=(4\pi s)^{-2}e^{-\sigma/2s}\sum_{j\le4}s^ja_j$, where $\sigma(x,x')$ is half the squared distance and $a_j(x,x')$ are the Hadamard coefficients; the same holds for two derivatives with error $O(s^2)$. The singular part $\int_0^{S}e^{-sm^2}K_s^{\rm loc}ds$ of $\mathsf G$ differs from the Hadamard parametrix $\mathsf H_\ell$, with a length $\ell$ in the logarithm, by a $C^2$ function with local coincidence limits. So $B=\mathsf G-\mathsf H_\ell$ is $C^2$ near the diagonal, and since $\Box_EK_s=\partial_sK_s$,
+\emph{Step 2: point splitting.} The integral $\mathsf G=\int_0^\infty e^{-sm^2}K_s\,ds$ is the Green function of $-\Box_E+m^2$. Half the squared distance and the Hadamard coefficients of a metric have formal power series in $X-X'$ at the diagonal, whose coefficients are universal rational functions of the derivatives of the metric. They make sense for complex metrics. Let $\sigma$ and $a_j$ be the polynomials in $X-X'$ obtained by cutting off these series for $g_E$ at a high order. At $X'=X$ the quadratic part of $2\sigma$ is $g_E$, and for a vector $(\tau,\xi)$
+$$\operatorname{Re}g_E=N^2\tau^2+|\xi|_h^2-|\beta|_h^2\tau^2\ \ge\ c\,(\tau^2+|\xi|^2),$$
+again because $\partial_t$ is timelike. So $\operatorname{Re}\sigma\ge c|X-X'|^2$ near the diagonal, and
+$$K_s^{\rm loc}=(4\pi s)^{-2}e^{-\sigma/2s}\sum_{j\le4}s^ja_j$$
+solves the heat equation up to $O(s^2e^{-c|X-X'|^2/s})$. By Duhamel's formula and Lemma~\ref{ker} $K_s=K^{\rm loc}_s+O(s^3)$ near the diagonal; the same holds for two derivatives with error $O(s^2)$. The singular part $\int_0^{S}e^{-sm^2}K_s^{\rm loc}ds$ of $\mathsf G$ differs from the Hadamard parametrix $\mathsf H_\ell$, formed with the same polynomials and with a length $\ell$ in the logarithm, by a $C^2$ function with local coincidence limits. So $B=\mathsf G-\mathsf H_\ell$ is $C^2$ near the diagonal, and since $\Box_EK_s=\partial_sK_s$,
 \begin{equation}\label{tauB}
 \tau^{ab}=\cT^{ab}[B]+C^{ab},\qquad \cT^{ab}[B]=\bigl[\partial^a\partial'^bB-\half g^{ab}(g_{cd}\,\partial^c\partial'^dB+m^2B)\bigr]_{x=x'},
 \end{equation}
 with a local covariant tensor $C^{ab}$. The left side and $\cT^{ab}[B]$ scale with dimension four if $m$, $\mu$ and $\ell$ are scaled with the metric. So $C^{ab}$ is a combination of $m^4g^{ab}$, $m^2R^{ab}$, $m^2Rg^{ab}$ and of the terms of dimension four in the curvature. The coefficients are functions of $\mu\ell$ and $m\ell$ only; they contain logarithms, and $C^{ab}$ has a limit for $m\to0$.
 
-\emph{Step 3: from Euclidean to Lorentzian signature.} In a static metric geodesics depend on their conserved energy $E$ through $E^2$ only. So $\sigma$ and $a_j$ are smooth functions of $x,x'$ and $(\tau-\tau')^2$, and replacing $(\tau-\tau')^2$ by $-(t-t')^2$ gives their Lorentzian counterparts. Let $B_L=w_0-\mathsf H_\ell$ with the Lorentzian parametrix. It is $C^2$ near the diagonal, by Lemma~\ref{gs}. At $t=t'$, $\tau=\tau'$ and $x\ne x'$ one reads off from $w_0=\half A^{-1/2}e^{-i\sqrt A(t-t')}$ and $\mathsf G=\half A^{-1/2}e^{-\sqrt A|\tau-\tau'|}$ that $w_0=\mathsf G$, $\partial_t\partial_{t'}w_0=\half A^{1/2}=-\partial_\tau\partial_{\tau'}\mathsf G$, that the spatial derivatives agree, and that the mixed derivatives vanish. The same relations hold for the two parametrices. Hence they hold for $B_L$ and $B$, and by continuity for $x'\to x$. So $\cT_{ij}[B]$ is the spatial part of $T_{ab}[B_L]$, and $\cT_{\tau\tau}[B]=-T_{tt}[B_L]=-N^2\rho[B_L]$. With $\delta g_{\tau\tau}=2N\delta N$ this turns $-\half v\,\delta g_{ab}\cT^{ab}[B]$ into $\rho[B_L]\,\delta N\sqrt h-\half NS^{ij}[B_L]\,\delta h_{ij}\sqrt h$. The same substitution applies to $C^{ab}$. So $\hbar W'$ equals the left side of \eqref{var} for the prescription $\hbar(T_{ab}[w_0-\mathsf H_\ell]+C_{ab})$.
+\emph{Step 3: back to Lorentzian signature.} First we identify $\mathsf G$. Let $G(\tau)$ be the value of $w_0(x,x')$ at $t-t'=-i\tau$ for $\tau>0$, and that of $w_0(x',x)$ at $t'-t=i\tau$ for $\tau<0$. With $C_E=w_E(x,x')$ for $E>0$ and $C_E=-w_{-E}(x',x)$ for $E<0$, the energy decomposition of the commutator, one finds $\int d\tau\,e^{-i\omega\tau}G=\int dC_E\,(E+i\omega)^{-1}$. At $\tau=0$ the function $G$ is continuous and $\partial_\tau G$ jumps by $-N^2/v$ times the delta function, by the commutation relations of $\phi$ with $\phi$ and $p$. So $(D+m^2)\int d\tau\,e^{-i\omega\tau}G=v^{-1}\delta$. For $\omega\ne0$ both $\omega f$ and $df$ are square integrable for a solution of finite energy, and by Lemma~\ref{L0} there is only one, $\int_0^\infty e^{-sm^2}e^{-sD}ds\,v^{-1}$. Hence $G=\mathsf G$, as functions of $\tau-\tau'$.
 
-\emph{Step 4: all prescriptions.} Steps 1 and 2 hold, with the same $C^{ab}$, on every compact Riemannian four-manifold for $m>0$, with $\theta$ replaced by $\Tr e^{s\Box}$ minus the same local terms. There $W$ is invariant under diffeomorphisms, so $\cT^{ab}[B]+C^{ab}$ is divergence free. Now $(-\Box+m^2)B$ is local near the diagonal (we keep enough terms in the parametrix for three derivatives, which does not change $\cT^{ab}[B]$), and therefore $\nabla_a\cT^{ab}[B]$ is a local expression. So $\nabla_aC^{ab}=-\nabla_a\cT^{ab}[B]$ is an identity between expressions that are polynomial in the derivatives of the metric. It holds for all metrics of either signature, and for $m=0$. A renormalisation as in \eqref{SCE} has the form $\hbar(T_{ab}[w_0-\mathsf H_\ell]+C'_{ab})$ with a local covariant $C'_{ab}$ of dimension four and vanishing divergence of the sum. So $C'_{ab}-C_{ab}$ is a conserved local tensor of dimension four, that is, a combination of $m^4g_{ab}$, $m^2G_{ab}$ and the variations of $\int R^2$ and $\int\Ric^2$ \cite{Wa,HW2}. The first two are excluded by the normalisation, the others change $c_3$ and $c_4$.
+Let $B_L=w_0-\mathsf H_\ell$ with the Lorentzian parametrix. It is $C^2$ near the diagonal, by Lemma~\ref{gs}. We approach the diagonal along $t=t'$, $\tau=\tau'$, $x'\to x$ with $x'\ne x$. These points are spacelike separated, so $w_0$ is smooth there, $\mathsf G$ is smooth since $\Box_E$ is elliptic, and $\partial_t^jw_0=(i\partial_\tau)^j\mathsf G$. The formal series of $\sigma$ and $a_j$ for $g$ and $g_E$ go into each other under $\tau=it$, because they are determined by the same recursions. So the same relation holds for the two parametrices, up to terms that vanish for $x'\to x$, since on these points the true functions differ from the polynomials by a high power of $|x-x'|$. Hence $\cT_{ab}[B]$ is $T_{ab}[B_L]$ transformed as a tensor: $\cT_{\tau\tau}=-T_{tt}$, $\cT_{\tau i}=-iT_{ti}$, $\cT_{ij}=T_{ij}$. The contraction with $\delta g_{ab}$ and the density $v$ are the same in both descriptions, and for every symmetric tensor
+\begin{equation}\label{ptw}
+\half N\,T^{ab}\delta g_{ab}=-\rho\,\delta N+J_i\,\delta\beta^i+\half N\,S^{ij}\delta h_{ij} .
+\end{equation}
+So $-\half v\,\delta g_{ab}\cT^{ab}[B]$ is the integrand of \eqref{var}, formed with $B_L$. The same substitution applies to $C^{ab}$. So $\hbar W'$ equals the left side of \eqref{var} for the prescription $\hbar(T_{ab}[w_0-\mathsf H_\ell]+C_{ab})$.
+
+\emph{Step 4: all prescriptions.} Steps 1 and 2 hold, with the same $C^{ab}$, on every compact Riemannian four-manifold for $m>0$, with $\theta$ replaced by $\Tr e^{s\Box}$ minus the same local terms. There $W$ is invariant under diffeomorphisms, so $\cT^{ab}[B]+C^{ab}$ is divergence free. Now $(-\Box+m^2)B$ is local near the diagonal (we keep enough terms in the parametrix for three derivatives, which does not change $\cT^{ab}[B]$), and therefore $\nabla_a\cT^{ab}[B]$ is a local expression. So $\nabla_aC^{ab}=-\nabla_a\cT^{ab}[B]$ is an identity between expressions that are polynomial in the derivatives of the metric. It holds for all metrics, of either signature or complex, and for $m=0$. A renormalisation as in \eqref{SCE} has the form $\hbar(T_{ab}[w_0-\mathsf H_\ell]+C'_{ab})$ with a local covariant $C'_{ab}$ of dimension four and vanishing divergence of the sum. So $C'_{ab}-C_{ab}$ is a conserved local tensor of dimension four, that is, a combination of $m^4g_{ab}$, $m^2G_{ab}$ and the variations of $\int R^2$ and $\int\Ric^2$ \cite{Wa,HW2}. Terms with the volume form have to be considered too. In static metrics they do not change $\rho$ and $S_{ij}$, but otherwise they may. Symmetric ones of dimension four are, by the Bianchi identities, the combinations of $g_{ab}\,\mathsf C_{cdef}{}^*\mathsf C^{cdef}$ and ${}^*\mathsf C_{acbd}\Ric^{cd}$ with the Weyl tensor $\mathsf C$. None of them is conserved: on Ricci-flat metrics only the first one is left, and its divergence is a gradient that does not vanish in general; at a point with $\Ric=0$ the divergence of the second one is ${}^*\mathsf C_{acbd}\nabla^a\Ric^{cd}$, which does not vanish in general either. The terms with $m$ are excluded by the normalisation, the others change $c_3$ and $c_4$.
 \end{proof}
-The signs can be checked with a particle of mass $m_1$ at rest, for which $E=m_1N$ and $\delta E=m_1\delta N$.
+The signs can be checked with a particle at a point, which has $E=N\epsilon-\beta^ip_i$ with its energy $\epsilon$ and momentum $p_i$ in the frame of the slices.
 
 \section{Heat kernels with rough and with complex coefficients}\label{sec:heat}
-We need analyticity in the metric, hence complex coefficients. For $\Lambda\ge1$ let $\cU(\Lambda)$ be the set of $U=(N,h)$ on $\R^3$, with complex values, such that $\operatorname{Re}U$ satisfies (B1), $|\operatorname{Im}U|\le\delta_0$ and $|\partial U|\le\Lambda L^{-1}$, $|\partial^2U|\le\Lambda L^{-2}$. Here $\delta_0=\delta_0(\Lambda)$ is so small that for all $\xi\in\C^3$ the numbers $a^{ij}\xi_i\bar\xi_j$, $v$ and $cv$ lie in the sector $|\arg|\le\pi/16$, with real part $\ge c_\Lambda|\xi|^2$, resp.\ $\ge c_\Lambda$. $C,c>0$ denote constants depending on $\Lambda$ only. $T_r=e^{-rD}$, and $\|\cdot\|$ is the norm of $L^2(\R^3,d^3y)$ and of operators on it.
+We need analyticity in the metric, hence complex coefficients. For $\Lambda\ge1$ let $\cU(\Lambda)$ be the set of $U=(N,\beta,h)$ on $\R^3$, with complex values, such that $\operatorname{Re}U$ satisfies (B1), $|\operatorname{Im}U|\le\delta_0$ and $|\partial U|\le\Lambda L^{-1}$, $|\partial^2U|\le\Lambda L^{-2}$, with the small number $\delta_0=\delta_0(\Lambda)$ of the next lemma. $C,c>0$ denote constants depending on $\Lambda$ only. $T_r=e^{-rD}$, and $\|\cdot\|$ is the norm of $L^2(\R^3,d^3y)$ and of operators on it.
+
+\begin{lemma}[the sector]\label{L0}
+There are $\delta_0>0$ and an angle $\vartheta<\pi/2$, depending on $\Lambda$ only, such that for $U\in\cU(\Lambda)$, $\omega\in\R$ and all $f$ with $f,\partial f\in L^2$ the form
+\begin{equation}\label{form}
+\mathfrak a(f)=\int v\bar f\,Df\,d^3y=\int a^{ij}\partial_if\,\partial_j\bar f+\omega^2\!\int cv\,|f|^2+\omega\int v\,\mathsf b^i\,(\bar f\,\partial_if-f\,\partial_i\bar f)
+\end{equation}
+satisfies $|\arg\mathfrak a(f)|\le\vartheta$ and $\operatorname{Re}\mathfrak a(f)\ge c\,(\|\partial f\|^2+\omega^2\|f\|^2)$, and $|\arg v|\le\frac14(\frac\pi2-\vartheta)$.
+\end{lemma}
+\begin{proof}
+Let $U$ be real, and at a point let $q=|\beta|_h/N\le1-\Lambda^{-1}$. Let $X$ be the length of the component of $df$ in the direction of $\beta$, $X'$ that of the rest, and $Z=|\omega f|/N$. The integrand is $v$ times a number with real part $X'^2+(1-q^2)X^2+Z^2$ and with imaginary part at most $2qXZ$ in absolute value. Now
+\begin{equation}\label{sect}
+2qXZ\le\frac q{\sqrt{1-q^2}}\,\bigl[(1-q^2)X^2+Z^2\bigr],
+\end{equation}
+so the number lies in the sector $|\arg|\le\arcsin q$, and so does the integral, for $q$ replaced by its supremum. If $U$ is changed by at most $\delta_0$, then $\mathfrak a(f)$ changes by at most $C\delta_0(\|\partial f\|^2+\omega^2\|f\|^2)$.
+\end{proof}
+The bound \eqref{sect} is sharp. For $q\to1$ the angle tends to $\pi/2$ and $a^{ij}$ degenerates.
 
 \begin{lemma}\label{L2}
-There is $c_0>0$ with, for $r>0$,
+There is $c_0>0$ with, for $U\in\cU(\Lambda)$ and $r>0$,
 \begin{equation}\label{res}
 \|T_r\|,\ r\|DT_r\|,\ r^{1/2}\|\partial T_r\|,\ r^{1/2}\|T_rv^{-1}\partial\|,\ r\|\partial T_rv^{-1}\partial\|\ \le\ C\,e^{-c_0\omega^2r}.
 \end{equation}
-This uses only (B1) for the real part and the smallness of the imaginary part, no derivatives of $U$. For real $U$ moreover
+This uses only (B1) for the real part and the smallness of the imaginary part, no derivatives of $U$. Let moreover $U$ be real and the slices be maximal, and let (B2) hold. Then
 \begin{equation}\label{nash}
-\|T_r\|_{L^1\to L^2}+\|T_r\|_{L^2\to L^\infty}\le C\,r^{-3/4}e^{-c_0\omega^2r}.
+\|T_r\|_{L^1\to L^2}+\|T_r\|_{L^2\to L^\infty}\le C'\,r^{-3/4}e^{-c_0\omega^2r}\qquad(r\ge L^2),
 \end{equation}
+where $C'$ depends on $U$. If $L=1$ and $|\partial^jH|\le\Lambda(1+r)^{-1-j}$ for $j\le2$, then $C'$ depends on $\Lambda$ only, and it is the same for all metrics $y\mapsto U(x_0+\varrho y)$ with $x_0\in\R^3$, $\varrho\ge1$.
 \end{lemma}
 \begin{proof}
-Let $(D+\zeta)f=p$, $|\arg\zeta|\le3\pi/4$. Multiply by $v\bar f$ and integrate: $\int a\,\partial f\,\partial\bar f+\omega^2\int cv|f|^2+\zeta\int v|f|^2=\int vp\bar f$. The arguments of the third term and of the sum of the first two differ by at most $\frac{3\pi}4+\frac\pi8<\pi$, so there is no cancellation: $\|\partial f\|^2+(\omega^2+|\zeta|)\|f\|^2\le C|\int vp\bar f|$. For $p=v^{-1}\partial p_1$ the right side is at most $C\|p_1\|\|\partial f\|$. So $(D+\zeta)^{-1}$, $\partial(D+\zeta)^{-1}$ and $(D+\zeta)^{-1}v^{-1}\partial$ have norms at most $C(\omega^2+|\zeta|)^{-1}$, $C(\omega^2+|\zeta|)^{-1/2}$ and $C(\omega^2+|\zeta|)^{-1/2}$. The same holds for $D-c_0\omega^2$ with a small $c_0$. The contour integral for the semigroup gives the first four bounds, and $T_r=T_{r/2}T_{r/2}$ gives the last. \eqref{nash} is Nash's inequality for real, uniformly elliptic coefficients and the measure $v\,d^3y$ \cite{Na,Da}.
+Let $(D+\zeta)f=p$, $|\arg\zeta|\le\frac\pi2+\frac14(\frac\pi2-\vartheta)$. Multiply by $v\bar f$ and integrate: $\mathfrak a(f)+\zeta\int v|f|^2=\int vp\bar f$. By Lemma~\ref{L0} the arguments of the two terms on the left differ by at most $\vartheta+\frac\pi2+\frac12(\frac\pi2-\vartheta)<\pi$, so there is no cancellation: $\|\partial f\|^2+(\omega^2+|\zeta|)\|f\|^2\le C|\int vp\bar f|$. For $p=v^{-1}\partial p_1$ the right side is at most $C\|p_1\|\|\partial f\|$. So $(D+\zeta)^{-1}$, $\partial(D+\zeta)^{-1}$ and $(D+\zeta)^{-1}v^{-1}\partial$ have norms at most $C(\omega^2+|\zeta|)^{-1}$, $C(\omega^2+|\zeta|)^{-1/2}$ and $C(\omega^2+|\zeta|)^{-1/2}$. The same holds for $D-c_0\omega^2$ with a small $c_0$. As $\zeta$ may leave the right half plane, the contour integral for the semigroup gives the first four bounds, and $T_r=T_{r/2}T_{r/2}$ gives the last.
+
+\emph{\eqref{nash}.} For $\beta=0$ this is Nash's inequality for the measure $v\,d^3y$ \cite{Na,Da}. For $\beta\ne0$ the drift has to be made divergence free first. Let $L=1$. On maximal slices $\partial_i(v\mathsf b^i)=\sqrt h\,\beta^i\partial_iN^{-1}=O(r^{-3})$. The Green function of a uniformly elliptic operator in divergence form is at most $C/|x-y|$, so $\partial_i(a^{ij}\partial_jf)=\partial_i(v\mathsf b^i)$ has a bounded solution $f$, with $\partial f$ bounded. A computation gives
+\begin{equation}\label{conj}
+\begin{aligned}
+e^{-\omega f}De^{\omega f}\,\psi&=-v^{-1}\partial_i(a^{ij}\partial_j\psi)+2\omega\,\mathsf b'^i\partial_i\psi+\omega^2c'\psi,\qquad\partial_i(v\mathsf b'^i)=0,\\
+\mathsf b'^i&=\mathsf b^i-g^{ij}\partial_jf,\qquad c'=c+2\,\mathsf b^i\partial_if-g^{ij}\partial_if\,\partial_jf .
+\end{aligned}
+\end{equation}
+By the maximum principle for this operator $D'$ and for its transpose, which is of the same form, $e^{-rD'}$ has norm at most $e^{C\omega^2r}$ on $L^\infty$ and on $L^1$. For $\psi=e^{-rD'}\psi_0$ one has $\frac d{dr}\int v\psi^2=-2\int a^{ij}\partial_i\psi\partial_j\psi-2\omega^2\int vc'\psi^2$, because the drift drops out. So Nash's argument gives $\|e^{-rD'}\|_{L^1\to L^2}\le Cr^{-3/4}$ for $\omega^2r\le1$. For $|\omega|\le1$ the factors $e^{\pm\omega f}$ are bounded, and the same holds for $T_r$. If $|\omega|\le1$ and $\omega^2r\ge1$, write $T_r=T_{r-r_1}T_{r_1}$ with $r_1=1/(2\omega^2)$ and use \eqref{res} for the first factor: the norm is at most $C|\omega|^{3/2}e^{-c\,\omega^2r}\le Cr^{-3/4}e^{-c'\omega^2r}$. If $|\omega|\ge1$, take $r_1=\half$ and use \eqref{kernel} for $T_{1/2}$; the proof of \eqref{kernel} for $r\le1$ does not use the present bound. The bound $L^2\to L^\infty$ follows by duality. For $U(x_0+\varrho y)$ the bound follows by scaling, with the same $C'$: the kernel of its semigroup for $r$ and $\omega$ is $\varrho^3$ times that of $U$ for $\varrho^2r\ge1$ and $\omega/\varrho$.
 \end{proof}
 
 \begin{lemma}\label{ker}
-Let $L=1$ and $U\in\cU(\Lambda)$. For $|\alpha|,|\beta|\le1$ and $0<r\le1$
+Let $L=1$ and $U\in\cU(\Lambda)$. For multi-indices with $|I|,|I'|\le1$ and $0<r\le1$
 \begin{equation}\label{kernel}
-|\partial_x^\alpha\partial_y^\beta T_r(x,y)|\le C\,r^{-(3+|\alpha|+|\beta|)/2}\,e^{-c|x-y|^2/r-c\,\omega^2r}.
+|\partial_x^I\partial_y^{I'}T_r(x,y)|\le C\,r^{-(3+|I|+|I'|)/2}\,e^{-c|x-y|^2/r-c\,\omega^2r}.
 \end{equation}
-For $r\ge1$ this holds without the power of $r$; for real $U$ and $r\ge1$ with the factor $r^{-3/2}$ and without the exponential in $|x-y|$. If also $|\partial^3U|,|\partial^4U|\le\Lambda$, the same is true for $|\alpha|,|\beta|\le2$.
+For $r\ge1$ this holds without the power of $r$; for real $U$ with maximal slices and (B2), and $r\ge1$, with the factor $r^{-3/2}$, without the exponential in $|x-y|$ and with a constant as in \eqref{nash}. If also $|\partial^3U|,|\partial^4U|\le\Lambda$, the same is true for $|I|,|I'|\le2$.
 \end{lemma}
 \begin{proof}
-For $p\in\R^3$ let $D_p=e^{p\cdot y}De^{-p\cdot y}$. Its form is $\int a^{ij}(\partial_i-p_i)f(\partial_j+p_j)\bar f+\omega^2\int cv|f|^2$, so Lemma~\ref{L2} holds for $D_p+C|p|^2$ in place of $D$; in particular $\|e^{-rD_p}\|+r^2\|D_p^2e^{-rD_p}\|\le Ce^{C|p|^2r-c\omega^2r}$. By elliptic regularity, with $a\in C^2$, $\|f\|_{H^3}\le C(1+|p|+|\omega|)^4(\|D_p^2f\|+\|f\|)$, and $H^3\subset C^1$. So $e^{-D_p/2}$ maps $L^2$ to $C^1$ with norm at most $Ce^{C|p|^2-c\omega^2}$. By the symmetry $T_r(x,y)v(x)=T_r(y,x)v(y)$ the dual statement holds as well, hence $|\partial_x^\alpha\partial_y^\beta T_1(x,y)|\le C\exp(C|p|^2-c\,\omega^2-p\cdot(y-x))$ after changing $C$; choose $p$ proportional to $y-x$. For $r<1$ replace $y$ by $\sqrt r\,y$; the rescaled coefficients have smaller derivatives. For $r>1$ write $T_r=T_{1/2}T_{r-1}T_{1/2}$ and take $p$ proportional to $(y-x)/r$, or use \eqref{nash} in the middle. The last statement follows in the same way from $H^4\subset C^2$.
+For $p\in\R^3$ let $D_p=e^{p\cdot y}De^{-p\cdot y}$. Its form differs from $\mathfrak a(f)$ by at most $C\int(|p||\partial f||f|+|p|^2|f|^2+|\omega||p||f|^2)$, so Lemma~\ref{L2} without \eqref{nash} holds for $D_p+C|p|^2$ in place of $D$; in particular $\|e^{-rD_p}\|+r^2\|D_p^2e^{-rD_p}\|\le Ce^{C|p|^2r-c\omega^2r}$. By elliptic regularity, with $a\in C^2$, $\|f\|_{H^3}\le C(1+|p|+|\omega|)^4(\|D_p^2f\|+\|f\|)$, and $H^3\subset C^1$. So $e^{-D_p/2}$ maps $L^2$ to $C^1$ with norm at most $Ce^{C|p|^2-c\omega^2}$. The transpose gives $T_r(x,y)v(x)=T_r(y,x)v(y)$ with $-\omega$ in place of $\omega$ on the right side, so the dual statement holds as well, hence $|\partial_x^I\partial_y^{I'}T_1(x,y)|\le C\exp(C|p|^2-c\,\omega^2-p\cdot(y-x))$ after changing $C$; choose $p$ proportional to $y-x$. For $r<1$ replace $y$ by $\sqrt r\,y$ and $\omega$ by $\omega/\sqrt r$; the rescaled coefficients have smaller derivatives. For $r>1$ write $T_r=T_{1/2}T_{r-1}T_{1/2}$ and take $p$ proportional to $(y-x)/r$, or use \eqref{nash} in the middle. The last statement follows in the same way from $H^4\subset C^2$.
 \end{proof}
 
 Let $\Phi[U]=(4\pi)^2\int\frac{d\omega}{2\pi}T_1(0,0)$, a function on $\cU(\Lambda)$, again with $L=1$. For $n\in\Z^3$ let $Q_n$ be the cube of side $2$ with centre $n$.
@@ -267,18 +343,18 @@ $\Phi$ is analytic, and for $U\in\cU(\Lambda)$ and all directions $k_1,\dots,k_j
 \end{equation}
 \end{lemma}
 \begin{proof}
-The forms of Lemma~\ref{L2} depend analytically on $U$, so $T_1(0,0)$ is analytic along complex lines in $\cU$, and it is bounded by \eqref{kernel}. Cauchy's formula gives $|D^j\Phi[U](k_1,\dots,k_j)|\le C\prod\|k_i\|_{C^2(\R^3)}$. Now let $k_i$ have support in $Q_{n_i}$ and let $|n_1|$ be the largest of the $|n_i|$. If $|n_1|\ge4$, differentiate $T_1(0,0)$ at $U+\sum\lambda_ik_i$ with respect to $\lambda_1$:
+The forms \eqref{form} depend analytically on $U$, so $T_1(0,0)$ is analytic along complex lines in $\cU$, and it is bounded by \eqref{kernel}. Cauchy's formula gives $|D^j\Phi[U](k_1,\dots,k_j)|\le C\prod\|k_i\|_{C^2(\R^3)}$. Now let $k_i$ have support in $Q_{n_i}$ and let $|n_1|$ be the largest of the $|n_i|$. If $|n_1|\ge4$, differentiate $T_1(0,0)$ at $U+\sum\lambda_ik_i$ with respect to $\lambda_1$:
 $$\partial_{\lambda_1}T_1(0,0)=-\int_0^1\!dr\int\!dy\,T_{1-r}(0,y)\,\bigl(\partial_{\lambda_1}D\;T_r(\cdot,0)\bigr)(y).$$
 After one integration by parts at most one derivative falls on each kernel. On $Q_{n_1}$ we have $|y|\ge\half|n_1|\ge2$, so by \eqref{kernel} the integral is at most $Ce^{-c|n_1|^2}\|k_1\|_{C^1}$. Cauchy's formula in the other variables gives the bound $C_je^{-c\max|n_i|}\prod\|k_i\|_{C^2}$, and $\max|n_i|\ge\frac1j\sum|n_i|$. A partition of unity finishes the proof.
 \end{proof}
 
 \section{The bound for the trace}\label{sec:trace}
-Let $\cU_9(\Lambda)$ be the set of $U\in\cU(\Lambda)$ with $|\partial^jU|\le\Lambda L^{-j}$ and $\partial^j(U-U_\infty)=O(r^{-1-j})$ for $j\le9$. Here $U_\infty$ is a constant, which may depend on $U$ and may be complex. In this section $H=U-U_\infty$. Only in Lemmas~\ref{total} and \ref{stot} is $U_\infty$ different from $(1,\delta)$. Let $Q[U]=\sum_{j=1}^9L^{2j-2}\int|\partial^jU|^2d^3x$.
+Let $\cU_9(\Lambda)$ be the set of $U\in\cU(\Lambda)$ with $|\partial^jU|\le\Lambda L^{-j}$ and $\partial^j(U-U_\infty)=O(r^{-1-j})$ for $j\le9$. Here $U_\infty$ is a constant with shift zero, which may depend on $U$ and may be complex. In this section $H=U-U_\infty$. Only in Lemmas~\ref{total} and \ref{stot} is $U_\infty$ different from $(1,0,\delta)$. The slices need not be maximal here. Let $Q[U]=\sum_{j=1}^9L^{2j-2}\int|\partial^jU|^2d^3x$.
 \begin{proposition}\label{trace}
 For $U\in\cU_9(\Lambda)$ the limits \eqref{theta} exist, and with $C=C(\Lambda)$
 \begin{align}
 |\theta(s)-c_2|&\le C\,s\,L^{-4}Q\qquad(s\le L^2),&|c_2|&\le C\,L^{-2}Q,\label{UV}\\
-|\theta(s)|&\le C\,s^{-1/2}L^{-1}Q\quad(s\ge L^2),&|W|&\le C\beta L^{-2}Q.\label{IR}
+|\theta(s)|&\le C\,s^{-1/2}L^{-1}Q\quad(s\ge L^2),&|W|&\le C\Theta L^{-2}Q.\label{IR}
 \end{align}
 $\theta(s)$ and $W$ are analytic functions of $U$ along complex lines in $\cU_9(\Lambda)$.
 \end{proposition}
@@ -289,7 +365,7 @@ Let $L=1$, $0<s\le1$ and $\eps=\sqrt s$. For $z\in\R^3$ put $U_{z,\eps}(\eta)=U(
 \begin{equation}\label{psi}
 (4\pi)^2s^2\kappa_s(z)=\psi_z(\eps):=\Phi[U_{z,\eps}] .
 \end{equation}
-$\psi_z$ is defined for $|\eps|\le1$, and it is even, because $\Phi$ is invariant under $\eta\to-\eta$. It is smooth, and its derivatives are given by the chain rule with the directions $k_a(\eta)=\partial_\eps^aU(z+\eps\eta)=((\eta\cdot\partial)^aU)(z+\eps\eta)$; to see this, replace $\eta$ in the argument by $\eta\,\chi(\eta/M)$, use \eqref{DPhi}, and let $M\to\infty$. The Taylor coefficients of $\psi_z$ up to order five are those of the heat kernel expansion, for complex $U$ by analyticity, so
+$\psi_z$ is defined for $|\eps|\le1$, and it is even: the reflection $\eta\to-\eta$ changes $D$ into the operator of $U(z-\eps\eta)$ with $-\omega$ in place of $\omega$, and $\Phi$ contains the integral over $\omega$. It is smooth, and its derivatives are given by the chain rule with the directions $k_a(\eta)=\partial_\eps^aU(z+\eps\eta)=((\eta\cdot\partial)^aU)(z+\eps\eta)$; to see this, replace $\eta$ in the argument by $\eta\,\chi(\eta/M)$, use \eqref{DPhi}, and let $M\to\infty$. The Taylor coefficients of $\psi_z$ up to order five are those of the heat kernel expansion. For Riemannian metrics this is well known. Now let $U$ be real and replace $\beta$ by $\lambda\beta$. For complex $\lambda$ with $|\operatorname{Re}\lambda|\le1$ the form \eqref{form} still has a positive real part, for purely imaginary $\lambda$ the metric \eqref{gE} is real and Riemannian, and $\lambda=1$ is our case. Both sides are analytic in $U$ and in the derivatives of $U$ at $z$, so they agree for real, and then for all $U\in\cU_9(\Lambda)$. Hence
 \begin{equation}\label{Taylor}
 \theta(s)-c_2=\frac{1}{(4\pi)^2s^2}\int_0^\eps\frac{(\eps-\eps')^5}{5!}\ \lim_{R\to\infty}\int\chi_R(z)\,\psi_z^{(6)}(\eps')\,dz\;d\eps' .
 \end{equation}
@@ -308,24 +384,31 @@ D\Phi[U_{z,\eps}](k_6)=\sum_i\Bigl\{\partial_{z_i}\bigl(D\Phi[U_{z,\eps}](k_5^i)
 The second term is estimated as before, by $C\|\partial U\|_{H^4}\|\partial^5U\|_{H^4}\le CQ$. The first is a divergence, and $D\Phi[U_{z,\eps}](k_5^i)=O(|z|^{-6})$, so its flux vanishes. This proves \eqref{UV}. \hfill$\square$
 
 \subsection{Long times}
-Let $s\ge L^2$ and $X^2=Q$. For fixed $z$ let $D_z$ be the operator $D$ with $v,a,c$ replaced by their values at $z$, and let $E_r$ be the kernel of $e^{-rD_z}$, as a function of $\zeta=y-z$,
-$$E_r(\zeta)=(4\pi r)^{-3/2}(\det h(z))^{1/2}\exp\bigl(-h_{ij}(z)\zeta^i\zeta^j/4r-r\,\omega^2c(z)\bigr).$$
-Duhamel's formula, used once from each side, gives at the point $(z,z)$
+Let $s\ge L^2$ and $X^2=Q$. For fixed $z$ let $D_z$ be the operator $D$ with $v,a,\mathsf b,c$ replaced by their values at $z$. Let $\check g_{ij}$ be the inverse of the matrix $g^{ij}$ and $\nu^2=N^2-|\beta|_h^2$. One finds $c+\check g_{ij}\mathsf b^i\mathsf b^j=\nu^{-2}$, so the kernel of $e^{-rD_z}$ is, with all coefficients taken at $z$,
+\begin{equation}\label{Er}
+e^{-rD_z}(x,y)=(4\pi r)^{-3/2}(\det\check g)^{1/2}\exp\Bigl(-\frac{\check g_{ij}(x-y)^i(x-y)^j}{4r}+\omega\,\check g_{ij}\mathsf b^i(x-y)^j-\frac{r\,\omega^2}{\nu^2}\Bigr).
+\end{equation}
+Since $\check g_{ij}\mathsf b^i\mathsf b^j=q^2/\nu^2$ with $q=|\beta|_h/N$, the exponent is at most $-(1-q)(\check g_{ij}(x-y)^i(x-y)^j/4r+r\,\omega^2/\nu^2)$: the drift does not spoil the Gaussian bounds, also for complex $U\in\cU_9$. We write $\zeta=y-z$, and $E_r$ both for $e^{-rD_z}(z,y)$ and for $e^{-rD_z}(y,z)$; they differ by the sign of $\omega$. Duhamel's formula, used once from each side, gives at the point $(z,z)$
 \begin{equation}\label{Duh}
 e^{-sD}=e^{-sD_z}-\int_0^s\!e^{-rD_z}(D-D_z)e^{-(s-r)D_z}dr+\!\!\int\limits_{r+r'+r''=s}\!\!\!\!e^{-rD_z}(D-D_z)\,T_{r'}\,(D-D_z)e^{-r''D_z}.
 \end{equation}
-The first term, integrated over $\omega$, is $(4\pi s)^{-2}v(z)$ and cancels in $\theta$. We often use, for smooth functions $F$ of $U$,
+The first term, integrated over $\omega$, is $(4\pi s)^{-2}v(z)$, because $\nu\,(\det\check g)^{1/2}=v$, and cancels in $\theta$. We often use, for smooth functions $F$ of $U$ (they are Lipschitz on compact sets of values),
 \begin{equation}\label{fact}
 \int dz\,|F(U(z+\zeta))-F(U(z))|^2\le C|\zeta|^2\int|\partial U|^2 .
 \end{equation}
 
-\smallskip\noindent\textbf{First order term.} With $b^j=\partial_ih^{ij}+h^{ij}\partial_i\log v$ we have $(D-D_z)f=-(h^{ij}(y)-h^{ij}(z))\partial_i\partial_jf-b^j(y)\partial_jf+\omega^2(c(y)-c(z))f$. So the first order term at $z$ is a sum of integrals over $\zeta$ (and $r$, $\omega$) of three kinds:
+\smallskip\noindent\textbf{First order term.} With $l^j=\partial_ig^{ij}+g^{ij}\partial_i\log v$ and $\Delta F=F(y)-F(z)$ we have
+\begin{equation}\label{DDz}
+(D-D_z)f=-(\Delta g^{ij})\partial_i\partial_jf-l^j\partial_jf+2\omega(\Delta\mathsf b^i)\partial_if+\omega\,(\partial_i\mathsf b^i+\mathsf b^i\partial_i\log v)f+\omega^2(\Delta c)f .
+\end{equation}
+In the first order term at $(z,z)$ the two factors $e^{\pm\omega\check g(\mathsf b,\zeta)}$ cancel, and $\partial_i$ applied to $E_{s-r}(y,z)$ gives the factor $\omega\check g_{ij}\mathsf b^j-\check g_{ij}\zeta^j/2(s-r)$. After integration over $\omega$ the odd powers of $\omega$ vanish. So the zero order term with one factor $\omega$ gives nothing, and the terms with $\Delta g^{ij}$, $\Delta\mathsf b^i$ and $\Delta c$ have coefficients that are even in $\zeta$, the term with $l^j$ has one that is odd. So the first order term at $z$, integrated over $\omega$, is a sum of integrals over $\zeta$ (and $r$, $\omega$) of three kinds:
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item[(1)] $\int F(U(z),\zeta)\,[q(U(z+\zeta))-q(U(z))]\,d\zeta$ with $F$ even in $\zeta$;
 \item[(2)] $\int F(U(z),\zeta)\,\partial(q(U))(z+\zeta)\,d\zeta$ with $F$ odd in $\zeta$;
-\item[(3)] $\int F(U(z),\zeta)\,[h^{ij}(z+\zeta)-h^{ij}(z)]\,\partial_i\log v(z+\zeta)\,d\zeta$.
+\item[(3)] $\int F(U(z),\zeta)\,[g^{ij}(z+\zeta)-g^{ij}(z)]\,\partial_i\log v(z+\zeta)\,d\zeta$.
 \end{itemize}
-$F$ is a product of $E_r$ and $E_{s-r}$ or their derivatives, and $q$ is a smooth function. Write $F(U(z),\zeta)=F(U_\infty,\zeta)+\tilde F(z,\zeta)$. In the terms with $\tilde F$ substitute $z\to z+\zeta$, then $\zeta\to-\zeta$, in one half of the integral over $z$. (1) and (2) become
+$F$ is a product of the even Gaussians in $E_r$ and $E_{s-r}$ with polynomials in $\zeta$ and $\omega$, and $q$ is a smooth function.
+ Write $F(U(z),\zeta)=F(U_\infty,\zeta)+\tilde F(z,\zeta)$. In the terms with $\tilde F$ substitute $z\to z+\zeta$, then $\zeta\to-\zeta$, in one half of the integral over $z$. (1) and (2) become
 \begin{equation}\label{sym}
 -\half\iint[\tilde F(z+\zeta,\zeta)-\tilde F(z,\zeta)]\,[q(z+\zeta)-q(z)],\qquad \half\iint\partial q(z)\,[\tilde F(z-\zeta,\zeta)-\tilde F(z+\zeta,\zeta)] .
 \end{equation}
@@ -336,158 +419,202 @@ With the cut-off $\chi_R(z)$ the substitution costs $O(R^3R^{-1}R^{-1}R^{-2})=O(
 \end{align*}
 since the Gaussian has mass $\sim s^{-3/2}$ and variance $\sim r(s-r)/s$; powers of $|\zeta|^2/r$, $|\zeta|^2/(s-r)$ and $\omega^2s$ are absorbed in the exponential. After integration over $\omega$: at most $Cs^{-1}\int|\partial U|^2$.
 
-There remain the terms (1), (2) with $F(U_\infty,\zeta)$, together with $-(4\pi s)^{-2}\frac s6vR$. The former are of the form $\mathcal M_s\tilde q$, $\tilde q=q(U)-q(U_\infty)$, with an even, translation invariant operator that annihilates constants; its kernel is a Gaussian with constant coefficients, which are complex if $U_\infty$ is, with positive real part. If $\tilde q$ is replaced by its part of second and higher order in $H$, which is $O(r^{-2})$, then $\int\chi_R\mathcal M_s\tilde q$ is a flux of order $R^2R^{-3}$ and vanishes. For the part linear in $H$ we use that the linear part of $\kappa_s-(4\pi s)^{-2}v(1+\frac s6R)$ is $(4\pi)^{-2}s^{-2}$ times the Taylor remainder of order four of the linear part of \eqref{psi}, for all $s>0$ by scaling. It is an integral of $\partial^4H=O(r^{-5})$ against a Gaussian kernel, and its integral over $z$ is again a vanishing flux. \emph{This is why the vacuum has no charge at first order.} Finally $vR$ minus its linear part is a divergence $\partial(F(H)\partial H)$ with $F(0)=0$, whose flux is $O(R^{-1})$, plus terms quadratic in $\partial H$. So the first order term together with $-(4\pi s)^{-2}\frac s6vR$ contributes at most $Cs^{-1}\int|\partial U|^2$ to $\theta(s)$.
+There remain the terms (1), (2) with $F(U_\infty,\zeta)$, together with $-(4\pi s)^{-2}\frac s6vR$. The former are of the form $\mathcal M_s\tilde q$, $\tilde q=q(U)-q(U_\infty)$, with an even, translation invariant operator that annihilates constants; its kernel is a Gaussian with constant coefficients, which are complex if $U_\infty$ is, with positive real part. If $\tilde q$ is replaced by its part of second and higher order in $H$, which is $O(r^{-2})$, then $\int\chi_R\mathcal M_s\tilde q$ is a flux of order $R^2R^{-3}$ and vanishes. For the part linear in $H$ we use that the part linear in $\beta$ vanishes, being odd in $\omega$, and that
+ the linear part of $\kappa_s-(4\pi s)^{-2}v(1+\frac s6R)$ is $(4\pi)^{-2}s^{-2}$ times the Taylor remainder of order four of the linear part of \eqref{psi}, for all $s>0$ by scaling. It is an integral of $\partial^4H=O(r^{-5})$ against a Gaussian kernel, and its integral over $z$ is again a vanishing flux. \emph{This is why the vacuum has no charge at first order.} Finally $vR$ minus its linear part is a divergence $\partial(F(H)\partial H)$ with $F(0)=0$, whose flux is $O(R^{-1})$, plus terms quadratic in $\partial H$. So the first order term together with $-(4\pi s)^{-2}\frac s6vR$ contributes at most $Cs^{-1}\int|\partial U|^2$ to $\theta(s)$.
 
-\smallskip\noindent\textbf{Second order term.} It is $\int\langle\alpha_r(z,\cdot),T_{r'}\beta_{r''}(z,\cdot)\rangle$ with $\alpha_r=(D-D_z)^{\rm T}E_r$ and $\beta_r=(D-D_z)E_r$. Here $D^{\rm T}$ is the transpose with respect to $d^3y$. A direct computation gives, with $\Delta f=f(y)-f(z)$,
+\smallskip\noindent\textbf{Second order term.} It is $\int\langle\alpha_r(z,\cdot),T_{r'}\gamma_{r''}(z,\cdot)\rangle$ with $\alpha_r=(D-D_z)^{\rm T}E_r$ and $\gamma_r=(D-D_z)E_r$. Here $D^{\rm T}$ is the transpose with respect to $d^3y$. A direct computation gives
 \begin{align}
-\alpha_r&=-\partial_i\bigl[(\Delta h^{ij})\partial_jE_r+a^{ij}(\partial_jv^{-1})E_r\bigr]+\omega^2(\Delta c)E_r,\label{al}\\
-\beta_r&=-v^{-1}\partial_i\bigl[(\Delta a^{ij})\partial_jE_r+(1-\tfrac{v}{v(z)})a^{ij}(z)\partial_jE_r+\tfrac{\partial_jv}{v(z)}a^{ij}(z)E_r\bigr]\notag\\
-&\qquad+\tfrac{\partial_i\partial_jv}{v\,v(z)}a^{ij}(z)E_r+\omega^2(\Delta c)E_r.\label{be}
+\alpha_r&=-\partial_i\bigl[(\Delta g^{ij})\partial_jE_r+a^{ij}(\partial_jv^{-1})E_r+2\omega(\Delta\mathsf b^i)E_r\bigr]+\omega\,(\partial_i\mathsf b^i+\mathsf b^i\partial_i\log v)E_r+\omega^2(\Delta c)E_r,\label{al}\\
+\gamma_r&=-v^{-1}\partial_i\bigl[(\Delta a^{ij})\partial_jE_r+(1-\tfrac{v}{v(z)})a^{ij}(z)\partial_jE_r+\tfrac{\partial_jv}{v(z)}a^{ij}(z)E_r-2\omega v(\Delta\mathsf b^i)E_r\bigr]\notag\\
+&\qquad+\tfrac{\partial_i\partial_jv}{v\,v(z)}a^{ij}(z)E_r+\omega\,\bigl(-\partial_i\mathsf b^i+(\mathsf b^i-2\Delta\mathsf b^i)\partial_i\log v\bigr)E_r+\omega^2(\Delta c)E_r.\label{be}
 \end{align}
 Let $\nn\cdot$ be the norm of $L^2(\R^3_z\times\R^3_y)$. By \eqref{fact} and Gaussian integrals, and omitting the factors $X$ and $e^{-c\,\omega^2r}$:
 \begin{itemize}\setlength{\itemsep}{0pt}
-\item $\beta_r=v^{-1}\partial\beta^1_r+\beta^0_r$ with $\nn{\beta^1_r}\le Cr^{-3/4}$, $\nn{\beta^0_r}\le C(L^{-1}r^{-3/4}+\omega^2r^{-1/4})$. Without splitting off a derivative, $\nn{\beta_r}\le Cr^{-5/4}$.
-\item $\alpha_r=\partial\alpha^1_r+\alpha^0_r$ with $\nn{\alpha^1_r}\le Cr^{-3/4}$, $\nn{\alpha^0_r}\le C\omega^2r^{-1/4}$. One may also take only $-a^{ij}(\partial_jv^{-1})E_r$ into $\alpha^1_r$; then $\nn{\alpha^0_r}\le Cr^{-5/4}$. Without splitting, $\nn{\alpha_r}\le C(r^{-5/4}+L^{-1}r^{-3/4})$.
+\item $\gamma_r=v^{-1}\partial\gamma^1_r+\gamma^0_r$ with $\nn{\gamma^1_r}\le Cr^{-3/4}$, $\nn{\gamma^0_r}\le C\bigl((L^{-1}+|\omega|)r^{-3/4}+\omega^2r^{-1/4}\bigr)$. Without splitting off a derivative, $\nn{\gamma_r}\le Cr^{-5/4}$.
+\item $\alpha_r=\partial\alpha^1_r+\alpha^0_r$ with $\nn{\alpha^1_r}\le Cr^{-3/4}$, $\nn{\alpha^0_r}\le C(|\omega|r^{-3/4}+\omega^2r^{-1/4})$. One may also take only $-a^{ij}(\partial_jv^{-1})E_r$ into $\alpha^1_r$; then $\nn{\alpha^0_r}\le Cr^{-5/4}$. Without splitting, $\nn{\alpha_r}\le C(r^{-5/4}+L^{-1}r^{-3/4})$.
 \end{itemize}
-Here $\int|\partial^2U|^2+\int|\partial U|^4\le CL^{-2}X^2$ was used; in the unsplit form of $\beta_r$ no second derivatives of $U$ occur. We use the first splittings for $r\le L^2$. For $r>L^2$ we take $\beta^1_r=0$, $\beta^0_r=\beta_r$ and the second splitting of $\alpha_r$. Half of the factor $e^{-c\,\omega^2(r+r'+r'')}=e^{-c\,\omega^2s}$ is used to bound $\omega^2$ by $C/s\le CL^{-2}$. Then the time integrals over $[0,s]$ satisfy
+Here $\int|\partial^2U|^2+\int|\partial U|^4\le CL^{-2}X^2$ was used, and powers of $\omega^2r$ were absorbed in the exponential; in the unsplit form of $\gamma_r$ no second derivatives of $U$ occur. We use the first splittings for $r\le L^2$. For $r>L^2$ we take $\gamma^1_r=0$, $\gamma^0_r=\gamma_r$ and the second splitting of $\alpha_r$. Half of the factor $e^{-c\,\omega^2(r+r'+r'')}=e^{-c\,\omega^2s}$ is used to bound $|\omega|$ by $Cs^{-1/2}\le CL^{-1}$ and $\omega^2$ by $C/s\le CL^{-2}$. Then the time integrals over $[0,s]$ satisfy
 \begin{equation}
-\int\!\nn{\alpha^1}\le Cs^{1/4},\quad\int\!\nn{\alpha^0}\le CL^{-1/2},\quad\int\!\nn{\beta^1}\le CL^{1/2},\quad\int\!\nn{\beta^0}\le CL^{-1/2}.
+\int\!\nn{\alpha^1}\le Cs^{1/4},\quad\int\!\nn{\alpha^0}\le CL^{-1/2},\quad\int\!\nn{\gamma^1}\le CL^{1/2},\quad\int\!\nn{\gamma^0}\le CL^{-1/2}.
 \end{equation}
 With \eqref{res} for $T_{r'}$ the three regions of the time simplex give, always for $s\ge L^2$:
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item $r'\ge s/3$: $\ s^{-1}s^{1/4}L^{1/2}+s^{-1/2}(s^{1/4}L^{-1/2}+L^{-1/2}L^{1/2})+L^{-1}\le4L^{-1}$;
-\item $r'<s/3$, $r''\ge s/3$, $\beta$ unsplit: $\ s^{-5/4}(s^{1/2}s^{1/4}+s\,L^{-1/2})\le2L^{-1}$;
-\item $r',r''<s/3$, so $r\ge s/3$. With $\beta^0$: $\ L^{-1/2}(s^{1/2}s^{-3/4}+s\,s^{-5/4})\le2L^{-1}$. With $\beta^1$ and $\alpha$ unsplit, $\nn{\alpha_r}\le CL^{-1}s^{-3/4}$: $\ s^{1/2}L^{1/2}L^{-1}s^{-3/4}\le L^{-1}$;
+\item $r'<s/3$, $r''\ge s/3$, $\gamma$ unsplit: $\ s^{-5/4}(s^{1/2}s^{1/4}+s\,L^{-1/2})\le2L^{-1}$;
+\item $r',r''<s/3$, so $r\ge s/3$. With $\gamma^0$: $\ L^{-1/2}(s^{1/2}s^{-3/4}+s\,s^{-5/4})\le2L^{-1}$. With $\gamma^1$ and $\alpha$ unsplit, $\nn{\alpha_r}\le CL^{-1}s^{-3/4}$: $\ s^{1/2}L^{1/2}L^{-1}s^{-3/4}\le L^{-1}$;
 \end{itemize}
 each up to a factor $C$. By the Schwarz inequality in $(z,y)$ the second order term is at most $CL^{-1}X^2e^{-c\,\omega^2s}$, and integration over $\omega$ gives $Cs^{-1/2}L^{-1}Q$. Since $s^{-1}\le s^{-1/2}L^{-1}$, the bound for $\theta$ in \eqref{IR} is proved. \hfill$\square$
 
 \section{Variations, and the total energy}
 \begin{lemma}\label{Wp}
-Let $U$ satisfy (B1) and (B2), and let $k$ be a variation of $U$ with $|\partial^jk|\le\Lambda L^{-j}$ and $\partial^jk=O(r^{-1-j})$ for $0\le j\le9$. Then $|W'[k]|\le C\beta L^{-2}(Q[U]+Q[k])$, where $Q[k]$ is formed with $\partial^jk$. Derivative and proper-time integral may be exchanged, and \eqref{var} holds for $k$.
+Let $U$ satisfy (B1) and (B2), and let $k$ be a variation of $U$ with $|\partial^jk|\le\Lambda L^{-j}$ and $\partial^jk=O(r^{-1-j})$ for $0\le j\le9$. Then $|W'[k]|\le C\Theta L^{-2}(Q[U]+Q[k])$, where $Q[k]$ is formed with $\partial^jk$. Derivative and proper-time integral may be exchanged, and if the slices are maximal, \eqref{var} holds for $k$.
 \end{lemma}
 \begin{proof}
-For complex $|\lambda|\le\lambda_0(\Lambda)$ we have $U+\lambda k\in\cU_9(2\Lambda)$, and $W[U+\lambda k]$ is analytic and bounded by $C\beta L^{-2}(Q[U]+Q[k])$. Cauchy's estimate gives the first claim, and applied to $\theta(s)$ and to $\theta(s)-c_2$ it gives the second. For the last claim, where the left side of \eqref{var} is understood as the limit of the integrals with $\chi_Rk$, apply \eqref{var} to $\chi_Rk$. For the remainder $(1-\chi_R)k$ the supremum and $Q$ are $O(R^{-1})$, so $|\lambda|$ may be as large as $R^{1/2}$, and $|W'[(1-\chi_R)k]|\le CR^{-1/2}(Q[U]+1)\to0$.
+For complex $|\lambda|\le\lambda_0(\Lambda)$ we have $U+\lambda k\in\cU_9(2\Lambda)$, and $W[U+\lambda k]$ is analytic and bounded by $C\Theta L^{-2}(Q[U]+Q[k])$. Cauchy's estimate gives the first claim, and applied to $\theta(s)$ and to $\theta(s)-c_2$ it gives the second. For the last claim, where the left side of \eqref{var} is understood as the limit of the integrals with $\chi_Rk$, apply \eqref{var} to $\chi_Rk$. For the remainder $(1-\chi_R)k$ the supremum and $Q$ are $O(R^{-1})$, so $|\lambda|$ may be as large as $R^{1/2}$, and $|W'[(1-\chi_R)k]|\le CR^{-1/2}(Q[U]+1)\to0$.
 \end{proof}
 
 \begin{lemma}\label{total}
-$\displaystyle\lim_{R\to\infty}\int\chi_R\,N\langle\rho\rangle_0\sqrt h\,d^3x=\hbar W$ for each field.
+Let (B1), (B2) hold and let the slices be maximal. (a) For each field
+$$\lim_{R\to\infty}\int\chi_R\,\bigl(N\langle\rho\rangle_0-\beta^i\langle J_i\rangle_0\bigr)\sqrt h\,d^3x=\hbar W .$$
+(b) Let $c_1,C_1>0$, and for $R\ge1$ let $k_R$ be variations with support in $c_1R\le|x|\le C_1R$ and $|\partial^jk_R|\le C_1R^{-j}$ for $0\le j\le9$. Then $W'[k_R]\to0$ for $R\to\infty$.
 \end{lemma}
+The left side in (a) is the conserved total energy that belongs to $\partial_t$.
 \begin{proof}
-Let $e_R=(1-\chi_R)N$. $W$ is homogeneous of degree one in $N$, so $W=W'[\delta N=N]=W'[\chi_RN]+W'[e_R]$. The first term is $\hbar^{-1}$ times the integral in the lemma, by \eqref{var}. We show $W'[e_R]\to0$.
+(a) Let $e_R=(1-\chi_R)(N,\beta)$. $W$ is homogeneous of degree one in $(N,\beta)$, so $W=W'[N,\beta,0]=W'[\chi_R(N,\beta),0]+W'[e_R,0]$. The first term is $\hbar^{-1}$ times the integral in the lemma, by \eqref{var}. We show that $W'[e_R,0]\to0$.
 
-Let $U^{\rm out}=U_\infty+(1-\chi_{R/4})(U-U_\infty)$. It agrees with $U$ for $r\ge R/2$, where $e_R$ lives. The metrics $U^{\rm out}+\lambda e_R$, $|\lambda|\le\lambda_0$, live on the scale $R$: they tend to the constant metric with lapse $1+\lambda$, are in $\cU_9(C)$ with $L$ replaced by $R$, and their $Q$, formed with $R$, is at most $CR$. By \eqref{IR} $|W|\le C(1+|\log\mu R|+|c_3|+|c_4|)R^{-2}R\to0$, and by Cauchy's estimate the derivative at $U^{\rm out}$ in the direction $e_R$ tends to zero.
+Let $U^{\rm out}=U_\infty+(1-\chi_{R/4})(U-U_\infty)$. It agrees with $U$ for $r\ge R/2$, where $e_R$ lives. The metrics $U^{\rm out}+\lambda e_R$, $|\lambda|\le\lambda_0$, live on the scale $R$: they tend to the constant metric with lapse $1+\lambda$ and without shift, are in $\cU_9(C)$ with $L$ replaced by $R$ if $R$ is large, and their $Q$, formed with $R$, is at most $CR$. (Where $e_R\ne0$, lapse and shift are multiplied by the same function, so $|\beta|_h/N$ does not change for real $\lambda$.) By \eqref{IR} $|W|\le C(1+|\log\mu R|+|c_3|+|c_4|)R^{-2}R\to0$, and by Cauchy's estimate the derivative at $U^{\rm out}$ in the direction $e_R$ tends to zero.
 
-It remains to compare the derivatives at $U$ and at $U^{\rm out}$, for each proper time $s$. For $s\le R^{3/2}$ the difference is an integral of second derivatives of $\theta(s)$ in the directions $U-U^{\rm out}$, with support in $r\le R/2$, and $e_R$, with support in $r\ge R$. The subtracted local terms do not contribute, and the rest is $s\int\frac{d\omega}{2\pi}\int_0^s\Tr(D_1T_rD_2T_{s-r})dr$ with the first variations $D_1,D_2$ of $D$. After integrations by parts each kernel carries at most one derivative in each variable, and by \eqref{kernel} the expression is at most $CR^C(1+s^{-C})e^{-cR^2/s}$, which is integrable against $ds/s$ over $s\le R^{3/2}$ with a limit $0$. For $s\ge R^{3/2}$ and $|\lambda|\le R^{-1/2}$ both $Q[U+\lambda e_R]$ and $Q[U^{\rm out}+\lambda e_R]$ are bounded independently of $R$. So by \eqref{IR} and Cauchy each derivative is at most $C'R^{1/2}s^{-1/2}$, and $\int_{R^{3/2}}^\infty\frac{ds}sR^{1/2}s^{-1/2}=2R^{-1/4}$. The terms with $c_2,c_3,c_4$ are local and agree for $U$ and $U^{\rm out}$, since these coincide on the support of $e_R$.
+It remains to compare the derivatives at $U$ and at $U^{\rm out}$, for each proper time $s$. We join $U$ to $U^{\rm out}$ in two steps, because the condition $|\beta|_h\le(1-\Lambda^{-1})N$ is not convex: first $\beta$ is multiplied by $1-\lambda'\chi_{R/4}$, $0\le\lambda'\le1$; then $N$ and $h$ go linearly to their final values, where the shift is zero or $O(R^{-1})$.
+ For $s\le R^{3/2}$ the difference is an integral of second derivatives of $\theta(s)$ in the directions of this path, with support in $r\le R/2$, and $e_R$, with support in $r\ge R$. The subtracted local terms do not contribute, and the rest is $s\int\frac{d\omega}{2\pi}\int_0^s\Tr(D_1T_rD_2T_{s-r})dr$ with the first variations $D_1,D_2$ of $D$. After integrations by parts each kernel carries at most one derivative in each variable, and by \eqref{kernel} the expression is at most $CR^C(1+s^{-C})e^{-cR^2/s}$, which is integrable against $ds/s$ over $s\le R^{3/2}$ with a limit $0$. For $s\ge R^{3/2}$ and $|\lambda|\le R^{-1/2}$ both $Q[U+\lambda e_R]$ and $Q[U^{\rm out}+\lambda e_R]$ are bounded independently of $R$. So by \eqref{IR} and Cauchy each derivative is at most $C'R^{1/2}s^{-1/2}$, and $\int_{R^{3/2}}^\infty\frac{ds}sR^{1/2}s^{-1/2}=2R^{-1/4}$. The terms with $c_2,c_3,c_4$ are local and agree for $U$ and $U^{\rm out}$, since these coincide on the support of $e_R$.
+
+(b) The same proof applies, with $\chi_{c_1R/4}$ in place of $\chi_{R/4}$ and with $k_R$ in place of $e_R$: on the scale $R$ the quantity $Q$ of $U^{\rm out}+\lambda k_R$ is again at most $CR$, and $Q[U+\lambda k_R]$ is bounded for $|\lambda|\le R^{-1/2}$.
 \end{proof}
 
 The total of the stresses belongs to the variation of $W$ under a change of the unit of length in space. For $U$ with (B1) and (B2) let
 \begin{equation}\label{Ws}
-W^s:=-2\,\frac{d}{d\kappa}W[N,\kappa h]\Big|_{\kappa=1}=W-m^2\!\int_0^\infty\!ds\,e^{-sm^2}\bigl[\theta(s)-1_{\{s<\mu^{-2}\}}\,c_2\bigr]+c_2\,e^{-m^2/\mu^2},
+\begin{aligned}
+W^s&:=-2\,\frac{d}{d\kappa}W[N,\beta,\kappa h]\Big|_{\kappa=1}\\
+&=W-m^2\!\int_0^\infty\!ds\,e^{-sm^2}\bigl[\theta(s)-1_{\{s<\mu^{-2}\}}\,c_2\bigr]+c_2\,e^{-m^2/\mu^2}-W'[0,\beta,0],
+\end{aligned}
 \end{equation}
-where \eqref{kap} was differentiated; the last term comes from the end of the interval $s<1/(\kappa\mu^2)$.
+where \eqref{kap} was differentiated; the last but one term comes from the end of the interval $s<1/(\kappa\mu^2)$, and the last one from the factor $\kappa^{1/2}$ at $\beta$.
 
 \begin{lemma}\label{stot}
-$\displaystyle\lim_{R\to\infty}\int\chi_R\,N\langle S\rangle_0\sqrt h\,d^3x=\hbar W^s$ for each field, and $|W^s|\le C\beta L^{-2}Q[U]$.
+If the slices are maximal, $\displaystyle\lim_{R\to\infty}\int\chi_R\,N\langle S\rangle_0\sqrt h\,d^3x=\hbar W^s$ for each field, and $|W^s|\le C\Theta L^{-2}Q[U]$.
 \end{lemma}
 \begin{proof}
-By \eqref{var} with $\delta h=\chi_Rh$ the integral is $-2\hbar W'[0,\chi_Rh]$, and $W^s=-2W'[0,h]$. That $W'[0,(1-\chi_R)h]\to0$ is shown word by word as for $e_R$ in Lemma~\ref{total}. The metrics $U^{\rm out}+\lambda(0,(1-\chi_R)h)$ tend to the constant metric $(1,(1+\lambda)\delta)$, which is complex for the $\lambda$ in Cauchy's estimate; Proposition~\ref{trace} covers this case. For the bound split the integral in \eqref{Ws} at $s=L^2$ as after Proposition~\ref{trace} and use $sm^2e^{-sm^2}\le1$.
+By \eqref{var} with $\delta h=\chi_Rh$ the integral is $-2\hbar W'[0,0,\chi_Rh]$, and $W^s=-2W'[0,0,h]$. That $W'[0,0,(1-\chi_R)h]\to0$ is shown word by word as for $e_R$ in Lemma~\ref{total}. The metrics $U^{\rm out}+\lambda(0,0,(1-\chi_R)h)$ tend to the constant metric $(1,0,(1+\lambda)\delta)$, which is complex for the $\lambda$ in Cauchy's estimate; Proposition~\ref{trace} covers this case. For the bound split the integral in \eqref{Ws} at $s=L^2$ as after Proposition~\ref{trace} and use $sm^2e^{-sm^2}\le1$; the last term is bounded by Lemma~\ref{Wp}.
 \end{proof}
-For $m=0$ one has $W^s-W=c_2$, the integrated trace anomaly.
+For $m=0$ this gives $\lim\int\chi_RN(\langle S\rangle_0-\langle\rho\rangle_0)\sqrt h=\hbar c_2$, the integrated trace anomaly, as it has to be.
 
 \begin{lemma}\label{weights}
-Let $h=u^4k$, and let (B1) to (B3) hold for $V=(N,u,k)$ as in (K2). (K1) is not needed. Let $F_0(V)$ and $F_{ij}(V)=F_{ji}(V)$ be smooth functions with $F_0\to c_0$ and $F_{ij}\to c_1\delta_{ij}$ for $V\to(1,1,\delta)$. Put $Q[V]=\sum_{j=1}^9L^{2j-2}\int|\partial^jV|^2d^3x$. Then the following limit exists, and with a constant that depends on $\Lambda$ and on the functions
+Let $h=u^4k$, let (B1) to (B3) hold for $V=(N,\beta,u,k)$ as in (K2), and let the slices be maximal. The other conditions in (K1) are not needed. Let $F_0(V)$, $F^i(V)$ and $F_{ij}(V)=F_{ji}(V)$ be smooth functions with $F_0\to c_0$, $F^i\to0$ and $F_{ij}\to c_1\delta_{ij}$ for $V\to(1,0,1,\delta)$. Put $Q[V]=\sum_{j=1}^9L^{2j-2}\int|\partial^jV|^2d^3x$. Then the following limit exists, and with a constant that depends on $\Lambda$ and on the functions
 \begin{equation}\label{vacw}
-G\,\Bigl|\lim_{R\to\infty}\int\chi_R\,\bigl(\rho_\vac F_0+S_\vac^{ij}F_{ij}\bigr)\sqrt h\,d^3x\Bigr|\le C\eps_L\,Q[V]\le C'\eps_L\Bigl(\int|\partial V|^2d^3x+G\,m_0\Bigr).
+G\,\Bigl|\lim_{R\to\infty}\int\chi_R\,\bigl(\rho_\vac F_0+J_{\vac,i}F^i+S_\vac^{ij}F_{ij}\bigr)\sqrt h\,d^3x\Bigr|\le C\eps_L\,Q[V]\le C'\eps_L\Bigl(\int|\partial V|^2d^3x+G\,m_0\Bigr).
 \end{equation}
 \end{lemma}
 \begin{proof}
-Write $F_0=c_0N+K_0$ and $F_{ij}=c_1Nh_{ij}+K_{ij}$. By Lemmas~\ref{total} and \ref{stot}, and by \eqref{var} with $\delta N=K_0$, $\delta h_{ij}=-2K_{ij}/N$, the limit is $\hbar\sum(c_0W+c_1W^s+W'[K_0,-2K_{ij}/N])$, summed over the fields. $K_0$ and $K_{ij}$ are smooth functions of $V$ that vanish at $(1,1,\delta)$. So by (B2) they satisfy the hypotheses of Lemma~\ref{Wp} with a larger $\Lambda$, and their $Q$ is at most $C\,Q[V]$. The same holds for $Q[U]$. The last step is (B3) for $V$.
+Write $F_0=c_0N+K_0$ and $F_{ij}=c_1Nh_{ij}+K_{ij}$. By Lemmas~\ref{total} and \ref{stot}, and by \eqref{var} with $\delta N=K_0$, $\delta\beta^i=-F^i-c_0\beta^i$, $\delta h_{ij}=-2K_{ij}/N$, the limit is
+$$\hbar\sum\bigl(c_0W+c_1W^s+W'[K_0,\,-F-c_0\beta,\,-2K_{ij}/N]\bigr),$$
+summed over the fields. The directions in $W'$ are smooth functions of $V$ that vanish at $(1,0,1,\delta)$. So by (B2) they satisfy the hypotheses of Lemma~\ref{Wp} with a larger $\Lambda$, and their $Q$ is at most $C\,Q[V]$. The same holds for $Q[U]$. The last step is (B3) for $V$.
 \end{proof}
+$Q[V]$ is finite by (B2), so the first inequality does not presuppose $m_0<\infty$. The vacuum may carry momentum; its density is not bounded by an energy density, but only integrals with weights as in \eqref{vacw} are needed.
 
 \section{Proofs of the theorems}\label{sec:proof}
-\subsection{The equations of a static space}
-Let $g$ be as in Theorem~\ref{T1}, $V=(N,u,k)$, $\lambda=\log N$ and $\sigma=2\log u$. In this section $\langle\cdot,\cdot\rangle$, $|\cdot|$, $\nabla$ and $\Delta$ belong to the metric $k$ if they are applied to $d\lambda$, $d\sigma$ and the coordinates, $dv=\sqrt k\,d^3x$, and $Y=\int(|\partial N|^2+|\partial u|^2+|\partial k|^2)\,d^3x$. For a function $f$ we write $\Hs f$ for its second covariant derivative with respect to $k$, a symmetric tensor, and $\nabla f$ for its gradient, a vector. In terms of $N$ and $h$, \eqref{SCE} says that $R_h=16\pi G\rho$ and $\Delta_hN=4\pi G(\rho+S)N$, that is
+\subsection{The equations of a stationary space}
+Let $g$ be as in Theorem~\ref{T1}, $V=(N,\beta,u,k)$, $\lambda=\log N$ and $\sigma=2\log u$. In this section $\langle\cdot,\cdot\rangle$, $|\cdot|$, $\nabla$ and $\Delta$ belong to the metric $k$ if they are applied to $d\lambda$, $d\sigma$ and the coordinates, $dv=\sqrt k\,d^3x$, and $Y=\int(|\partial N|^2+|\partial\beta|^2+|\partial u|^2+|\partial k|^2)\,d^3x$. For a function $f$ we write $\Hs f$ for its second covariant derivative with respect to $k$, a symmetric tensor, and $\nabla f$ for its gradient, a vector. $|K|$ is formed with $h$. In terms of $N$, $\beta$ and $h$, on maximal slices and with $\partial_t=0$, \eqref{SCE} consists of the constraints, the lapse equation and the evolution equation for $K$:
+\begin{gather}
+R_h=|K|^2+16\pi G\rho,\qquad\nabla^{h,j}K_{ij}=8\pi G\,J_i,\qquad\Delta_hN=N\bigl(|K|^2+4\pi G(\rho+S)\bigr),\label{ham}\\
+\Ric_h=N^{-1}\nabla^hdN-N^{-1}\mathcal L_\beta K+2K_{il}K^l{}_j+8\pi G\,\bigl(S_{ij}+\half(\rho-S)h_{ij}\bigr).\label{Rij}
+\end{gather}
+Since $R_h=-8u^{-5}\Delta u$ for $R(k)=0$, the first and the third are
 \begin{equation}\label{two}
-\Delta u=-2\pi G\,\rho\,u^5,\qquad \partial_i(u^2\sqrt k\,k^{ij}\partial_jN)=4\pi G\,(\rho+S)\,N\,u^6\sqrt k,
-\end{equation}
-because $R_h=-8u^{-5}\Delta u$ for $R(k)=0$, and that the spatial Ricci tensor is
-\begin{equation}\label{Rij}
-\Ric_h=N^{-1}\nabla^hdN+8\pi G\,\bigl(S_{ij}+\half(\rho-S)h_{ij}\bigr).
+\Delta u=-\tfrac18\bigl(|K|^2+16\pi G\rho\bigr)u^5,\qquad \partial_i(u^2\sqrt k\,k^{ij}\partial_jN)=\bigl(|K|^2+4\pi G(\rho+S)\bigr)N\,u^6\sqrt k .
 \end{equation}
 For $h=e^{2\sigma}k$ in three dimensions
 \begin{align}
 \Ric_h&=\Ric_k-\Hs\sigma+d\sigma\otimes d\sigma-(\Delta\sigma+|d\sigma|^2)\,k,\notag\\
 \nabla^hdN&=\Hs N-d\sigma\otimes dN-dN\otimes d\sigma+\langle d\sigma,dN\rangle\,k,\label{conf}
 \end{align}
-and \eqref{two} gives $\Delta\sigma+\half|d\sigma|^2=2u^{-1}\Delta u=-4\pi G\rho\,u^4$. So $\rho$ cancels, and
+and \eqref{two} gives $\Delta\sigma+\half|d\sigma|^2=2u^{-1}\Delta u=-\frac14(|K|^2+16\pi G\rho)u^4$. So $\rho$ cancels, and
 \begin{equation}\label{Rk}
 \begin{aligned}
-\Ric_k={}&\Hs\sigma+\Hs\lambda+d\lambda\otimes d\lambda-d\sigma\otimes d\sigma-d\sigma\otimes d\lambda-d\lambda\otimes d\sigma\\
-&+\bigl(\langle d\sigma,d\lambda\rangle+\half|d\sigma|^2\bigr)k+8\pi G\,\bigl(S_{ij}-\half S\,h_{ij}\bigr).
+\Ric_k={}&\Hs\sigma+\Hs\lambda+d\lambda\otimes d\lambda-d\sigma\otimes d\sigma-d\sigma\otimes d\lambda-d\lambda\otimes d\sigma+\bigl(\langle d\sigma,d\lambda\rangle+\half|d\sigma|^2\bigr)k\\
+&+8\pi G\,\bigl(S_{ij}-\half S\,h_{ij}\bigr)-N^{-1}\mathcal L_\beta K+2K_{il}K^l{}_j-\tfrac14|K|^2h_{ij}.
 \end{aligned}
 \end{equation}
-The sources of the curvature of $k$ are the gradients of $N$ and $u$ and the stresses, not the energy density.
+The sources of the curvature of $k$ are the gradients of $N$, $u$ and $\beta$ and the stresses, not the energy density.
 
 \subsection{Behaviour at infinity}
 \begin{lemma}\label{inf}
-$m_0<\infty$. The limits $M$, $M(k)$ and $M_u=\lim\int\chi_R\,\rho\,u^5dv$ exist, and
+$m_0<\infty$. The limits $M$, $M(k)$ and $M_u=\lim\int\chi_R\,(\rho+|K|^2/16\pi G)\,u^5dv$ exist, and
 \begin{equation}\label{MM}
-M=M(k)+M_u=\lim_{R\to\infty}\int\chi_R\,(\rho+S)\,N\sqrt h\,d^3x .
+M=M(k)+M_u=\lim_{R\to\infty}\int\chi_R\,\bigl(\rho+S+|K|^2/4\pi G\bigr)\,N\sqrt h\,d^3x .
 \end{equation}
 With $n=x/r$, and correspondingly for the first derivatives,
 \begin{equation}\label{gam}
-k_{ij}=\delta_{ij}+GM(k)\,\frac{3\delta_{ij}-n_in_j}r+o(r^{-1}),\qquad \lambda=-\frac{GM}r+o(r^{-1}),\qquad \lambda+\sigma=-\frac{GM(k)}r+o(r^{-1}).
+k_{ij}=\delta_{ij}+GM(k)\,\frac{3\delta_{ij}-n_in_j}r+o(r^{-1}),\qquad N=1-\frac{GM}r+o(r^{-1}),\qquad\beta=o(r^{-1}).
 \end{equation}
+In particular $K=o(r^{-2})$, and the total momentum of the slices is zero.
 \end{lemma}
 \begin{proof}
-$R_h\sqrt h$ is the divergence of a vector $O(r^{-2})$ plus terms $O(r^{-4})$, so $\int\chi_RR_h\sqrt h=16\pi G\int\chi_R\rho\sqrt h$ is bounded. The vacuum part converges by Lemma~\ref{weights}, and $\rho_m\ge0$; hence $m_0<\infty$. By Lemma~\ref{state} all components of the matter part of the stress tensor are integrable. The vacuum part is $O(r^{-5}\log r)$ by Lemma~\ref{point}, which is applied with a constant that depends on the metric.
+$R_h\sqrt h$ is the divergence of a vector $O(r^{-2})$ plus terms $O(r^{-4})$, and $|K|^2=O(r^{-4})$, so $\int\chi_R\rho\sqrt h$ is bounded. The vacuum part converges by Lemma~\ref{weights}, and $\rho_m\ge0$; hence $m_0<\infty$. By Lemma~\ref{state} all components of the matter part of the stress tensor are integrable.
 
-For $R\ge1$ and $y\ne0$ let $N_R(y)=R\,(N(Ry)-1)$, and define $u_R$, $k_R$ in the same way. By (B2) they are at most $C/|y|$, and their derivatives are bounded on compact subsets of $\R^3\setminus0$. So every sequence $R\to\infty$ has a subsequence with limits $\hat N,\hat u,\gamma$, together with the derivatives. In harmonic coordinates $\Ric_k=-\half k^{lm}\partial_l\partial_mk_{ij}+O(|\partial k|^2)$. Multiply \eqref{two} and \eqref{Rk}, taken at $x=Ry$, by $R^3$. The terms quadratic in first derivatives are $O(R^{-1})$. The matter terms are of the form $R^3\rho_m(Ry)$; their integrals over compact subsets of $\R^3\setminus0$ tend to zero, because $m_0<\infty$. The vacuum terms tend to zero. So on $\R^3\setminus0$
-$$\Delta\hat N=\Delta\hat u=0,\qquad-\half\Delta\gamma_{ij}=\partial_i\partial_j(\hat N+2\hat u),\qquad\partial_i\gamma_{ij}=\half\partial_j\gamma_{ii},$$
-with the flat Laplacian; the last equation is (K1). A harmonic function on $\R^3\setminus0$ that is at most $C/|y|$ is a multiple of $1/|y|$. So $\hat N=-a/|y|$ and $\hat u=b/|y|$. Multiplying \eqref{two} by $\chi_R$ and integrating one finds $a=\lim G\int\chi_R(\rho+S)N\sqrt h$ and $2b=GM_u$; these limits exist by Lemma~\ref{weights} and $m_0<\infty$. So $a$ and $b$ do not depend on the subsequence. With $a'=a-2b$ the second equation gives $\gamma_{ij}=a'\partial_i\partial_j|y|+c_{ij}/|y|$ with constants $c_{ij}$, and the third gives $c_{ij}=2a'\delta_{ij}$, so $\gamma_{ij}=a'(3\delta_{ij}-n_in_j)/|y|$. The limits are independent of the subsequence, hence they are limits for $R\to\infty$. Now $16\pi GM(k)=\oint(\partial_i\gamma_{ij}-\partial_j\gamma_{ii})dS_j=16\pi a'$. For $h=u^4k$ one has $\gamma_{ij}+4\hat u\,\delta_{ij}$ in place of $\gamma_{ij}$, so $16\pi GM=16\pi a'+32\pi b$. Hence $GM(k)=a'$ and $GM=a'+2b=a$.
+For $R\ge1$ and $y\ne0$ let $N_R(y)=R\,(N(Ry)-1)$, and define $\beta_R$, $u_R$, $k_R$ in the same way. By (B2) they are at most $C/|y|$, and their derivatives are bounded on compact subsets of $\R^3\setminus0$. So every sequence $R\to\infty$ has a subsequence with limits $\hat N,\hat\beta,\hat u,\gamma$, together with the derivatives. In harmonic coordinates $\Ric_k=-\half k^{lm}\partial_l\partial_mk_{ij}+O(|\partial k|^2)$. Multiply the second equation in \eqref{ham}, \eqref{two} and \eqref{Rk}, taken at $x=Ry$, by $R^3$. The terms quadratic in $\partial V$, and $\beta\,\partial K$ and $K\,\partial\beta$, are $O(R^{-1})$. The matter terms are bounded by $C\,R^3\rho_m(Ry)$; their integrals over compact subsets of $\R^3\setminus0$ tend to zero, because $m_0<\infty$. The vacuum terms tend to zero as distributions: for $\psi\in C_c^\infty(\R^3\setminus0)$ their integral against $\psi(y)$ is, by \eqref{var}, of the form $W'[k_R]$ with $k_R$ as in Lemma~\ref{total}(b). So on $\R^3\setminus0$
+$$\Delta\hat N=\Delta\hat u=0,\qquad\partial_j(\partial_i\hat\beta_j+\partial_j\hat\beta_i)=0,\qquad-\half\Delta\gamma_{ij}=\partial_i\partial_j(\hat N+2\hat u),$$
+with the flat Laplacian, and $\partial_i\hat\beta_i=0$, $\partial_i\gamma_{ij}=\half\partial_j\gamma_{ii}$ by (K1). A harmonic function on $\R^3\setminus0$ that is at most $C/|y|$ is a multiple of $1/|y|$. So $\hat N=-a/|y|$, $\hat u=b/|y|$, and since $\Delta\hat\beta=0$, $\hat\beta_i=b_i/|y|$ with constants $b_i$. Now $\partial_i\hat\beta_i=-b_iy_i/|y|^3=0$ gives $\hat\beta=0$. Multiplying \eqref{two} by $\chi_R$ and integrating one finds $a=\lim\int\chi_R(G\rho+GS+|K|^2/4\pi)N\sqrt h$ and $2b=GM_u$; these limits exist by Lemma~\ref{weights} and $m_0<\infty$. So $a$ and $b$ do not depend on the subsequence.
+ With $a'=a-2b$ the equations for $\gamma$ give $\gamma_{ij}=a'\partial_i\partial_j|y|+c_{ij}/|y|$ with constants $c_{ij}$, and $c_{ij}=2a'\delta_{ij}$, so $\gamma_{ij}=a'(3\delta_{ij}-n_in_j)/|y|$. The limits are independent of the subsequence, hence they are limits for $R\to\infty$. Now $16\pi GM(k)=\oint(\partial_i\gamma_{ij}-\partial_j\gamma_{ii})dS_j=16\pi a'$. For $h=u^4k$ one has $\gamma_{ij}+4\hat u\,\delta_{ij}$ in place of $\gamma_{ij}$, so $16\pi GM=16\pi a'+32\pi b$. Hence $GM(k)=a'$ and $GM=a'+2b=a$. The momentum of the slices is the flux of $K/8\pi G$.
 \end{proof}
-From now on, integrals over $\R^3$ that contain $\rho$ or $S$ are limits with the cut-off $\chi_R$, and boundary terms are computed with \eqref{gam}.
+From now on, integrals over $\R^3$ that contain components of the stress tensor are limits with the cut-off $\chi_R$, and boundary terms are computed with \eqref{gam}.
+
+\subsection{Mass and the level sets of a harmonic coordinate}
+\begin{lemma}\label{levels}
+Let $q$ be a metric on $\R^3$ with $C^{-1}\delta\le q\le C\delta$ in coordinates that are harmonic for $q$, and let $q_{ij}=\delta_{ij}+\mathsf m\,(3\delta_{ij}-n_in_j)/r+o(r^{-1})$, correspondingly for the first derivatives. Then for $a=1,2,3$ and $w=|dx^a|_q$
+\begin{equation}\label{lev}
+\lim_{R\to\infty}\int\chi_R\Bigl(\frac{|\nabla^qdx^a|_q^2}w+R_q\,w\Bigr)dv_q=16\pi\,\mathsf m .
+\end{equation}
+\end{lemma}
+This is the formula of Bray, Kazaras, Khuri and Stern \cite{BKKS,St}. For $q=k$ and $\mathsf m=GM(k)$ it reads $16\pi GM(k)=\int|\Hs x^a|^2|dx^a|^{-1}dv$.
+\begin{proof}
+Let $a=1$. We have $w\ge1/C$. Let $\kappa_G$ be the Gauss curvature of the level sets of $x^1$. Bochner's formula and the Gauss equation give, see \cite{St,BKKS},
+\begin{equation}\label{level}
+2\Delta_qw=\frac{|\nabla^qdx^1|_q^2}w+(R_q-2\kappa_G)\,w .
+\end{equation}
+Integrate over $|x|<\varrho$. By the coarea formula $\int\kappa_Gw\,dv_q=\int dt\int_{x^1=t}\kappa_G\,dA$, and $\{x^1=t,\ |x|<\varrho\}$ is a disc, because $x^1$ is a coordinate of one global chart. So the inner integral is $2\pi$ minus the total geodesic curvature of its boundary. To first order $w=1-\half\mathsf m(3-n_1^2)/r$, and the total geodesic curvature is $2\pi-2\pi\mathsf m(1-t^2/\varrho^2)/\varrho$. So for $\varrho\to\infty$ the boundary terms are $2\oint\partial_rw\,dS\to\frac{32}3\pi\mathsf m$ and $2\int_{-\varrho}^\varrho2\pi\mathsf m(1-t^2/\varrho^2)\,dt/\varrho=\frac{16}3\pi\mathsf m$, together $16\pi\mathsf m$. The integral with $\chi_R$ is an average of the integrals over balls with $R\le\varrho\le2R$.
+\end{proof}
 
 \subsection{The mass}
-Since $u^5\sqrt k=u^{-1}\sqrt h$, \eqref{MM} and Lemma~\ref{weights} with $F_0=u^{-1}$, $F_{ij}=0$ give
+Since $u^5\sqrt k=u^{-1}\sqrt h$, \eqref{MM} and Lemma~\ref{weights} with $F_0=u^{-1}$, $F^i=0$, $F_{ij}=0$ give
 \begin{equation}\label{massv}
-|M-M(k)-m_*|=\Bigl|\int\rho_\vac\,u^{-1}\sqrt h\,d^3x\Bigr|\le C\eps_L\,(Y/G+m_0).
+|M-M(k)-m_K-m_*|=\Bigl|\int\rho_\vac\,u^{-1}\sqrt h\,d^3x\Bigr|\le C\eps_L\,(Y/G+m_0).
 \end{equation}
 
-\subsection{Matter pays for the gradient energy}
-\emph{Lapse and conformal factor.} Multiply the first equation in \eqref{two} by $1-u$ and the second by $1-N$ and integrate; the boundary terms vanish in the limit.
+\subsection{Matter pays for the gradient energy}\label{sec:pay}
+In the five steps below $\mathcal V$ stands for terms from the vacuum, which are at most $C\eps_L(Y+Gm_0)$ by Lemma~\ref{weights}. The matter parts are estimated with Lemma~\ref{state}.
+
+\emph{(i) Extrinsic curvature.} By \eqref{K} and the momentum constraint in \eqref{ham}, and since the flux of $K_{ij}\beta^j$ vanishes at infinity by \eqref{gam},
+\begin{equation}\label{Kpay}
+\int N|K|^2\sqrt h\,d^3x=\int K^{ij}\nabla^h_i\beta_j\sqrt h\,d^3x=-8\pi G\int J_i\beta^i\sqrt h\,d^3x\le8\pi G\int N\rho_m\sqrt h\,d^3x+\mathcal V,
+\end{equation}
+because $|J_{m,i}\beta^i|\le|J_m|_h|\beta|_h\le\rho_mN$; the weight $\beta^i$ of $J_\vac$ tends to zero at infinity. So $\int|K|^2\sqrt h\le CGm_0+\mathcal V$.
+
+\emph{(ii) Lapse and conformal factor.} Multiply the first equation in \eqref{two} by $1-u$ and the second by $1-N$ and integrate; the boundary terms vanish in the limit.
 \begin{equation}\label{gradNu}
-\int|du|^2dv=2\pi G\int\rho\,\frac{u-1}u\,\sqrt h\,d^3x,\qquad\int u^2|dN|^2dv=4\pi G\int(\rho+S)N(1-N)\sqrt h\,d^3x .
-\end{equation}
-By Lemma~\ref{state} the matter parts are at most $CGm_0$, and by Lemma~\ref{weights} the vacuum parts are at most $C\eps_L(Y+Gm_0)$.
-
-\emph{The metric $k$.} Let $X_a=\nabla x^a$, with components $X_a^i=k^{ia}$. By (K1) $\operatorname{div}X_a=\Delta x^a=0$. Bochner's formula, and the product rule for a function $f$, give
-\begin{align}
-\half\Delta|X_a|^2&=|\Hs x^a|^2+\Ric_k(X_a,X_a),\label{Boch}\\
-\Hs f(X_a,X_a)&=\operatorname{div}\bigl(X_a(f)\,X_a\bigr)-\Hs x^a(X_a,\nabla f).\label{Hf}
-\end{align}
-Sum \eqref{Boch} over $a=1,2,3$, insert \eqref{Rk}, use \eqref{Hf} for $f=\lambda+\sigma$, and integrate. By \eqref{gam} $\sum_a|X_a|^2=\sum_ak^{aa}=3-8GM(k)/r+o(r^{-1})$, so the boundary term from \eqref{Boch} is $16\pi GM(k)$, and that from \eqref{Hf} is the flux of $d(\lambda+\sigma)$, which is $4\pi GM(k)$. The result is
-\begin{equation}\label{key2}
 \begin{aligned}
-\sum_a\int|\Hs x^a|^2dv={}&12\pi G\,M(k)+\sum_a\int\Bigl\{\Hs x^a\bigl(X_a,\nabla(\lambda+\sigma)\bigr)-(X_a\lambda)^2+2(X_a\sigma)(X_a\lambda)+(X_a\sigma)^2\\
-&-\bigl(\langle d\sigma,d\lambda\rangle+\half|d\sigma|^2\bigr)|X_a|^2\Bigr\}dv-8\pi G\int\Bigl(u^2S^{ij}\delta_{ij}-\frac S{2u^2}\sum_a|X_a|^2\Bigr)\sqrt h\,d^3x .
+\int|du|^2dv&=\frac18\int(|K|^2+16\pi G\rho)\,\frac{u-1}u\,\sqrt h\,d^3x,\\
+\int u^2|dN|^2dv&=\int\bigl(|K|^2+4\pi G(\rho+S)\bigr)N(1-N)\sqrt h\,d^3x .
 \end{aligned}
 \end{equation}
-Here $\sum_aS_{ij}X_a^iX_a^j=u^8S^{ij}\delta_{ij}$ and $\sqrt k=u^{-6}\sqrt h$ were used, with the indices of $S^{ij}$ raised by $h$.
+Both are at most $CGm_0+C\int|K|^2\sqrt h+\mathcal V$.
 
-We estimate the right side. The first term in the braces is at most $\half\sum_a|\Hs x^a|^2+C(|d\lambda|^2+|d\sigma|^2)$, and the other terms are at most $C(|d\lambda|^2+|d\sigma|^2)$. In the last integral the matter part is at most $CGm_0$. The weight $F_{ij}=u^2\delta_{ij}-\half u^{-2}\sum_a|X_a|^2h_{ij}$ of the vacuum part tends to $-\half\delta_{ij}$, so Lemma~\ref{weights} applies. There remains the term with $M(k)$. That it is not negative does not help here; but it is an integral over sources, by \eqref{MM}:
+\emph{(iii) The mass of $k$.} By \eqref{MM} it is an integral over the sources:
 \begin{equation}\label{Mk}
-GM(k)=G\int\bigl[(\rho+S)N-\rho\,u^{-1}\bigr]\sqrt h\,d^3x\le CGm_0+C\eps_L(Y+Gm_0).
+GM(k)=\int\Bigl[\bigl(G\rho+GS+\tfrac{|K|^2}{4\pi}\bigr)N-\bigl(G\rho+\tfrac{|K|^2}{16\pi}\bigr)u^{-1}\Bigr]\sqrt h\,d^3x\le CGm_0+C\!\int|K|^2\sqrt h\,d^3x+\mathcal V.
 \end{equation}
-In harmonic coordinates $\Hs x^a$ has the components $-\Gamma^a_{ij}$, and $\partial k$ is linear in the Christoffel symbols. So $\int|\partial k|^2\le C\sum_a\int|\Hs x^a|^2dv$. Together with \eqref{gradNu} we have $Y\le CGm_0+C\eps_L(Y+Gm_0)$, and if $C\eps_L\le\half$, then
+
+\emph{(iv) The metric $k$.} In harmonic coordinates $\Hs x^a$ has the components $-\Gamma^a_{ij}$, and $\partial k$ is linear in the Christoffel symbols. So by Lemma~\ref{levels}, with \eqref{gam} and $R(k)=0$,
+\begin{equation}\label{dk}
+\int|\partial k|^2d^3x\le C\sum_a\int|\Hs x^a|^2dv\le C\,GM(k).
+\end{equation}
+
+\emph{(v) The shift.} For a vector field with divergence zero on the space $h$ integration by parts gives
+\begin{equation}\label{shift}
+2\int|\nabla^h\beta|_h^2\sqrt h\,d^3x=\int|\mathcal L_\beta h|_h^2\sqrt h\,d^3x+2\int\Ric_h(\beta,\beta)\sqrt h\,d^3x,\qquad|\mathcal L_\beta h|_h^2=4N^2|K|^2 .
+\end{equation}
+Write $\Ric_h$ as a derivative of Christoffel symbols plus terms quadratic in them, and integrate by parts once more. As $\beta$ is bounded, the last integral is at most $C\int|\partial h|\,|\partial\beta|+C\int|\partial h|^2$. So $\int|\partial\beta|^2\le C\int(|K|^2+|\partial u|^2+|\partial k|^2)d^3x$.
+
+Inserting (i) in (ii) and (iii), then (iii) in (iv), and all in (v), we get $Y\le CGm_0+C\eps_L(Y+Gm_0)$. $Y$ is finite by (B2). If $C\eps_L\le\half$, then
 \begin{equation}\label{Y}
 Y\le C\,G\,m_0 .
 \end{equation}
+For static bodies (i) and (v) are empty, and the proof is shorter than that of version 2.0, which used the sum of Bochner's formulas for the three coordinates and \eqref{Rk} for the step (iv).
 
 \subsection{End of the proof}
-Since $\sqrt h=u\cdot u^5\sqrt k$, $m_0\le\Lambda m_*$. So \eqref{massv} and \eqref{Y} give $|M-M(k)-m_*|\le C\eps_Lm_*$, and \eqref{Mk} gives $M(k)\le Cm_*$. $k$ is a complete metric on $\R^3$ with $R(k)=0$, and $k-\delta=O(r^{-1})$ with the corresponding derivatives. By the positive mass theorem \cite{SY1,Wi} $M(k)\ge0$, with equality only for flat $k$. If $M=0$ and the last $C\eps_L\le\half$, then $m_*=0$, so $m_0=0$, $Y=0$, and $V$ is constant. If $T^\cl=0$ and all states are ground states, then $\rho_m=0$, $m_0=0$, and the same conclusion holds, which is Corollary~\ref{Co}. \hfill$\square$
+Since $\sqrt h=u\cdot u^5\sqrt k$, $m_0\le\Lambda m_*$. So \eqref{massv} and \eqref{Y} give $|M-M(k)-m_K-m_*|\le C\eps_Lm_*$, and \eqref{Kpay} and \eqref{Mk} give $M(k)+m_K\le Cm_*$. $M(k)\ge0$ by \eqref{lev}. If $M=0$ and the last $C\eps_L\le\half$, then $m_*=0$, so $m_0=0$, $Y=0$, and $V$ is constant. If $T^\cl=0$ and all states are ground states, then $\rho_m=0$, $m_0=0$, and the same conclusion holds, which is Corollary~\ref{Co} for the class $\cK$. For static metrics $h=u^4\delta$ in $\cB$ the slices are maximal and (K1) is satisfied, which gives the second part of Corollary~\ref{C1}. \hfill$\square$
 
 \subsection{Theorem \ref{T2}}
+In this and the next section the metrics are static, $\beta=0$. Lemma~\ref{Wp} and Lemmas~\ref{total} to \ref{weights} hold with $V=(N,h)$, $u=1$, without any condition on the coordinates.
+
 Let $\mathfrak g^{ab}=\sqrt{-g}\,g^{ab}=\eta^{ab}+H^{ab}$. In harmonic coordinates $\partial_iH^{ij}=0$, and the Einstein equations in the form of Landau and Lifshitz read, for static fields,
 \begin{equation}\label{LL}
 \Delta H^{ab}+\partial_k(H^{kl}\partial_lH^{ab})=16\pi G\,|g|\,T^{ab}+Q^{ab}(H;\partial H,\partial H),\qquad|Q^{ab}|\le C|\partial H|^2,
@@ -496,15 +623,15 @@ with $|g|=N^2\det h$. For small $e$ the quantities $H^{ab}$ and $(N-1,h-\delta)$
 \begin{equation}
 M=m_*+\lim_{R\to\infty}\int\chi_R\,\rho_\vac\det h\,d^3x+\frac1{16\pi G}\int Q^{00}.
 \end{equation}
-With $\det h=[N+(\sqrt h-N)]\sqrt h$ the vacuum part is $\hbar\sum(W+W'[\delta N=\sqrt h-N])$, at most $C\,n\hbar\beta L^{-2}Q[U]$. $\int\chi_R\,\rho\det h$ is bounded, because $\partial H=O(r^{-2})$. As the vacuum part converges and $\rho_m\ge0$, $m_*$ is finite and $M$ exists. By Lemma~\ref{Wp} and (B3) $|M-m_*|\le CY/G+C\eps_L(Y/G+m_*)$.
+With $\det h=[N+(\sqrt h-N)]\sqrt h$ the vacuum part is $\hbar\sum(W+W'[\delta N=\sqrt h-N])$, at most $C\,n\hbar\Theta L^{-2}Q[U]$. $\int\chi_R\,\rho\det h$ is bounded, because $\partial H=O(r^{-2})$. As the vacuum part converges and $\rho_m\ge0$, $m_*$ is finite and $M$ exists. By Lemma~\ref{Wp} and (B3) $|M-m_*|\le CY/G+C\eps_L(Y/G+m_*)$.
 
 Now multiply \eqref{LL} by $H_{ab}$, indices lowered with $\eta$, and integrate. The terms with $\partial(H\partial H)$ and $Q$ are at most $CeY$, the matter part is at most $CeGm_*$ by Lemma~\ref{state}. The vacuum part is $16\pi G\hbar\sum W'$ with $\delta N=\sqrt h\,H_{00}$, $\delta h_{ij}=-2N\sqrt h\,H_{ij}$, by \eqref{var} and $|g|T^{ij}=N^2\det h\,S^{ij}$, at most $C\eps_L(Y+Gm_*)$. So $Y\le C(e+\eps_L)(Y+Gm_*)$ (here $\int|\partial U|^2\le CY$), hence $Y\le C(e+\eps_L)Gm_*$ if $C(e+\eps_L)\le\half$. This gives $M\ge(1-Ce-C\eps_L)m_*$. If $M=0$, then $m_*=0$, $Y=0$ and the metric is flat. \hfill$\square$
 
 \subsection{Two other systems of coordinates}
-The method does not need the splitting $h=u^4k$. What it needs is a system of coordinates that is harmonic for one of the metrics $k$, $h$ or $N^2h$.
+The method does not need the splitting $h=u^4k$. What it needs is a system of coordinates that is harmonic for one of the metrics $k$, $h$ or $N^2h$. We show this for static metrics.
 
 \begin{proposition}\label{other}
-Let $g$ be in $\cB(\Lambda,L)$, solve \eqref{SCE}, and let $C\eps_L\le\half$ with a suitable $C=C(\Lambda)$.
+Let $g$ be static, in $\cB(\Lambda,L)$, solve \eqref{SCE}, and let $C\eps_L\le\half$ with a suitable $C=C(\Lambda)$.
 
 (a) Let the coordinates be harmonic for $h$: $\partial_i(\sqrt h\,h^{ij})=0$. For a unit vector $e\in\R^3$ put $w=|d(e\cdot x)|_h$. Then
 \begin{equation}
@@ -523,41 +650,37 @@ In both cases $m_0=0$ implies that the metric is flat. In (a) $M=0$ implies the 
 Part (b) uses the coordinates of Theorem~\ref{T2}, without the smallness of $H$, and its proof uses no positive mass theorem. The integral in (b) is positive for ordinary matter, but not for every matter with the dominant energy condition.
 
 \begin{proof}
-(a) We use the notation of the proof of Theorem~\ref{T1} with $u=1$, $\sigma=0$ and $k=h$; only $R(k)=0$ is missing. Instead of \eqref{Rk} we have \eqref{Rij}. The proof of Lemma~\ref{inf} with $\hat u=0$ gives $GM=a=G\int(\rho+S)N\sqrt h$ and \eqref{gam} with $M$ in place of $M(k)$. Rotate the coordinates such that $e\cdot x=x^1$. By (B1) $w\ge1/C$. Let $K$ be the Gauss curvature of the level sets of $x^1$. Bochner's formula and the Gauss equation give, see \cite{St,BKKS},
-\begin{equation}\label{level}
-2\Delta w=\frac{|\Hs x^1|^2}w+(R_h-2K)\,w .
-\end{equation}
-Integrate over $|x|<R$. By the coarea formula $\int Kw\,dv=\int dt\int_{x^1=t}K\,dA$, and $\{x^1=t,\ |x|<R\}$ is a disc, so the inner integral is $2\pi$ minus the total geodesic curvature of its boundary. By \eqref{gam} $w=1-\half GM(3-n_1^2)/r$ to first order, and the total geodesic curvature is $2\pi-2\pi GM(1-t^2/R^2)/R$. So for $R\to\infty$ the boundary terms are $2\oint\partial_rw\,dS\to\frac{32}3\pi GM$ and $2\int_{-R}^R2\pi GM(1-t^2/R^2)\,dt/R=\frac{16}3\pi GM$, together
+(a) The proof of Lemma~\ref{inf} with $u=1$, $\hat u=0$, $\beta=0$ and $h$ in place of $k$ applies, with \eqref{Rij} in place of \eqref{Rk}; $R(k)=0$ was not used there except in \eqref{Rk}. It gives $GM=a=G\int(\rho+S)N\sqrt h$ and \eqref{gam} for $h$ with $M$ in place of $M(k)$. Rotate the coordinates such that $e\cdot x=x^1$. Lemma~\ref{levels} for $q=h$, $\mathsf m=GM$, and $R_h=16\pi G\rho$ give
 \begin{equation}\label{BKKS}
-16\pi GM=\int\Bigl(\frac{|\Hs x^1|^2}w+16\pi G\rho\,w\Bigr)\sqrt h\,d^3x .
+16\pi GM=\int\Bigl(\frac{|\nabla^hdx^1|_h^2}w+16\pi G\rho\,w\Bigr)\sqrt h\,d^3x .
 \end{equation}
-$w$ is a smooth function of $h$ that tends to $1$, and Lemma~\ref{weights} bounds the vacuum part by $C\eps_L(Y/G+m_0)$. It remains to show \eqref{Y}. For $N$ we have \eqref{gradNu}. For $h$ we sum \eqref{Boch} as before; the boundary terms are $16\pi GM-4\pi GM$, and
-\begin{equation}\label{key3}
-\sum_a\int|\Hs x^a|^2dv=12\pi GM+\sum_a\int\Bigl\{\Hs x^a(X_a,\nabla\lambda)-(X_a\lambda)^2-8\pi G\bigl(S_{ij}+\half(\rho-S)h_{ij}\bigr)X_a^iX_a^j\Bigr\}dv .
-\end{equation}
-The right side is estimated as before, with $GM=G\int(\rho+S)N\sqrt h$. Since $m_0\le C\int\rho_mw\sqrt h$, all claims follow.
+$w$ is a smooth function of $h$ that tends to $1$, and Lemma~\ref{weights} bounds the vacuum part by $C\eps_L(Y/G+m_0)$. It remains to show \eqref{Y}. For $N$ we have \eqref{gradNu} with $u=1$. For $h$, \eqref{BKKS} for the three coordinates and $\rho_m\ge0$ give $\int|\partial h|^2\le CGM+\mathcal V$, and $GM=G\int(\rho+S)N\sqrt h\le CGm_0+\mathcal V$. Since $m_0\le C\int\rho_mw\sqrt h$, all claims follow.
 
-(b) The coordinates are harmonic for $q=N^2h$, because $\sqrt q\,q^{ij}=N\sqrt h\,h^{ij}$. The conformal change of \eqref{Rij} to $q$ is
+(b) The coordinates are harmonic for $q=N^2h$, because $\sqrt q\,q^{ij}=N\sqrt h\,h^{ij}$. With $\lambda=\log N$ the conformal change of \eqref{Rij} to $q$ is
 \begin{equation}\label{Rq}
 \Ric_q=2\,d\lambda\otimes d\lambda+8\pi G\,(S_{ij}-S\,h_{ij}).
 \end{equation}
-In the proof of Lemma~\ref{inf} for $(N,q)$ the equation for $\gamma$ is now $\Delta\gamma_{ij}=0$, so $\gamma_{ij}=c_{ij}/|y|$, and $\partial_i\gamma_{ij}=\half\partial_j\gamma_{ii}$ gives $c_{ij}=0$. So $q-\delta=o(r^{-1})$, and $h=N^{-2}q$ gives $GM=a=G\int(\rho+S)N\sqrt h$. Bochner's formula for $q$ has no boundary term. With $X_a^i=q^{ia}$ and $dv_q=N^3\sqrt h\,d^3x$
+In the proof of Lemma~\ref{inf} for $(N,q)$ the equation for $\gamma$ is now $\Delta\gamma_{ij}=0$, so $\gamma_{ij}=c_{ij}/|y|$, and $\partial_i\gamma_{ij}=\half\partial_j\gamma_{ii}$ gives $c_{ij}=0$. So $q-\delta=o(r^{-1})$, and $h=N^{-2}q$ gives $GM=a=G\int(\rho+S)N\sqrt h$. Let $X_a^i=q^{ia}$, a vector field with divergence zero. Bochner's formula
+\begin{equation}\label{Boch}
+\half\Delta_q|X_a|_q^2=|\nabla^qdx^a|_q^2+\Ric_q(X_a,X_a),
+\end{equation}
+summed over $a$ and integrated, has no boundary term. With $dv_q=N^3\sqrt h\,d^3x$
 \begin{equation}\label{key4}
 \sum_a\int|\nabla^qdx^a|_q^2\,dv_q+2\sum_a\int(X_a\lambda)^2dv_q=8\pi G\int\frac1N\Bigl(S\sum_ah^{aa}-S^{ij}\delta_{ij}\Bigr)\sqrt h\,d^3x .
 \end{equation}
 The matter part of the right side is at most $CGm_0$, and the weights of the vacuum part tend to $2\delta_{ij}$. By Lemma~\ref{weights} $Y\le CGm_0+C\eps_L(Y+Gm_0)$, hence \eqref{Y}. The vacuum part of $\int(\rho+S)N\sqrt h$ is at most $C\eps_L(Y/G+m_0)$ by the same lemma. If $m_0=0$, then $Y=0$.
 \end{proof}
-For a metric of the class $\cK$ \eqref{level} can be used for $k$ in the same way. The result is $16\pi GM(k)=\int|\Hs x^1|^2|dx^1|^{-1}dv$, a direct proof of $M(k)\ge0$ in this class.
 
 \section{The vacuum stress at a point, and existence}\label{sec:ex}
+This section is needed for the examples only.
 \begin{lemma}\label{point}
-Let $L=1$, let $U$ be real with (B1) and $|\partial^jH|\le\Lambda(1+r)^{-1-j}$ for $0\le j\le9$, and let $t_2$ be the local tensor in \eqref{tau}. Then in orthonormal frames
+Let $L=1$, let $U$ be real with (B1), maximal slices and $|\partial^jH|\le\Lambda(1+r)^{-1-j}$ for $0\le j\le9$, and let $t_2$ be the local tensor in \eqref{tau}. Then in orthonormal frames
 \begin{equation}\label{pointb}
 |\langle T_{ab}\rangle_0(x)|\le C\hbar\,\bigl\{(1+|c_3|+|c_4|)(1+r)^{-5}+|\log\mu(1+r)|\,|t_2(x)|\bigr\}.
 \end{equation}
 \end{lemma}
 \begin{proof}
-\emph{Scaling.} Fix $x_0$, let $\varrho=1+|x_0|$ and $\tilde U(y)=U(x_0+\varrho y)$, $\tilde H=\tilde U-U_\infty$. By \eqref{var} and \eqref{tau}, $\langle T\rangle_0(x_0)$ is $\varrho^{-4}$ times the same expression for $\tilde U$ at $y=0$, with $\tilde m=m\varrho$, $\tilde\mu=\mu\varrho$. We may assume $|x_0|\ge3$; otherwise $\varrho$ is bounded, and \eqref{ab} without the factors $\varrho^{-1}$, which is then enough, follows from Lemma~\ref{ker} and \eqref{Taylor}. Then
+\emph{Scaling.} Fix $x_0$, let $\varrho=1+|x_0|$ and $\tilde U(y)=U(x_0+\varrho y)$, $\tilde H=\tilde U-U_\infty$. By \eqref{var} and \eqref{tau}, $\langle T\rangle_0(x_0)$ is $\varrho^{-4}$ times the same expression for $\tilde U$ at $y=0$, with $\tilde m=m\varrho$, $\tilde\mu=\mu\varrho$. We may assume that $|x_0|$ is larger than a constant $C(\Lambda)\ge3$; otherwise $\varrho$ is bounded, and \eqref{ab} without the factors $\varrho^{-1}$, which is then enough, follows from Lemma~\ref{ker} and \eqref{Taylor}. Then
 \begin{equation}\label{Ht}
 |\partial^j\tilde H|\le C\varrho^{-1}\ (|y|\le\half,\ j\le9),\qquad\int|\tilde H|^2e^{-|y|^2/q}dy\le C\varrho^{-2}q^{1/2}\ (q>0),
 \end{equation}
@@ -565,35 +688,39 @@ because $|\tilde H(y)|\le\Lambda\varrho^{-1}|y+x_0/\varrho|^{-1}$. The local ter
 \begin{equation}\label{ab}
 \text{(a)}\ \ |t_s-s^{-3}(t_0+st_1+s^2t_2)|\le C\varrho^{-1}\ (s\le1),\qquad\text{(b)}\ \ |t_s-s^{-3}t_0|\le C\varrho^{-1}s^{-7/4}\ (s\ge1);
 \end{equation}
-the interval between $1$ and $\tilde\mu^{-2}$ contributes $|\log\tilde\mu^2|\,|t_2|$. The tensor $t_s$ contains $\partial_x^\alpha\partial_y^\beta K_s(0,0)$ with $|\alpha|=|\beta|=1$, $\omega^2K_s$ (from the derivatives in $\tau$) and $\partial_sK_s=\Box_EK_s$, under the integral over $\omega$. Here $K_s(x,y)=T_s(x,y)/v(y)$, symmetric in $x,y$, for fixed $\omega$.
+the interval between $1$ and $\tilde\mu^{-2}$ contributes $|\log\tilde\mu^2|\,|t_2|$. The tensor $t_s$ contains $\partial_x^I\partial_y^{I'}K_s(0,0)$ with $|I|=|I'|=1$, $\omega\,\partial_x^IK_s$ and $\omega^2K_s$ (from the derivatives in $\tau$) and $\partial_sK_s=\Box_EK_s$, under the integral over $\omega$. Here $K_s(x,y)=T_s(x,y)/v(y)$ for fixed $\omega$; exchanging $x$ and $y$ changes the sign of $\omega$.
 
-\emph{An identity.} Let $q$ solve $v_1\partial_tq=\partial_i(a_1^{ij}\partial_jq)-\omega^2c_1v_1q$ and let $p$ solve $v\partial_rp=\partial_i(a^{ij}\partial_jp)-\omega^2cv\,p$. Then
+\emph{An identity.} Let $q$ solve the equation $\partial_tq=-Dq$ for a metric $U_1$ and with $-\omega$ in place of $\omega$, and let $p$ solve $\partial_rp=-Dp$ for $U$ and $\omega$. Then
 \begin{equation}\label{ident}
-\frac{d}{dr}\int v_1q_{s-r}p_r=\int\partial_iq\,(a_1-a)^{ij}\partial_jp+\omega^2\int(c_1v_1-cv)\,qp+\int(v_1-v)\,q\,\partial_rp ,
+\begin{aligned}
+\frac{d}{dr}\int v_1q_{s-r}p_r={}&\int\partial_iq\,(a_1-a)^{ij}\partial_jp+\omega\int(v_1\mathsf b_1-v\mathsf b)^i\,(q\,\partial_ip-p\,\partial_iq)\\
+&+\omega^2\int(c_1v_1-cv)\,qp+\int(v_1-v)\,q\,\partial_rp ,
+\end{aligned}
 \end{equation}
 where the time argument of $q$ is $s-r$. No derivative of a coefficient occurs.
 
-\emph{(a)} Let $\tilde U^{\rm in}=U_\infty+\chi(4y)\tilde H$, a metric that agrees with $\tilde U$ for $|y|\le\frac14$ and whose nine derivatives are $O(\varrho^{-1})$ everywhere, by \eqref{Ht}. For it (a) follows as in \eqref{Taylor} without integration over $z$: Lemma~\ref{Phi} holds with the same proof for $\partial_x^\alpha\partial_y^\beta K_1(0,0)$ in place of $T_1(0,0)$, the Taylor remainder is $O(\eps^6)$ times sixth derivatives, which are $O(\varrho^{-1})$, and two derivatives cost $s^{-1}$; for $\partial_sK_s$ differentiate \eqref{Taylor} in $\eps$. For the difference between $\tilde U$ and $\tilde U^{\rm in}$ use \eqref{ident} with $q=\partial_x^\alpha K^{\rm in}(\cdot,x)$, $p=\partial_x^\beta K(\cdot,x)$ at $x=0$, $|\alpha|\le2$, $|\beta|\le1$. Integrated from $0$ to $s$ the left side is $\partial^\alpha\partial^\beta(K_s-K_s^{\rm in})(0,0)$. On the right side only $|y|\ge\frac14$ contributes. There $|q|+|\partial q|\le Ce^{-c|y|^2-c/s-c\,\omega^2(s-r)}$ by \eqref{kernel}. For $p$ we use duality: if $g\in L^2$ has support in $|y|\ge\frac18$, then $e^{-rD}g$ solves the heat equation for $|x|<\frac18$ with initial value zero and smooth coefficients; we take out the factor $e^{-r\omega^2\min c}$ and use interior regularity, so $|\partial^\beta(e^{-rD}g)(0)|\le C(1+\omega^2)^ce^{-c\,\omega^2r}\|g\|$. So $p$ is bounded in $L^2(|y|\ge\frac18)$ by $C(1+\omega^2)^ce^{-c\,\omega^2r}$, and it vanishes there for $r\to0$. Multiplying its equation by $p$ and by $\partial_rp$, with cut-off functions, one obtains the same bound for $\partial p$ and $\partial_rp$ in $L^2([0,s]\times\{|y|\ge\frac14\})$. With \eqref{Ht} and the Schwarz inequality the right side is at most $C\varrho^{-1}e^{-c/s}(1+\omega^2)^ce^{-c\,\omega^2s}$, and the integral over $\omega$ is at most $C\varrho^{-1}$.
+\emph{(a)} Let $\tilde U^{\rm in}=U_\infty+\chi(4y)\tilde H$, a metric that agrees with $\tilde U$ for $|y|\le\frac14$ and whose nine derivatives are $O(\varrho^{-1})$ everywhere, by \eqref{Ht}; it satisfies (B1) with $2\Lambda$ since $\varrho$ is large. For it (a) follows as in \eqref{Taylor} without integration over $z$: Lemma~\ref{Phi} holds with the same proof for $\partial_x^I\partial_y^{I'}K_1(0,0)$ in place of $T_1(0,0)$, also with a factor $\omega$ or $\omega^2$, the Taylor remainder is $O(\eps^6)$ times sixth derivatives, which are $O(\varrho^{-1})$, and two derivatives cost $s^{-1}$; for $\partial_sK_s$ differentiate \eqref{Taylor} in $\eps$. For the difference between $\tilde U$ and $\tilde U^{\rm in}$ use \eqref{ident} with $q=\partial_x^IK^{\rm in}(x,\cdot)$, $p=\partial_x^{I'}K(\cdot,x)$ at $x=0$, $|I|\le2$, $|I'|\le1$. Integrated from $0$ to $s$ the left side is $\partial^I\partial^{I'}(K_s-K_s^{\rm in})(0,0)$. On the right side only $|y|\ge\frac14$ contributes. There $|q|+|\partial q|\le Ce^{-c|y|^2-c/s-c\,\omega^2(s-r)}$ by \eqref{kernel}. For $p$ we use duality: if $g\in L^2$ has support in $|y|\ge\frac18$, then $e^{-rD}g$ solves the heat equation for $|x|<\frac18$ with initial value zero and smooth coefficients. Interior regularity in the time interval of length $(1+\omega^2)^{-1}$ before $r$, where the solution is continued by zero for negative times, and \eqref{res} give $|\partial^{I'}(e^{-rD}g)(0)|\le C(1+\omega^2)^Ce^{-c\,\omega^2r}\|g\|$. So $p$ is bounded in $L^2(|y|\ge\frac18)$ by $C(1+\omega^2)^Ce^{-c\,\omega^2r}$, and it vanishes there for $r\to0$. Multiplying its equation by $p$ and by $\partial_rp$, with cut-off functions, and integrating the drift term by parts so that no derivative of a coefficient occurs, one obtains the same bound, with a larger power of $1+\omega^2$, for $\partial p$ and $\partial_rp$ in $L^2([0,s]\times\{|y|\ge\frac14\})$. With \eqref{Ht} and the Schwarz inequality the right side is at most $C\varrho^{-1}e^{-c/s}(1+\omega^2)^Ce^{-c\,\omega^2s}$, and the integral over $\omega$ is at most $C\varrho^{-1}$.
 
-\emph{(b)} Let $E_s$ be the kernel for flat space, $F_s=K_s-E_s$, and let $\varphi,\varphi'$ have support in $|y|\le\frac14$ and norm one in $L^2$. Use \eqref{ident} with $v_1=c_1=1$, $a_1=\delta$, $q_t=E_t\varphi$, $p_r=K_r\varphi'$. By \eqref{nash} and \eqref{res}, for all $r>0$ and with a common factor $e^{-c\,\omega^2r}$,
+\emph{(b)} Let $E_s$ be the kernel for flat space, $F_s=K_s-E_s$, and let $\varphi,\varphi'$ have support in $|y|\le\frac14$ and norm one in $L^2$. Use \eqref{ident} with $U_1=(1,0,\delta)$, $q_t=E_t\varphi$, $p_r=K_r\varphi'$. By \eqref{nash} and \eqref{res}, for all $r>0$ and with a common factor $e^{-c\,\omega^2r}$,
 $$\|p_r\|\le C(1+r)^{-3/4},\qquad\|\partial p_r\|\le Cr^{-1/2}(1+r)^{-3/4},\qquad\|\partial_rp_r\|\le Cr^{-1}(1+r)^{-3/4}.$$
 By \eqref{Ht} and Gaussian bounds, with a common factor $e^{-c\,\omega^2t}$,
 \begin{align*}
 \|\tilde Hq_t\|&\le C\varrho^{-1}(1+t)^{-5/4},\qquad\|\tilde H\partial q_t\|\le C\varrho^{-1}t^{-1/2}(1+t)^{-5/4},\\
 \|\tilde H\partial_tq_t\|&\le C\varrho^{-1}(1+t)^{-9/4}\quad(t\ge\tfrac14).
 \end{align*}
-Integrate \eqref{ident} over $0\le r\le s$, $s\ge\half$. The first term on the right gives $C\varrho^{-1}s^{-5/4}$; the second $C\varrho^{-1}\omega^2s^{-3/4}$, with $\omega^2e^{-c\,\omega^2s}\le Cs^{-1}$. In the third, for $r\ge s/2$, one finds $C\varrho^{-1}s^{-7/4}$; for $r\le s/2$ integrate by parts in $r$ and find $C\varrho^{-1}s^{-3/2}$. At $r=0$ the left side is $\int(E_s\varphi)\varphi'/v$, which differs from $\int(E_s\varphi)\varphi'$ by $C\varrho^{-1}s^{-3/2}$. So $|\int\varphi F_s\varphi'|\le C\varrho^{-1}s^{-5/4}e^{-c\,\omega^2s}$. For fixed $\varphi'$ the function $F_s\varphi'$ solves in $|x|<\frac14$ a heat equation with smooth coefficients and the right side $-(D-D_{\rm flat})E_s\varphi'$, which is $O(\varrho^{-1}s^{-3/2}e^{-c\,\omega^2s})$ with its derivatives. By interior regularity the bound holds for the derivatives at $x=0$, and then in the same way for the second variable. So $|\partial_x^\alpha\partial_y^\beta F_s(0,0)|\le C\varrho^{-1}s^{-5/4}e^{-c\,\omega^2s}$ for $s\ge1$, $|\alpha|\le2$, $|\beta|\le1$, and the integral over $\omega$ gives (b). The change from coordinates to orthonormal frames costs $O(\varrho^{-1}s^{-3})$.
+Integrate \eqref{ident} over $0\le r\le s$, $s\ge\half$. The first term on the right gives $C\varrho^{-1}s^{-5/4}$; the second $C\varrho^{-1}|\omega|(s^{-5/4}+s^{-3/4})$ and the third $C\varrho^{-1}\omega^2s^{-3/4}$, with $|\omega|^je^{-c\,\omega^2s}\le Cs^{-j/2}$. In the fourth, for $r\ge s/2$, one finds $C\varrho^{-1}s^{-7/4}$; for $r\le s/2$ integrate by parts in $r$ and find $C\varrho^{-1}s^{-3/2}$.
+ At $r=0$ the left side is $\int(E_s\varphi)\varphi'/v$, which differs from $\int(E_s\varphi)\varphi'$ by $C\varrho^{-1}s^{-3/2}$. So $|\int\varphi F_s\varphi'|\le C\varrho^{-1}s^{-5/4}e^{-c\,\omega^2s}$. For fixed $\varphi'$ the function $F_s\varphi'$ solves in $|x|<\frac14$ a heat equation with smooth coefficients and the right side $-(D-D_{\rm flat})E_s\varphi'$, which is $O(\varrho^{-1}s^{-3/2}e^{-c\,\omega^2s})$ with its derivatives. By interior regularity the bound holds for the derivatives at $x=0$, and then in the same way for the second variable. So $|\partial_x^I\partial_y^{I'}F_s(0,0)|\le C\varrho^{-1}s^{-5/4}e^{-c\,\omega^2s}$ for $s\ge1$, $|I|\le2$, $|I'|\le1$, and the integral over $\omega$ gives (b). The change from coordinates to orthonormal frames costs $O(\varrho^{-1}s^{-3})$.
 \end{proof}
 
 \begin{proposition}\label{exist}
-Let $U_1$ be a real metric as in Lemma~\ref{point} with $|t_2|\le\Lambda(1+r)^{-6}$. Suppose that its Einstein tensor $G_{ab}=8\pi T^{(1)}_{ab}$ satisfies $T^{(1)}_{0i}=0$ and, for a $\kappa>0$ and all unit vectors $\nu$,
+Let $U_1$ be a real metric as in Lemma~\ref{point} with $|t_2|\le\Lambda(1+r)^{-6}$. Suppose that the energy density, the momentum density and the stresses of its Einstein tensor $G_{ab}=8\pi T^{(1)}_{ab}$ satisfy, for a $\kappa>0$ and all unit vectors $\nu$,
 \begin{equation}\label{margin}
-\rho^{(1)}-|S^{(1)}(\nu,\nu)|\ge\kappa\,(1+r)^{-5}.
+\rho^{(1)}-2\,|J^{(1)}|_h-|S^{(1)}(\nu,\nu)|\ge\kappa\,(1+r)^{-5}.
 \end{equation}
-Let $U_b(x)=U_1(x/b)$. There is $C=C(\Lambda,\kappa)$ such that for $b^2\ge C\,n\beta\,\lP^2$ the tensor $T^\cl=G_{ab}/8\pi G-\sum\langle T_{ab}\rangle_0$ of the metric $U_b$ is smooth, static, conserved and obeys the dominant energy condition.
+Let $U_b(x)=U_1(x/b)$. There is $C=C(\Lambda,\kappa)$ such that for $b^2\ge C\,n\Theta\,\lP^2$ the tensor $T^\cl=G_{ab}/8\pi G-\sum\langle T_{ab}\rangle_0$ of the metric $U_b$ is smooth, independent of $t$, conserved and obeys the dominant energy condition.
 \end{proposition}
 \begin{proof}
-$G_{ab}/8\pi G$ has the margin $\kappa G^{-1}b^{-2}(1+r/b)^{-5}$. By Lemma~\ref{point} and scaling the vacuum part is at most $C\,n\hbar\beta\,b^{-4}(1+r/b)^{-5}$ in orthonormal frames, since $\log(1+r)\,(1+r)^{-6}\le C(1+r)^{-5}$. The quotient is $C\,n\beta\,\lP^2/(\kappa b^2)$. Both tensors are conserved.
+The dominant energy condition holds where $\rho\ge2|J|_h+\max_\nu|S(\nu,\nu)|$: for a future directed vector $e+\nu$, $|\nu|\le1$, the energy component of the current is at least $\rho-|J|_h$ and the momentum component at most $|J|_h+\max|S|$. $G_{ab}/8\pi G$ has the margin $\kappa G^{-1}b^{-2}(1+r/b)^{-5}$. By Lemma~\ref{point} and scaling the vacuum part is at most $C\,n\hbar\Theta\,b^{-4}(1+r/b)^{-5}$ in orthonormal frames, since $\log(1+r)\,(1+r)^{-6}\le C(1+r)^{-5}$. The quotient is $C\,n\Theta\,\lP^2/(\kappa b^2)$. Both tensors are conserved.
 \end{proof}
 
 \begin{proof}[Proof of Theorem \ref{T3}]
@@ -605,7 +732,7 @@ The trace free part of $R_{ij}-N^{-1}\nabla_i\nabla_jN$ is that of $(uN)^{-1}\cd
 \begin{equation}\label{dust}
 \rho_d=-\frac{\Delta U_0}{4\pi G\,U_0^3}=\frac{3a\,s^{-5}}{4\pi G\,U_0^3},\qquad\rho_e=\frac{|\partial U_0|^2}{8\pi G\,U_0^4}
 \end{equation}
-one has $\rho=\rho_d+\rho_e$, and $S_{ij}$ has the eigenvalues $-\rho_e$ along $\partial U_0$ and $+\rho_e$ across. So the margin is $\rho_d$. In both cases $H$ is a smooth function of $1/s$, so $\partial^jH=O(r^{-1-j})$. The tensor $t_2$ is linear in second derivatives of the Ricci tensor plus quadratic in the curvature, because $\int v(\Rm^2-4\Ric^2+R^2)$ has no variation; here $\Ric=O(r^{-4})$ and $\Rm=O(r^{-3})$, so $t_2=O(r^{-6})$. Proposition~\ref{exist} applies. (B1) to (B3) hold with $L=b$ and a $\Lambda$ that does not depend on $b$, by scaling.
+one has $\rho=\rho_d+\rho_e$, and $S_{ij}$ has the eigenvalues $-\rho_e$ along $\partial U_0$ and $+\rho_e$ across. So the margin is $\rho_d$. In both cases $H$ is a smooth function of $1/s$, so $\partial^jH=O(r^{-1-j})$. The tensor $t_2$ is linear in second derivatives of the Ricci tensor plus quadratic in the curvature, because $\int v(\Rm^2-4\Ric^2+R^2)$ has no variation; here the slices are the static ones, hence maximal, and $\Ric=O(r^{-4})$ and $\Rm=O(r^{-3})$, so $t_2=O(r^{-6})$. Proposition~\ref{exist} applies. (B1) to (B3) hold with $L=b$ and a $\Lambda$ that does not depend on $b$, by scaling.
 
 \emph{Part (b).} The formulas \eqref{dust} hold for every $U_0$ with $\rho_d=-\Delta U_0/(4\pi GU_0^3)$, and here $-\Delta U_0=3\sum_ia_is_i^{-5}\ge\kappa(1+r)^{-5}$ for $b=1$ and a $\kappa>0$. So the margin \eqref{margin} holds, and $\partial^jH=O(r^{-1-j})$, $t_2=O(r^{-6})$ as before.
 
@@ -617,11 +744,40 @@ one has $\rho=\rho_d+\rho_e$, and $S_{ij}$ has the eigenvalues $-\rho_e$ along $
 
 \emph{Not conformally flat.} In three dimensions $h$ is conformally flat if and only if the Cotton tensor of $q$ vanishes. Its part linear in $\eta$ vanishes only if the transverse and trace free part of $\hat\psi(p)\,e_1\otimes e_1$ vanishes for all $p\in\R^3$, with the Fourier transform $\hat\psi$. This part is $\hat\psi(p)\,(e\otimes e-\half|e|^2P)$, where $P$ is the projection orthogonal to $p$ and $e=Pe_1$. It is not zero if $\hat\psi(p)\ne0$ and $p$ is not parallel to $e_1$. So $q$ is not conformally flat for small $\eta>0$. Hence $k$ is not flat, and $M(k)>0$.
 
+\emph{Part (d).} Let $b=1$ and $\varpi=\eta\operatorname{curl}(\mathsf a/s)$, so $\beta=U_0^{-3}\varpi$. $\sqrt h\,\beta=\varpi$ is divergence free, so the slices are maximal, $k=\delta$ and $u=U_0^{1/2}$. $|\beta|_h/N=|\varpi|/U_0$ is small for small $\eta$. From \eqref{K} and \eqref{ham}
+\begin{equation}\label{Krot}
+\begin{aligned}
+K_{ij}&=\half(\partial_i\varpi_j+\partial_j\varpi_i)-\frac3{2U_0}(\varpi_i\partial_jU_0+\varpi_j\partial_iU_0)+\frac1{U_0}\,(\varpi\cdot\partial U_0)\,\delta_{ij},\\
+8\pi G\,J_i&=U_0^{-3}\,\partial_j(U_0K_{ij}).
+\end{aligned}
+\end{equation}
+Here $\partial_j(\partial_i\varpi_j+\partial_j\varpi_i)=\Delta\varpi_i=-3\eta\operatorname{curl}(\mathsf a\,s^{-5})_i=O(\eta(1+r)^{-6})$. All other terms contain a derivative of $U_0$ and are $O(\eta(1+r)^{-5})$, so $J=O(\eta(1+r)^{-5})$. $N$ and $h$ are those of part (b). By \eqref{ham} and \eqref{Rij} $\rho$ and $S_{ij}$ differ from those of part (b) by terms quadratic in $\beta$ and $K$, which are $O(\eta^2(1+r)^{-6})$. So \eqref{margin} holds with half the constant $\kappa$ of part (b) if $\eta$ is small. Again $\partial^jH=O(r^{-1-j})$ and $t_2=O(r^{-6})$, and Proposition~\ref{exist} applies. The metric is in $\cK(\Lambda,b)$ by scaling, with a $\Lambda$ that does not depend on $\eta\le\eta_0$, since $\int|\partial U_0|^2>0$ does not. Far out $\beta=\eta\,\mathsf a\times x/r^3$ to leading order. This is the field $-2G\,\mathsf J\times x/r^3$ of a body with angular momentum $\mathsf J=-\eta\,\mathsf a/2G$; the flux of $K/8\pi G$ in the direction of the rotation gives the same. $\partial_t$ is orthogonal to hypersurfaces only if the form $h_{ij}\beta^jdx^i/(N^2-|\beta|_h^2)$ is closed. Far out it is $\eta\,(\mathsf a\times x)_idx^i/r^3$ to leading order, which is not closed. So the metric is not static.
+
 \emph{Numbers in part (a).} With the area radius $r=|x|u^2$ and the mass function $m$ one has $1-2Gm/r=(1+2|x|u'/u)^2$. For \eqref{Bu} with $f_0=\half$ the maximum of $2Gm/r$ is $0.512$, at $|x|\approx1.6$. For \eqref{MP} $2|x|u'/u=-a|x|^2/((1+|x|^2)(s+a))$, which tends to $-1$ at $|x|^2=a\to\infty$.
 \end{proof}
 
 \section{Remarks}\label{rem}
-\textbf{Weak fields.} To second order in the field the form factors of \cite{BV1,BV2} give, for $m=0$,
+\textbf{Systems that change in time.} Let a spacetime have a maximal slice with a global harmonic chart as in (K1), without any Killing field. The Hamiltonian constraint alone gives
+\begin{equation}\label{slice}
+M=M(k)+\int\Bigl(\rho+\frac{|K|^2}{16\pi G}\Bigr)u^5\sqrt k\,d^3x ,
+\end{equation}
+and $M(k)\ge0$. So a gravitational wave pays for itself at every strength within the class. But $\rho$ contains the energy density of quantum fields, and for arbitrary states its integral at one instant with a weight that is not constant need not have a lower bound. We prove this for fixed flat space; it is a small variant of a result of Ford, Helfer and Roman \cite{FHR}.
+\begin{proposition}\label{instant}
+Let $\phi$ be a massless, minimally coupled field in flat space, $w\in C_c^\infty(\R^3)$ real and not zero, and $0<\epsilon:=|\delta|\sup|w|<\half$. Then $\int(1+\delta w(x))\,\langle{:}T_{00}{:}\rangle(0,x)\,d^3x$ is not bounded below on the set of Hadamard states.
+\end{proposition}
+\begin{proof}
+Let $\hbar=1$ and $\hat w(q)=\int w\,e^{-iqx}d^3x$. In terms of creation and annihilation operators the integral is the expectation value of $O=d\Gamma(\mathsf k)+\half\iint(\kappa(p,p')\,a_pa_{p'}+\text{h.c.})\,d^3p\,d^3p'$ with
+$$\kappa(p,p')=-\frac{\delta\,\hat w(-p-p')}{(2\pi)^3}\;\frac{|p||p'|+p\cdot p'}{2\sqrt{|p||p'|}} .$$
+The constant part of the weight does not contribute to $\kappa$, because $|p||p'|+p\cdot p'=0$ for $p'=-p$. The energy density of one particle is not negative, so $\mathsf k\le(1+\epsilon)|p|$. Let $0\le\chi_X\le1$ be a smooth symmetric function that is $1$ for $2\le|p|,|p'|\le X$ and has support in $1\le|p|,|p'|\le2X$, and let
+$$\psi=\Omega-\half\iint\frac{\chi_X\,\bar\kappa(p,p')}{|p|+|p'|}\,a_p^*a_{p'}^*\,\Omega,\quad A=\half\iint\frac{\chi_X|\kappa|^2}{|p|+|p'|},\quad\mathcal N=\half\iint\frac{\chi_X^2|\kappa|^2}{(|p|+|p'|)^2}.$$
+Then $\langle\psi,O\psi\rangle\le-2A+(1+\epsilon)A$ and $\|\psi\|^2=1+\mathcal N$. For fixed $q=p+p'$ and $|p|\to\infty$ one has $|p||p'|+p\cdot p'=\half(q^2-(|p|-|p'|)^2)\to\half(q^2-(q\cdot p)^2/|p|^2)$, so $|\kappa|^2$ decreases like $|p|^{-2}$. Hence $A$ grows like $\log X$ and $\mathcal N$ stays bounded, and the expectation value in $\psi/\|\psi\|$ tends to $-\infty$. The two-point function of $\psi$ differs from that of the vacuum by a smooth function, so $\psi$ is a Hadamard state.
+\end{proof}
+This is a statement about a functional on fixed flat space. We do not construct initial data with negative mass, and we do not say that there are any. It shows that on one slice there is no analogue of Lemma~\ref{weights} for arbitrary states. We claim nothing about averages over a time. For curved space, an inequality for averages is the conjecture on which \cite{HKP} relies.
+
+\smallskip\noindent\textbf{Ergoregions.} The condition that $\partial_t$ is timelike is used for the ground state, for the sector in Lemma~\ref{L0}, for the kernels at short distance in Proposition~\ref{stress}, and in \eqref{Kpay}. With an ergoregion and without horizon the classical field is already unstable or marginally unstable \cite{Fr,Mo}, so there may be no stationary state to speak about.
+
+\smallskip\noindent
+\textbf{Weak static fields.} To second order in the field the form factors of \cite{BV1,BV2} give, for $m=0$,
 \begin{equation}
 W=\frac1{32\pi^2}\int\frac{d^3k}{(2\pi)^3}\Bigl[\frac{|C_k|^2}{120}+\frac{|R_k|^2}{72}\Bigr]\log\frac{k^2}{\mu^2}+\text{local terms}
 \end{equation}
@@ -631,40 +787,49 @@ with the Fourier transforms of the Weyl tensor and of $R$. For static dust $|R_k
 
 \smallskip\noindent\textbf{On (B1).} A thin circle of length $\ell$ in space gives the vacuum an energy density of order $-\hbar/\ell^4$, which is not controlled by the curvature. In (B1) such circles are excluded, and so are bodies with handles held open by this energy. If $|R_{0i0j}|\le L^{-2}$ in orthonormal frames on a complete static slice, then $|\nabla N|\le N/L$, since $N''\le N/L^2$ along geodesics and $N>0$. So local accelerations are bounded even in deep wells. Whether the dependence of $C$ on $\min N$ is needed is open.
 
-\smallskip\noindent\textbf{On the harmonic chart.} Some condition on the coordinates is needed for the method: flat space in badly chosen coordinates has $m_0=0$ and $\int|\partial U|^2>0$. The harmonic chart is needed only for the bound \eqref{Y}. A bound of $W$ by curvature integrals, without coordinates, would remove it: Bochner's formula for $\log N$ in the metric $N^2h$ bounds the curvature of this metric in $L^2$ by the sources (matter and vacuum) without any chart. We have no such bound of $W$.
+\smallskip\noindent\textbf{On the harmonic chart.} Some condition on the coordinates is needed for the method: flat space in badly chosen coordinates has $m_0=0$ and $\int|\partial U|^2>0$. The harmonic chart is needed only for the bound \eqref{Y}. A bound of $W$ by curvature integrals, without coordinates, would remove it. For static bodies Bochner's formula for $\log N$ in the metric $N^2h$ bounds the curvature of this metric in $L^2$ by the sources (matter and vacuum) without any chart. We have no such bound of $W$.
 
 \smallskip\noindent\textbf{Size of the constant.} The proof gives no useful number. The weak field formulas suggest that the true constant is much smaller than one.
 
 \begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
 \bibitem{Al} M.~Alcubierre, J.~Barranco, A.~Bernal, J.~C.~Degollado, A.~Diez-Tejedor, M.~Megevand, D.~N\'u\~nez, O.~Sarbach, Boson stars and their relatives in semiclassical gravity, arXiv:2212.02530.
+\bibitem{An} M.~T.~Anderson, On stationary vacuum solutions to the Einstein equations, Ann.\ Henri Poincar\'e 1 (2000) 977, arXiv:gr-qc/0001091.
 \bibitem{ABCG1} J.~Arrechea, C.~Barcel\'o, R.~Carballo-Rubio, L.~J.~Garay, Breaking Buchdahl: ultracompact stars in semiclassical gravity, arXiv:2110.15680.
 \bibitem{ABCG2} J.~Arrechea, C.~Barcel\'o, R.~Carballo-Rubio, L.~J.~Garay, Semiclassical relativistic stars, arXiv:2110.15808.
 \bibitem{Ba} R.~Bartnik, The mass of an asymptotically flat manifold, Comm.\ Pure Appl.\ Math.\ 39 (1986) 661--693.
+\bibitem{BCO} R.~Bartnik, P.~T.~Chru\'sciel, N.~\'O~Murchadha, On maximal hypersurfaces in asymptotically flat space-times, Commun.\ Math.\ Phys.\ 130 (1990) 95--109.
 \bibitem{BKKS} H.~L.~Bray, D.~P.~Kazaras, M.~A.~Khuri, D.~L.~Stern, Harmonic functions and the mass of 3-dimensional asymptotically flat Riemannian manifolds, J.\ Geom.\ Anal.\ 32 (2022) 184, arXiv:1911.06754.
 \bibitem{BV1} A.~O.~Barvinsky, G.~A.~Vilkovisky, Beyond the Schwinger--DeWitt technique: converting loops into trees and in-in currents, Nucl.\ Phys.\ B 282 (1987) 163--188.
 \bibitem{BV2} A.~O.~Barvinsky, G.~A.~Vilkovisky, Covariant perturbation theory (II). Second order in the curvature. General algorithms, Nucl.\ Phys.\ B 333 (1990) 471--511.
 \bibitem{Bu1} H.~A.~Buchdahl, General relativistic fluid spheres, Phys.\ Rev.\ 116 (1959) 1027--1034.
 \bibitem{Bu} H.~A.~Buchdahl, A relativistic fluid sphere resembling the Emden polytrope of index 5, Astrophys.\ J.\ 140 (1964) 1512--1516.
 \bibitem{C1} A.~Canli, Asymptotically flat static black holes with non-zero surface gravity do not solve the semiclassical Einstein equation, preprint (2026), \url{https://github.com/arhancanli/quantavane-no-static-warm-black-hole}.
-\bibitem{Ch} P.~R.~Chernoff, Essential self-adjointness of powers of generators of hyperbolic equations, J.\ Funct.\ Anal.\ 12 (1973) 401--414.
+\bibitem{CW} P.~T.~Chru\'sciel, R.~M.~Wald, Maximal hypersurfaces in asymptotically stationary space-times, Commun.\ Math.\ Phys.\ 163 (1994) 561--604, arXiv:gr-qc/9304009.
 \bibitem{Da} E.~B.~Davies, Heat kernels and spectral theory, Cambridge University Press, 1989.
+\bibitem{DS} C.~Dong, A.~Song, Stability of Euclidean 3-space for the positive mass theorem, Invent.\ Math.\ 239 (2025) 287--319, arXiv:2302.07414.
 \bibitem{FT1} C.~J.~Fewster, E.~Teo, Bounds on negative energy densities in static space-times, Phys.\ Rev.\ D 59 (1999) 104016, arXiv:gr-qc/9812032.
 \bibitem{FT2} C.~J.~Fewster, E.~Teo, Quantum inequalities and `quantum interest' as eigenvalue problems, Phys.\ Rev.\ D 61 (2000) 084012, arXiv:gr-qc/9908073.
 \bibitem{FTh} C.~J.~Fewster, J.~Thompson, Quantum energy inequalities along stationary worldlines, arXiv:2301.01698.
 \bibitem{FW} \'E.~\'E.~Flanagan, R.~M.~Wald, Does back reaction enforce the averaged null energy condition in semiclassical gravity?, Phys.\ Rev.\ D 54 (1996) 6233--6283, arXiv:gr-qc/9602052.
+\bibitem{FHR} L.~H.~Ford, A.~D.~Helfer, T.~A.~Roman, Spatially averaged quantum inequalities do not exist in four-dimensional spacetime, Phys.\ Rev.\ D 66 (2002) 124012, arXiv:gr-qc/0208045.
+\bibitem{Fr} J.~L.~Friedman, Ergosphere instability, Commun.\ Math.\ Phys.\ 63 (1978) 243--255.
 \bibitem{FNW} S.~A.~Fulling, F.~J.~Narcowich, R.~M.~Wald, Singularity structure of the two-point function in quantum field theory in curved spacetime, II, Ann.\ Phys.\ 136 (1981) 243--272.
 \bibitem{Ga} S.~Galanda, P.~Meda, S.~Murro, N.~Pinamonti, G.~Schmid, The semiclassical Einstein--Klein--Gordon system: asymptotic analysis of Minkowski spacetime, arXiv:2604.01047.
+\bibitem{Ge} C.~G\'erard, The Hartle--Hawking--Israel state on spacetimes with stationary bifurcate Killing horizons, Rev.\ Math.\ Phys.\ 33 (2021) 2150028, arXiv:1806.07645.
 \bibitem{HKP} E.~Hafemann, E.-A.~Kontou, J.~A.~Procter, Positive energy theorem with weakened energy conditions and applications in semiclassical gravity, arXiv:2612.03733.
 \bibitem{HW1} S.~Hollands, R.~M.~Wald, Local Wick polynomials and time ordered products of quantum fields in curved spacetime, Commun.\ Math.\ Phys.\ 223 (2001) 289--326, arXiv:gr-qc/0103074.
 \bibitem{HW2} S.~Hollands, R.~M.~Wald, Conservation of the stress tensor in perturbative interacting quantum field theory in curved spacetimes, Rev.\ Math.\ Phys.\ 17 (2005) 227--312, arXiv:gr-qc/0404074.
 \bibitem{JA} B.~A.~Ju\'arez-Aubry, Semiclassical gravity in static spacetimes as a constrained initial value problem, arXiv:2011.05947.
 \bibitem{Ka} B.~Kain, Einstein--Dirac system in semiclassical gravity, Phys.\ Rev.\ D 107 (2023) 124001, arXiv:2304.10627.
+\bibitem{KayB} B.~S.~Kay, Linear spin-zero quantum fields in external gravitational and scalar fields. I. A one particle structure for the stationary case, Commun.\ Math.\ Phys.\ 62 (1978) 55--70.
+\bibitem{KKL} D.~Kazaras, M.~Khuri, D.~Lee, Stability of the positive mass theorem under Ricci curvature lower bounds, Math.\ Res.\ Lett.\ 31 (2024) 747--794, arXiv:2111.05202.
 \bibitem{Li} A.~Lichnerowicz, Th\'eories relativistes de la gravitation et de l'\'electromagn\'etisme, Masson, Paris, 1955.
 \bibitem{Ma} S.~D.~Majumdar, A class of exact solutions of Einstein's field equations, Phys.\ Rev.\ 72 (1947) 390--398.
 \bibitem{Mar} P.~Marecki, Bounds on the energy densities of ground states on static spacetimes of compact objects, Phys.\ Rev.\ D 73 (2006) 124009, arXiv:gr-qc/0507089.
 \bibitem{MR} P.~P.~Melella, I.~A.~Reyes, Self-consistent solution to the semiclassical Einstein equations of a star, arXiv:2501.09784.
 \bibitem{Mi} P.~Miao, Measuring mass via coordinate cubes, Commun.\ Math.\ Phys.\ 379 (2020) 773--783, arXiv:1911.11757.
 \bibitem{MV} A.~G.~Mirzabekian, G.~A.~Vilkovisky, Particle creation in the effective action method, Ann.\ Phys.\ 270 (1998) 391--496, arXiv:gr-qc/9803006.
+\bibitem{Mo} G.~Moschidis, A proof of Friedman's ergosphere instability for scalar waves, Commun.\ Math.\ Phys.\ 358 (2018) 437--520, arXiv:1608.02035.
 \bibitem{Na} J.~Nash, Continuity of solutions of parabolic and elliptic equations, Amer.\ J.\ Math.\ 80 (1958) 931--954.
 \bibitem{Pa} A.~Papapetrou, A static solution of the equations of the gravitational field for an arbitrary charge-distribution, Proc.\ Roy.\ Irish Acad.\ A 51 (1947) 191--204.
 \bibitem{PW} S.~Park, R.~P.~Woodard, Solving the effective field equations for the Newtonian potential, Class.\ Quantum Grav.\ 27 (2010) 245008, arXiv:1007.2662.
@@ -673,11 +838,13 @@ with the Fourier transforms of the Weyl tensor and of $R$. For static dust $|R_k
 \bibitem{RB} R.~Ruffini, S.~Bonazzola, Systems of self-gravitating particles in general relativity and the concept of an equation of state, Phys.\ Rev.\ 187 (1969) 1767--1783.
 \bibitem{SX} P.~M.~Saffin, Q.-X.~Xie, Quantum fields in boson star spacetime, Phys.\ Rev.\ D 113 (2026) 125025, arXiv:2601.05129.
 \bibitem{SV} H.~Sahlmann, R.~Verch, Passivity and microlocal spectrum condition, Commun.\ Math.\ Phys.\ 214 (2000) 705--731, arXiv:math-ph/0002021.
-\bibitem{Sa} K.~Sanders, Static symmetric solutions of the semi-classical Einstein--Klein--Gordon system, Ann.\ Henri Poincar\'e (2021), arXiv:2007.14311.
+\bibitem{Sa} K.~Sanders, Static symmetric solutions of the semi-classical Einstein--Klein--Gordon system, Ann.\ Henri Poincar\'e 23 (2022) 1321--1358, arXiv:2007.14311.
+\bibitem{Sa2} K.~Sanders, Thermal equilibrium states of a linear scalar quantum field in stationary space-times, Int.\ J.\ Mod.\ Phys.\ A 28 (2013), arXiv:1209.6068.
 \bibitem{SMA} A.~Satz, F.~D.~Mazzitelli, E.~Alvarez, Vacuum polarization around stars: nonlocal approximation, Phys.\ Rev.\ D 71 (2005) 064001, arXiv:gr-qc/0411046.
 \bibitem{SY1} R.~Schoen, S.-T.~Yau, On the proof of the positive mass conjecture in general relativity, Commun.\ Math.\ Phys.\ 65 (1979) 45--76.
 \bibitem{SY2} R.~Schoen, S.-T.~Yau, Proof of the positive mass theorem II, Commun.\ Math.\ Phys.\ 79 (1981) 231--260.
 \bibitem{SO} T.~Shiromizu, S.~Ohashi, Strictly static spacetimes and positive mass in the Einstein--Gauss--Bonnet theory, Phys.\ Rev.\ D 87 (2013) 087501, arXiv:1302.3066.
+\bibitem{SOS} T.~Shiromizu, S.~Ohashi, R.~Suzuki, A no-go on strictly stationary spacetimes in four/higher dimensions, Phys.\ Rev.\ D 86 (2012) 064041, arXiv:1207.7250.
 \bibitem{St} D.~L.~Stern, Scalar curvature and harmonic maps to $S^1$, arXiv:1908.09754.
 \bibitem{Wa} R.~M.~Wald, The back reaction effect in particle creation in curved spacetime, Commun.\ Math.\ Phys.\ 54 (1977) 1--19.
 \bibitem{Wi} E.~Witten, A new proof of the positive energy theorem, Commun.\ Math.\ Phys.\ 80 (1981) 381--402.

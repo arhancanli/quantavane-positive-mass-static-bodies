@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-# Tests of the integrated identities (7.19) and (7.20) on six round classical bodies, some of them strong. numpy and scipy, about a minute.
+# Tests of the integrated identities (7.21) and (V2) on six round classical bodies, some of them strong. numpy and scipy, about a minute.
 #
 # The coordinates are harmonic for the space metric h itself, x^a = F(x) n^a, where x is the isotropic radius. F is
 # found by solving (u^2 x^2 F')' = 2 u^2 F numerically. Units G = 1.
 #   star: u = 1+f, N = (1-f)/(1+f), f = f0/sqrt(1+x^2)            (perfect fluid)
 #   dust: u^2 = 1+a/sqrt(1+x^2), N = u^-2                         (extremally charged dust)
-#   (I)   (7.19): int ( |Hess x^1|^2/|dx^1| + 16 pi rho |dx^1| ) = 16 pi M
-#   (II)  (7.20): sum_a int ( |Hess x^a|^2 - Hess x^a(X_a, dlam) + (X_a lam)^2 + 8 pi (S_ij + (rho-S)h_ij/2) X_a^i X_a^j ) = 12 pi M
+#   (I)   (7.21): int ( |Hess x^1|^2/|dx^1| + 16 pi rho |dx^1| ) = 16 pi M
+#   (II)  (V2), (7.20) of version 2.0, not needed any more: sum_a int ( |Hess x^a|^2 - Hess x^a(X_a, dlam) + (X_a lam)^2 + 8 pi (S_ij + (rho-S)h_ij/2) X_a^i X_a^j ) = 12 pi M
 # The integrals run to the isotropic radius X = 4000. The missing part beyond X was computed by hand from the field far away:
 #   (I/16 pi M - 1) X/M = -7/8 (star), -11/8 (dust);  (II/12 pi M - 1) X/M = -5/2 (star), -17/6 (dust).
 # Controls: a missing term and a wrong sign have to be rejected.
