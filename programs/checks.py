@@ -5,7 +5,7 @@
 # one point ("jet"). The Einstein tensor of a static metric -N^2 dt^2 + h is computed from the jets of all ten components.
 #
 # Part 1: the two equations (7.1) for h = u^4 delta, random jets of N and u.
-# Part 2: the two families of Theorem 4: fluid star (1.7) and charged dust (1.8), at points where sqrt(1+|x|^2) is rational.
+# Part 2: the two families of Theorem 5 (a): fluid star (1.7) and charged dust (1.8), at points where sqrt(1+|x|^2) is rational.
 # Part 3: decomposition (5.10) of (D - D_z)E at random jets.
 # Part 4: numbers: the k^2 coefficient of the first order heat trace, the weak field values, and the energy condition.
 # Part 5: the largest value of 2Gm/r (floating point).
